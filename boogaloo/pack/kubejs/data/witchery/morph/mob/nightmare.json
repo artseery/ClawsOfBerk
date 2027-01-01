@@ -1,0 +1,27 @@
+{
+    "forEntity": "witchery:nightmare",
+    "tickMode": "client_strict",
+    "variantNbtStrip": [
+        "Intangible",
+        "IntangibleCooldown"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "traitProjectileImmunity"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 2.0
+        },
+        {
+            "type": "traitWitcheryNightmareTouch",
+            "magicDamage": true
+        }
+    ]
+}

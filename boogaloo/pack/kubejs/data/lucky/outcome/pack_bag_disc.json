@@ -1,0 +1,49 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Drop the beat!",
+        "color": "light_purple",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "antarchy:music_disc_grotesque"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:music_disc_the_queen"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:music_disc_underside"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:music_disc_verdance"
+        },
+        {
+          "type": "lucky:item",
+          "item": "infinity_gauntlet:milano_music"
+        },
+        {
+          "type": "lucky:item",
+          "item": "dog:music_disc_eulogy"
+        },
+        {
+          "type": "lucky:item",
+          "item": "vista:music_disc_sojourn"
+        }
+      ]
+    }
+  ]
+}

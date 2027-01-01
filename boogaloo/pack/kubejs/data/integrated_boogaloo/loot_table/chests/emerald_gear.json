@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_mask"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_chestplate"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_pickaxe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_shovel"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "opposing_force:emerald_hoe"
+        }
+      ]
+    }
+  ]
+}

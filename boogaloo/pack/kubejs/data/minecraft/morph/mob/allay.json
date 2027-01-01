@@ -1,0 +1,17 @@
+{
+    "forEntity": "minecraft:allay",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        }
+    ]
+}

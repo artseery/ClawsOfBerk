@@ -1,0 +1,87 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.garage_trucks.title",
+  "description": "task.integrated_boogaloo.collection.garage_trucks.description",
+  "icon": "mts:mtsofficialpack.firetruck",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 801,
+  "position": {
+    "x": 1,
+    "y": 8
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "fire_truck",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/fire_truck",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_trucks.fire_truck",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "gmc_brigadier",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/gmc_brigadier",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_trucks.gmc_brigadier",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "renault_ft",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/renault_ft",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_trucks.renault_ft",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

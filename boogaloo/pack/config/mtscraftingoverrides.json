@@ -1,0 +1,3061 @@
+{
+  "comment1": "Pack recipe overrides for the MTS Official Pack and OAmP.",
+  "comment2": "Generated from the edited material lists. MTS uses these overrides for recipes made at its benches.",
+  "comment3": "Material entries use the MTS format: item ID or tags:<tag>, followed by quantity.",
+  "comment4": "Original MTS item outputs and specialized workbench functions are retained.",
+  "comment5": "The vehicle and part cost overrides are listed under commonMaterialLists; style/variant costs are under extraMaterialLists.",
+  "overrides": {
+    "mtsofficialpack": {
+      "basicbomb": {
+        "commonMaterialLists": [
+          [
+            "scguns:he_grenade_round:1",
+            "minecraft:tnt:1",
+            "minecraft:iron_ingot:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bomblet": {
+        "commonMaterialLists": [
+          [
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700he": {
+        "commonMaterialLists": [
+          [
+            "scguns:he_grenade_round:1",
+            "minecraft:gunpowder:1",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700he_mag": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.bullet3700he:6",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700proxy": {
+        "commonMaterialLists": [
+          [
+            "scguns:rocket:1",
+            "minecraft:gravel:1",
+            "minecraft:gunpowder:1",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700proxy_mag": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.bullet3700proxy:6",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700solid": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:1",
+            "minecraft:gunpowder:1",
+            "scguns:osborne_slug:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet3700solid_mag": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.bullet3700solid:6",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bullet762": {
+        "commonMaterialLists": [
+          [
+            "tags:nuggets/iron:125",
+            "minecraft:gunpowder:10",
+            "scguns:advanced_round:25"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bulletflare_blue": {
+        "commonMaterialLists": [
+          [
+            "minecraft:soul_sand:1",
+            "minecraft:glowstone_dust:1",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1"
+          ]
+        ]
+      },
+      "bulletflare_green": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:1",
+            "minecraft:glowstone_dust:1",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1"
+          ]
+        ]
+      },
+      "bulletflare_rainbow": {
+        "commonMaterialLists": [
+          [
+            "minecraft:magma_cream:1",
+            "minecraft:gunpowder:1",
+            "scguns:antique_flare:1"
+          ]
+        ]
+      },
+      "bulletflare_red": {
+        "commonMaterialLists": [
+          [
+            "tags:dusts/redstone:1",
+            "minecraft:glowstone_dust:1",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1"
+          ]
+        ]
+      },
+      "bulletflare_white": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/white:1",
+            "minecraft:glowstone_dust:2",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1"
+          ]
+        ]
+      },
+      "bulletflare_yellow": {
+        "commonMaterialLists": [
+          [
+            "minecraft:glowstone_dust:1",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1"
+          ]
+        ]
+      },
+      "bulletrocket": {
+        "commonMaterialLists": [
+          [
+            "scguns:rocket:1",
+            "oritech:fluid_pipe:1",
+            "oritech:solid_biofuel:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "heavy_bomb": {
+        "commonMaterialLists": [
+          [
+            "minecraft:tnt:4",
+            "tags:ingots/iron:3",
+            "minecraft:iron_ingot:12"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "beacon_top": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:8",
+            "minecraft:observer:1",
+            "minecraft:compass:1",
+            "tags:dusts/redstone:15",
+            "minecraft:copper_nugget:5"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "fluidloader": {
+        "commonMaterialLists": [
+          [
+            "tags:dusts/redstone:15",
+            "mts:mtsofficialpack.barrel_blank:2",
+            "oritech:fluid_pipe:4",
+            "minecraft:hopper:1",
+            "minecraft:stone_slab:16"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "fluidunloader": {
+        "commonMaterialLists": [
+          [
+            "tags:dusts/redstone:15",
+            "mts:mtsofficialpack.barrel_blank:2",
+            "oritech:fluid_pipe:4",
+            "minecraft:hopper:1",
+            "minecraft:stone_slab:16"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "fuelpump": {
+        "commonMaterialLists": [
+          [
+            "minecraft:cauldron:1",
+            "minecraft:glass_pane:2",
+            "minecraft:iron_ingot:8",
+            "tags:dyes/yellow:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "signalcontroller": {
+        "commonMaterialLists": [
+          [
+            "minecraft:stone_slab:1",
+            "minecraft:iron_ingot:6",
+            "oritech:processing_unit:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "trafficcone": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/white:1",
+            "tags:dyes/orange:1",
+            "alexscaves:polymer_plate:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "instrument_aircraft_adf": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:compass:1",
+            "tags:dyes/white:1",
+            "tags:dyes/yellow:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_airspeed": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/lime:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_altimeter": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_attitude": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "minecraft:clay_ball:1",
+            "tags:dyes/white:1",
+            "tags:dyes/light_blue:1",
+            "tags:dyes/brown:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_beacon_distance": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "oritech:processing_unit:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_clock": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/black:1",
+            "tags:dyes/white:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_coordinate": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "oritech:processing_unit:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_electric": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_enginetemp": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/lime:1",
+            "tags:dyes/yellow:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_flaps": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_fuelflow": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_fuelqty": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/red:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_heading": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_ils": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_liftreserve": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/lime:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_oilpressure": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/lime:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_tachometer": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/black:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_trim": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "oredict:dyeGreen:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_turncoord": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_turnslip": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_aircraft_verticalspeed": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_clock": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/black:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_electric": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_enginetemp_c": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_enginetemp_f": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_fuelqty": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_gear": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:4",
+            "tags:dyes/red:1",
+            "tags:dyes/blue:1",
+            "tags:dyes/white:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_oilpressure_b": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_oilpressure_p": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_spedometer_blk": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/black:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_spedometer_kph": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/black:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_spedometer_mph": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_car_tachometer": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:copper_nugget:1",
+            "tags:dyes/white:1",
+            "tags:dyes/red:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "instrument_misc_mud": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "oritech:processing_unit:1",
+            "minecraft:glass_pane:1"
+          ]
+        ]
+      },
+      "aa_base": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:5",
+            "minecraft:iron_nugget:4",
+            "minecraft:redstone_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "aa_turret_37": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:12",
+            "minecraft:iron_nugget:10",
+            "tags:ingots/iron:10",
+            "minecraft:lever:2",
+            "minecraft:iron_trapdoor:2",
+            "minecraft:piston:2",
+            "tags:dusts/redstone:20",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "aa_turret_762": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:12",
+            "minecraft:iron_nugget:10",
+            "tags:ingots/iron:10",
+            "minecraft:lever:2",
+            "minecraft:iron_trapdoor:2",
+            "minecraft:piston:2",
+            "tags:dusts/redstone:20",
+            "scguns:tension_spring:2",
+            "mts:mtsofficialpack.gunm1919:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "ammocrate_bomb_250": {
+        "commonMaterialLists": [
+          [
+            "minecraft:chest:1",
+            "minecraft:iron_ingot:2",
+            "tags:dyes/gray:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "ammocrate_rocket": {
+        "commonMaterialLists": [
+          [
+            "minecraft:chest:2",
+            "minecraft:iron_ingot:2",
+            "tags:dyes/green:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "ammocrate_shell37": {
+        "commonMaterialLists": [
+          [
+            "minecraft:chest:1",
+            "minecraft:iron_ingot:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:1"
+            ]
+          ]
+        }
+      },
+      "auxiliary_tank": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.barrel:1",
+            "minecraft:iron_nugget:4",
+            "oritech:fluid_pipe:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "barrel": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:6",
+            "minecraft:cauldron:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:sand:1"
+            ]
+          ]
+        }
+      },
+      "barrelbell47g": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.auxiliary_tank:1",
+            "minecraft:iron_nugget:4",
+            "oritech:fluid_pipe:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "basicbomb_hardpoint": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:6",
+            "minecraft:iron_nugget:2",
+            "minecraft:tripwire_hook:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bomblet_bombrack": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:10",
+            "minecraft:iron_ingot:12",
+            "minecraft:iron_nugget:24",
+            "minecraft:tripwire_hook:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbedbox": {
+        "commonMaterialLists": [
+          [
+            "minecraft:chest:10",
+            "tags:wooden_slabs:8",
+            "minecraft:iron_ingot:24",
+            "minecraft:iron_ingot:5",
+            "minecraft:paper:20"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbeddump": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:28",
+            "oritech:fluid_pipe:4",
+            "mts:mtsofficialpack.piston:1",
+            "minecraft:water_bucket:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:1",
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "minecraft:copper_nugget:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbedflat": {
+        "commonMaterialLists": [
+          [
+            "tags:wooden_slabs:24",
+            "minecraft:iron_ingot:6",
+            "minecraft:iron_bars:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbedlogs": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:6",
+            "minecraft:iron_bars:4",
+            "tags:logs:10"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbedstake": {
+        "commonMaterialLists": [
+          [
+            "tags:wooden_slabs:32",
+            "minecraft:iron_nugget:10",
+            "minecraft:iron_ingot:6",
+            "minecraft:iron_bars:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "brigbedtanker": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.barrel_blank:10",
+            "minecraft:iron_ingot:12",
+            "minecraft:iron_bars:16"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:2"
+            ]
+          ]
+        }
+      },
+      "brigbedtransport": {
+        "commonMaterialLists": [
+          [
+            "tags:wooden_slabs:24",
+            "minecraft:iron_ingot:18",
+            "minecraft:iron_bars:16",
+            "tags:wool:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:3"
+            ]
+          ]
+        }
+      },
+      "camera_vulcanair": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_nugget:8",
+            "minecraft:iron_ingot:6",
+            "minecraft:copper_nugget:8",
+            "oritech:processing_unit:1",
+            "mts:mtsofficialpack.irsensor:1",
+            "minecraft:glass:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "carseat": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "minecraft:leather:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/red:1"
+            ]
+          ]
+        }
+      },
+      "cratebell47g": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:4",
+            "mts:mtsofficialpack.crate:1",
+            "minecraft:iron_nugget:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "double_bombrack": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:10",
+            "minecraft:iron_ingot:2",
+            "minecraft:iron_nugget:6",
+            "minecraft:tripwire_hook:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "engineallison250": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:16",
+            "minecraft:copper_nugget:16",
+            "oritech:processing_unit:2",
+            "mts:mtsofficialpack.sparkplug:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:iron_nugget:24",
+            "minecraft:blaze_powder:10",
+            "minecraft:obsidian:4",
+            "minecraft:iron_block:1",
+            "minecraft:gold_nugget:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "engineamci4": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:2",
+            "mts:mtsofficialpack.sparkplug:4",
+            "mts:mtsofficialpack.piston:4",
+            "oritech:fluid_pipe:4",
+            "minecraft:obsidian:4",
+            "minecraft:iron_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginebristolmercury": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.piston:9",
+            "mts:mtsofficialpack.sparkplug:18",
+            "minecraft:iron_ingot:8",
+            "oritech:fluid_pipe:3",
+            "minecraft:iron_block:1",
+            "minecraft:iron_nugget:20",
+            "minecraft:copper_nugget:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginedetroitdiesel": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:4",
+            "mts:mtsofficialpack.piston:6",
+            "oritech:fluid_pipe:6",
+            "minecraft:obsidian:5",
+            "minecraft:iron_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginefordfe428": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:4",
+            "mts:mtsofficialpack.sparkplug:8",
+            "mts:mtsofficialpack.piston:8",
+            "oritech:fluid_pipe:10",
+            "minecraft:obsidian:8",
+            "minecraft:iron_block:2",
+            "minecraft:blaze_powder:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginefranklin0335": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:8",
+            "mts:mtsofficialpack.sparkplug:6",
+            "mts:mtsofficialpack.piston:6",
+            "oritech:fluid_pipe:10",
+            "minecraft:obsidian:5",
+            "tags:ingots/iron:10",
+            "minecraft:iron_block:1",
+            "minecraft:blaze_powder:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginelycomingo360": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.piston:4",
+            "mts:mtsofficialpack.sparkplug:8",
+            "minecraft:iron_ingot:6",
+            "oritech:fluid_pipe:3",
+            "minecraft:iron_block:1",
+            "minecraft:iron_nugget:16",
+            "minecraft:copper_nugget:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginemercedesm102": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "minecraft:iron_nugget:6",
+            "minecraft:copper_nugget:2",
+            "mts:mtsofficialpack.sparkplug:4",
+            "mts:mtsofficialpack.piston:4",
+            "oritech:fluid_pipe:4",
+            "minecraft:obsidian:4",
+            "minecraft:iron_block:1",
+            "alexscaves:polymer_plate:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginepw610f": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:10",
+            "mts:mtsofficialpack.sparkplug:2",
+            "oritech:processing_unit:2",
+            "minecraft:iron_ingot:12",
+            "oritech:fluid_pipe:3",
+            "minecraft:redstone_block:2",
+            "minecraft:iron_nugget:32",
+            "minecraft:blaze_powder:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginequad": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_nugget:6",
+            "minecraft:copper_nugget:1",
+            "mts:mtsofficialpack.sparkplug:1",
+            "mts:mtsofficialpack.piston:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:iron_ingot:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "ft17track": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:15",
+            "minecraft:iron_nugget:10",
+            "tags:ingots/iron:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "grilleornament": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_nugget:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:slime_ball:8"
+            ]
+          ]
+        }
+      },
+      "gunconfetti": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1",
+            "minecraft:paper:4",
+            "minecraft:shears:1",
+            "tags:dyes/red:1",
+            "tags:dyes/green:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/blue:1"
+          ]
+        ]
+      },
+      "gunfireextinguisher": {
+        "commonMaterialLists": [
+          [
+            "minecraft:lever:1",
+            "minecraft:iron_nugget:1",
+            "oritech:fluid_pipe:4",
+            "minecraft:sand:10",
+            "minecraft:water_bucket:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "gunflaregun": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1",
+            "minecraft:iron_nugget:2",
+            "alexscaves:polymer_plate:1",
+            "tags:dyes/red:1"
+          ]
+        ]
+      },
+      "gunft17turret": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:1",
+            "minecraft:iron_ingot:10",
+            "scguns:tension_spring:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:glass_pane:8",
+            "minecraft:lever:1",
+            "minecraft:iron_trapdoor:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "gunm1919": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1",
+            "tags:ingots/iron:2",
+            "scguns:tension_spring:1",
+            "minecraft:iron_nugget:4",
+            "minecraft:flint:1",
+            "minecraft:lever:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "gunobserver": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "minecraft:lever:1",
+            "minecraft:tripwire_hook:1",
+            "mts:mtsofficialpack.gunm1919:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "gunrocketlauncher": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.bulletrocket:1",
+            "oritech:fluid_pipe:2",
+            "minecraft:lever:1",
+            "minecraft:iron_nugget:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "gunrocketpod": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:6",
+            "minecraft:dispenser:1",
+            "oritech:processing_unit:1",
+            "minecraft:iron_nugget:10",
+            "minecraft:iron_ingot:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "heavy_bombrack": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:10",
+            "minecraft:iron_ingot:4",
+            "minecraft:iron_nugget:6",
+            "minecraft:stone_button:3",
+            "minecraft:tripwire_hook:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "hoist_bell206": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:4",
+            "minecraft:copper_nugget:16",
+            "oritech:fluid_pipe:4",
+            "minecraft:string:20",
+            "minecraft:tripwire_hook:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "mirrorornament": {
+        "commonMaterialLists": [
+          [
+            "minecraft:string:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:piston:1"
+            ]
+          ],
+          "_rubix": [
+            [
+              "alexscaves:polymer_plate:1"
+            ]
+          ]
+        }
+      },
+      "pontoon": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:2",
+            "minecraft:iron_ingot:6",
+            "minecraft:bucket:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "propellerlarge2blade": {
+        "commonMaterialLists": [
+          [
+            "minecraft:obsidian:2",
+            "tags:ingots/iron:1",
+            "oritech:fluid_pipe:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "propellerrotor": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:2",
+            "oritech:fluid_pipe:3",
+            "tags:dyes/red:2",
+            "minecraft:iron_bars:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "propellerrotor206": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:4",
+            "minecraft:iron_ingot:20",
+            "oritech:fluid_pipe:6",
+            "mts:mtsofficialpack.piston:1",
+            "minecraft:water_bucket:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:1",
+            "minecraft:iron_ingot:1",
+            "minecraft:iron_nugget:1",
+            "minecraft:iron_bars:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "propellersmall2blade": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1",
+            "tags:planks:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "propellersmall3blade": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/white:3",
+            "tags:ingots/iron:1",
+            "oritech:fluid_pipe:2",
+            "tags:dusts/redstone:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "scoutbedpickup": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:15",
+            "minecraft:copper_nugget:4",
+            "minecraft:iron_bars:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "scouthardtop": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:10",
+            "minecraft:iron_bars:2",
+            "minecraft:glass_pane:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/black:2"
+            ]
+          ]
+        }
+      },
+      "scoutpickuproof": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:6",
+            "minecraft:glass_pane:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "seat": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "oritech:fluid_pipe:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:red_wool:1"
+            ]
+          ]
+        }
+      },
+      "seat_harness": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "tags:wool:2",
+            "minecraft:string:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "skidhelicopter": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:2",
+            "minecraft:iron_nugget:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "smokecan_blue": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/blue:2",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:copper_nugget:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "smokecan_green": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/green:2",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:copper_nugget:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "smokecan_polychrome": {
+        "commonMaterialLists": [
+          [
+            "minecraft:magma_cream:1",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:copper_nugget:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "smokecan_red": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/red:2",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:copper_nugget:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "smokecan_white": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/white:2",
+            "minecraft:gunpowder:1",
+            "oritech:fluid_pipe:1",
+            "minecraft:copper_nugget:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spotlight": {
+        "commonMaterialLists": [
+          [
+            "tags:ingots/iron:5",
+            "minecraft:iron_nugget:10",
+            "minecraft:lever:2",
+            "minecraft:iron_trapdoor:2",
+            "minecraft:glass:10",
+            "tags:dusts/redstone:15",
+            "mts:mtsofficialpack.headlight:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spotlight_bell206": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_nugget:4",
+            "minecraft:iron_ingot:4",
+            "minecraft:copper_nugget:8",
+            "mts:mtsofficialpack.headlight:1",
+            "minecraft:glass:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spraycan_black": {
+        "commonMaterialLists": [
+          [
+            "alexscaves:polymer_plate:1",
+            "oritech:fluid_pipe:1",
+            "tags:dyes/black:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spraycan_blue": {
+        "commonMaterialLists": [
+          [
+            "alexscaves:polymer_plate:1",
+            "oritech:fluid_pipe:1",
+            "tags:dyes/blue:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spraycan_glow": {
+        "commonMaterialLists": [
+          [
+            "alexscaves:polymer_plate:1",
+            "oritech:fluid_pipe:1",
+            "tags:dyes/cyan:4",
+            "minecraft:glowstone_dust:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spraycan_red": {
+        "commonMaterialLists": [
+          [
+            "alexscaves:polymer_plate:1",
+            "oritech:fluid_pipe:1",
+            "tags:dyes/red:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "spraycan_yellow": {
+        "commonMaterialLists": [
+          [
+            "alexscaves:polymer_plate:1",
+            "oritech:fluid_pipe:1",
+            "tags:dyes/yellow:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "watercannon": {
+        "commonMaterialLists": [
+          [
+            "mts:mtsofficialpack.barrel:1",
+            "oritech:fluid_pipe:2",
+            "minecraft:iron_nugget:10",
+            "tags:ingots/iron:2",
+            "minecraft:lever:1",
+            "tags:dusts/redstone:20"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheelhuge": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:4",
+            "oritech:fluid_pipe:2",
+            "alexscaves:polymer_plate:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheellarge": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:ingots/iron:1"
+            ]
+          ]
+        }
+      },
+      "wheelmedium": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheelsmall": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_core": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_crossingsignal": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/red:1",
+            "tags:dyes/lime:1",
+            "oredict:dustGlowstone:2",
+            "minecraft:copper_nugget:1",
+            "minecraft:iron_ingot:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_flashingsignal_red": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/red:1",
+            "oredict:dustGlowstone:1",
+            "minecraft:copper_nugget:1",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_flashingsignal_yellow": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/yellow:1",
+            "oredict:dustGlowstone:1",
+            "minecraft:copper_nugget:1",
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_streetlight": {
+        "commonMaterialLists": [
+          [
+            "oredict:dustGlowstone:2",
+            "minecraft:copper_nugget:1",
+            "minecraft:iron_ingot:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "pole_trafficsignal": {
+        "commonMaterialLists": [
+          [
+            "tags:dyes/red:1",
+            "tags:dyes/yellow:1",
+            "tags:dyes/lime:1",
+            "oredict:dustGlowstone:3",
+            "minecraft:copper_nugget:2",
+            "minecraft:iron_ingot:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_bump": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_cow": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_crosswalk": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_deadend": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_donotenter": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_entryforbidden": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_highway": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_highwayend": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_left_direction": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_mts": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_noparking": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_oneway_left": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_oneway_right": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_priority": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_priorityend": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_restrictionsend": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_right_direction": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_route": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_speedlimit": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_stop": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_turn_left": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_turn_right": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_wrongway": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sign_yield": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "bell206": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:42",
+            "minecraft:iron_nugget:48",
+            "oritech:fluid_pipe:24",
+            "minecraft:copper_nugget:48",
+            "oritech:processing_unit:2",
+            "oritech:processing_unit:4",
+            "minecraft:lever:2",
+            "minecraft:glass_pane:12",
+            "mts:mtsofficialpack.headlight:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/blue:2",
+              "tags:dyes/orange:1"
+            ]
+          ]
+        }
+      },
+      "bell47g": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:24",
+            "minecraft:lever:4",
+            "minecraft:iron_bars:16",
+            "minecraft:iron_nugget:24",
+            "oritech:processing_unit:2",
+            "minecraft:copper_nugget:24",
+            "minecraft:glass_pane:16",
+            "mts:mtsofficialpack.headlight:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/green:3"
+            ]
+          ]
+        }
+      },
+      "comanche": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:64",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:3",
+            "minecraft:lever:4",
+            "minecraft:tripwire_hook:4",
+            "oritech:processing_unit:3",
+            "minecraft:copper_nugget:32",
+            "mts:mtsofficialpack.headlight:4",
+            "minecraft:glass_pane:8"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/black:1",
+              "tags:dyes/red:1"
+            ]
+          ]
+        }
+      },
+      "e500": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:64",
+            "minecraft:iron_bars:3",
+            "scguns:tension_spring:3",
+            "minecraft:lever:4",
+            "minecraft:stone_button:10",
+            "minecraft:iron_nugget:64",
+            "oritech:processing_unit:6",
+            "oritech:processing_unit:4",
+            "minecraft:copper_nugget:48",
+            "mts:mtsofficialpack.headlight:6",
+            "minecraft:glass_pane:10"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/yellow:3",
+              "tags:dyes/black:1",
+              "minecraft:cyan_carpet:8"
+            ]
+          ]
+        }
+      },
+      "firetruck": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:69",
+            "minecraft:iron_nugget:58",
+            "scguns:tension_spring:8",
+            "minecraft:glass_pane:10",
+            "minecraft:copper_nugget:14",
+            "minecraft:cod:1",
+            "minecraft:lever:1",
+            "minecraft:tripwire_hook:3",
+            "mts:mtsofficialpack.headlight:6",
+            "mts:mtsofficialpack.gunfireextinguisher:2",
+            "mts:mtsofficialpack.watercannon:1",
+            "tags:dyes/red:5",
+            "mts:mtsofficialpack.enginedetroitdiesel:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "fordmustang69": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:54",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:4",
+            "tags:ingots/gold:16",
+            "minecraft:diamond:1",
+            "minecraft:lever:1",
+            "minecraft:glass_pane:8",
+            "minecraft:tripwire_hook:3",
+            "minecraft:copper_nugget:12",
+            "mts:mtsofficialpack.headlight:4",
+            "mts:mtsofficialpack.enginefordfe428:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/white:1",
+              "tags:dyes/black:3"
+            ]
+          ]
+        }
+      },
+      "ft17": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:80",
+            "minecraft:iron_nugget:120",
+            "scguns:tension_spring:2",
+            "oritech:fluid_pipe:4",
+            "minecraft:iron_block:4",
+            "minecraft:iron_trapdoor:2",
+            "minecraft:lever:8",
+            "minecraft:iron_bars:16",
+            "minecraft:tripwire_hook:3",
+            "mts:mtsofficialpack.enginedetroitdiesel:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/light_blue:3"
+            ]
+          ]
+        }
+      },
+      "gmcbrig": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:40",
+            "minecraft:iron_nugget:32",
+            "scguns:tension_spring:8",
+            "oritech:fluid_pipe:10",
+            "minecraft:tripwire_hook:3",
+            "minecraft:glass_pane:6",
+            "minecraft:copper_nugget:18",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:mtsofficialpack.enginedetroitdiesel:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/white:1",
+              "tags:dyes/black:1"
+            ]
+          ]
+        }
+      },
+      "mc172": {
+        "commonMaterialLists": [
+          [
+            "minecraft:stick:20",
+            "minecraft:iron_ingot:6",
+            "minecraft:iron_nugget:24",
+            "minecraft:lever:1",
+            "minecraft:string:4",
+            "minecraft:glass_pane:6",
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.headlight:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:warped_slab:24",
+              "minecraft:warped_stem:2",
+              "minecraft:warped_planks:8"
+            ]
+          ]
+        }
+      },
+      "merc230": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:52",
+            "minecraft:iron_nugget:36",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:glass_pane:12",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:12",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:mtsofficialpack.enginemercedesm102:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:salmon:2"
+            ]
+          ]
+        }
+      },
+      "pzl37los": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:96",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:4",
+            "minecraft:lever:4",
+            "minecraft:string:10",
+            "minecraft:iron_bars:24",
+            "minecraft:copper_nugget:32",
+            "mts:mtsofficialpack.headlight:3",
+            "minecraft:glass_pane:24"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:4",
+              "tags:dyes/light_gray:1"
+            ]
+          ]
+        }
+      },
+      "pzlp11": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:38",
+            "minecraft:iron_nugget:32",
+            "minecraft:lever:3",
+            "minecraft:tripwire_hook:2",
+            "minecraft:string:10",
+            "minecraft:copper_nugget:12",
+            "minecraft:glass_pane:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:2",
+              "tags:dyes/light_gray:1"
+            ]
+          ]
+        }
+      },
+      "quad": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:8",
+            "minecraft:iron_nugget:16",
+            "scguns:tension_spring:4",
+            "minecraft:copper_nugget:4",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:mtsofficialpack.wheelmedium:4",
+            "mts:mtsofficialpack.enginequad:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/orange:1"
+            ]
+          ]
+        }
+      },
+      "scout": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:45",
+            "minecraft:iron_nugget:45",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:4",
+            "minecraft:glass_pane:4",
+            "minecraft:tripwire_hook:3",
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:mtsofficialpack.engineamci4:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/red:2",
+              "tags:dyes/white:1"
+            ]
+          ]
+        }
+      },
+      "skyhawk": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:48",
+            "minecraft:iron_nugget:42",
+            "scguns:tension_spring:3",
+            "oritech:fluid_pipe:6",
+            "minecraft:lever:4",
+            "minecraft:tripwire_hook:4",
+            "minecraft:copper_nugget:24",
+            "mts:mtsofficialpack.headlight:2",
+            "minecraft:glass_pane:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/yellow:2",
+              "tags:dyes/blue:2",
+              "mts:mtsofficialpack.ocpbutter:1"
+            ]
+          ]
+        }
+      },
+      "trimotor": {
+        "commonMaterialLists": [
+          [
+            "minecraft:dark_oak_planks:15",
+            "minecraft:iron_ingot:132",
+            "minecraft:iron_nugget:90",
+            "oritech:fluid_pipe:16",
+            "minecraft:lever:4",
+            "minecraft:string:10",
+            "minecraft:copper_nugget:32",
+            "mts:mtsofficialpack.headlight:6",
+            "minecraft:glass_pane:24"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:white_carpet:10"
+            ]
+          ]
+        }
+      },
+      "vulcanair": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:70",
+            "minecraft:iron_nugget:64",
+            "scguns:tension_spring:1",
+            "oritech:fluid_pipe:2",
+            "minecraft:lever:4",
+            "minecraft:tripwire_hook:4",
+            "oritech:processing_unit:4",
+            "minecraft:copper_nugget:32",
+            "mts:mtsofficialpack.headlight:4",
+            "minecraft:glass_pane:16"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/gray:2",
+              "tags:dyes/blue:1",
+              "tags:dyes/orange:1"
+            ]
+          ]
+        }
+      }
+    },
+    "oamp": {
+      "auxiliary_battery": {
+        "commonMaterialLists": [
+          [
+            "mts:mts.jumperpack:1",
+            "minecraft:copper_nugget:8",
+            "minecraft:iron_nugget:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "dashornament": {
+        "commonMaterialLists": [
+          [
+            "scguns:tension_spring:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:leather:1"
+            ]
+          ]
+        }
+      },
+      "enginecamarov8": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:8",
+            "mts:mtsofficialpack.sparkplug:8",
+            "mts:mtsofficialpack.piston:8",
+            "oritech:fluid_pipe:16",
+            "minecraft:obsidian:8",
+            "minecraft:iron_block:2",
+            "minecraft:blaze_powder:10"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "engineescargoti6": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:4",
+            "mts:mtsofficialpack.sparkplug:6",
+            "mts:mtsofficialpack.piston:6",
+            "oritech:fluid_pipe:8",
+            "minecraft:obsidian:6",
+            "minecraft:iron_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "sportseat": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "minecraft:leather:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/yellow:1"
+            ]
+          ]
+        }
+      },
+      "steeringornament": {
+        "commonMaterialLists": [
+          [
+            "oritech:fluid_pipe:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "alexscaves:polymer_plate:1"
+            ]
+          ],
+          "_yoke": [
+            [
+              "alexscaves:polymer_plate:1"
+            ]
+          ]
+        }
+      },
+      "vintageseat": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:2",
+            "minecraft:leather:2"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/red:1"
+            ]
+          ]
+        }
+      },
+      "wheeloffroad": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheelvintage": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "cagouille": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:40",
+            "minecraft:iron_nugget:32",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:glass_pane:8",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:oamp.engineescargoti6:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/black:2",
+              "tags:dyes/white:1"
+            ]
+          ]
+        }
+      },
+      "camaro": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:54",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:12",
+            "tags:ingots/gold:14",
+            "minecraft:diamond:2",
+            "minecraft:glass_pane:16",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:24",
+            "mts:mtsofficialpack.headlight:4",
+            "mts:oamp.enginecamarov8:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/light_blue:2"
+            ]
+          ]
+        }
+      },
+      "escargot": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:40",
+            "minecraft:iron_nugget:32",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:glass_pane:8",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:oamp.engineescargoti6:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/yellow:3"
+            ]
+          ]
+        }
+      },
+      "highwayman": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:54",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:12",
+            "tags:ingots/gold:14",
+            "minecraft:diamond:2",
+            "minecraft:glass_pane:16",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:24",
+            "mts:mtsofficialpack.headlight:4",
+            "mts:oamp.enginehighwaymanv8:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:salmon:2"
+            ]
+          ]
+        }
+      },
+      "luxorama": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:48",
+            "minecraft:iron_nugget:48",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:8",
+            "minecraft:glass_pane:6",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:8",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:oamp.engineescargoti6:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "tags:dyes/yellow:2"
+            ]
+          ]
+        }
+      },
+      "stationmerc": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:64",
+            "minecraft:iron_nugget:52",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:8",
+            "minecraft:glass_pane:16",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:18",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:mtsofficialpack.enginemercedesm102:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            [
+              "minecraft:salmon:2"
+            ]
+          ]
+        }
+      },
+      "vwbus": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:92",
+            "minecraft:iron_nugget:72",
+            "scguns:tension_spring:8",
+            "oritech:fluid_pipe:10",
+            "minecraft:glass_pane:24",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:14",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:oamp.enginevwbus:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "crocodile": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:56",
+            "minecraft:iron_nugget:42",
+            "scguns:tension_spring:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:glass_pane:4",
+            "minecraft:tripwire_hook:3",
+            "minecraft:lever:1",
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.headlight:2",
+            "mts:oamp.enginecroci4:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "crocodile_hardtop": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:10",
+            "minecraft:iron_bars:2",
+            "minecraft:glass_pane:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "crocodile_softtop": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:10",
+            "minecraft:iron_bars:2",
+            "minecraft:glass_pane:6"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginecroci4": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:6",
+            "mts:mtsofficialpack.sparkplug:4",
+            "mts:mtsofficialpack.piston:4",
+            "oritech:fluid_pipe:8",
+            "minecraft:obsidian:6",
+            "minecraft:iron_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginevwbus": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:4",
+            "mts:mtsofficialpack.sparkplug:4",
+            "mts:mtsofficialpack.piston:4",
+            "oritech:fluid_pipe:6",
+            "minecraft:obsidian:4",
+            "minecraft:iron_block:1"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "enginehighwaymanv8": {
+        "commonMaterialLists": [
+          [
+            "minecraft:copper_nugget:8",
+            "mts:mtsofficialpack.sparkplug:8",
+            "mts:mtsofficialpack.piston:8",
+            "oritech:fluid_pipe:16",
+            "minecraft:obsidian:8",
+            "minecraft:iron_block:2",
+            "minecraft:blaze_powder:9"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "roofbars": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_nugget:16",
+            "oritech:fluid_pipe:20"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheelbussy": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:4"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      },
+      "wheelsport": {
+        "commonMaterialLists": [
+          [
+            "minecraft:iron_ingot:1",
+            "oritech:fluid_pipe:1",
+            "alexscaves:polymer_plate:3"
+          ]
+        ],
+        "extraMaterialLists": {
+          "": [
+            []
+          ]
+        }
+      }
+    }
+  }
+}

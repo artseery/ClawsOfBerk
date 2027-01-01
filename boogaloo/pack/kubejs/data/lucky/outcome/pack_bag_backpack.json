@@ -1,0 +1,221 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A backpack fell out!",
+        "color": "aqua",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:bee",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:blaze",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:bookshelf",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:cactus",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:cake",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:chicken",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:coal",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:cow",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:creeper",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:diamond",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:emerald",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:end",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:enderman",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:fox",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:ghast",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:gold",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:hay",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:horse",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:iron",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:lapis",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:magma_cube",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:melon",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:nether",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:ocelot",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:pig",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:pumpkin",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:quartz",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:redstone",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:sandstone",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:sheep",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:skeleton",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:snow",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:spider",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:sponge",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:squid",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:standard",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:wolf",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:bat",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:iron_golem",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "travelersbackpack:villager",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

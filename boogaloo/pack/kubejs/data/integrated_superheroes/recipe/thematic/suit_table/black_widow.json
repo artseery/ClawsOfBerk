@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:black_widow"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "minecraft:diamond_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "marvellegacy:cloth_black"
+    },
+    {
+      "item": "marvellegacy:cloth_black"
+    },
+    {
+      "item": "scguns:armor_plate"
+    },
+    {
+      "item": "thematic:lightning_coil"
+    },
+    {
+      "item": "thematic:lightning_coil"
+    },
+    {
+      "item": "scguns:defender_pistol"
+    },
+    {
+      "item": "scguns:defender_pistol"
+    },
+    {
+      "item": "scguns:stun_grenade"
+    },
+    {
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "results": {
+    "id": "thematic:black_widow"
+  }
+}

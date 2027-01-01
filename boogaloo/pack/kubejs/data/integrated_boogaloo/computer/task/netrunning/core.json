@@ -1,0 +1,34 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_core.title",
+  "description": "task.integrated_boogaloo.netrunning_core.description",
+  "icon": "createcybernetics:access_node",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 7,
+  "position": {
+    "x": 4,
+    "y": 2
+  },
+  "availability": "automatic",
+  "shape": "diamond",
+  "requires": [
+    "integrated_boogaloo:netrunning/backbone"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:netrunner/jackin_3",
+      "description": "task.integrated_boogaloo.netrunning_core.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 3
+    }
+  ],
+  "line_axis": "horizontal"
+}

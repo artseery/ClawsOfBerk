@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#boogaloo_core:random_item_blacklist",
+      "required": false
+    },
+    {
+      "id": "#refinedstorage:storage_disks",
+      "required": false
+    },
+    {
+      "id": "#refinedstorage:fluid_storage_disks",
+      "required": false
+    }
+  ]
+}

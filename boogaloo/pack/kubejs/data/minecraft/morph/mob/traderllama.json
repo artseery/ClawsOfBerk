@@ -1,0 +1,28 @@
+{
+    "forEntity": "minecraft:trader_llama",
+    "traits": [
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.animal.Wolf",
+            "distance": 24.0,
+            "farRunSpeed": 1.5,
+            "nearRunSpeed": 1.5
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityRideable"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:llama_spit",
+            "velocity": 1.5,
+            "inaccuracy": 1.0,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.llama.spit",
+            "slot": 1
+        }
+    ]
+}

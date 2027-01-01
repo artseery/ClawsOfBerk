@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "created_pastel_network": {
+      "trigger": "databank:has_advancement",
+      "conditions": {
+        "advancement": "pastel:midgame/create_pastel_network"
+      }
+    }
+  }
+}

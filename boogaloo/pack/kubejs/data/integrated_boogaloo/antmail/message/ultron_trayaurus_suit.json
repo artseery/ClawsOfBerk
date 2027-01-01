@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Knock first",
+  "body": "You're wearing HIM?? Melbot heard and hid under the desk. I know it's only a suit now, and a very good one. Just knock first if you come by in it, yeah?\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/suit",
+    "delay_minutes": 3
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "forEntity": "antarchy:brutalfly",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "resetVerticalVelocity": true,
+            "velocityAdded": 0.4,
+            "flapLimit": 6,
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityAntarchyBrutalflySpit",
+            "range": 20.0,
+            "velocity": 0.95,
+            "twinShot": true,
+            "cooldown": 40,
+            "slot": 1
+        }
+    ],
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.attack_damage": 9.0
+    }
+}

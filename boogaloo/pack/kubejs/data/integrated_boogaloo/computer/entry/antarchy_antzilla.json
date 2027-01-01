@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "type": "mob",
+  "category": "cavaryn",
+  "folder": "antarchy:cavaryn",
+  "sort_order": 11,
+  "title": "guide.integrated_boogaloo.entry.antarchy_antzilla.title",
+  "subtitle": "guide.integrated_boogaloo.entry.antarchy_antzilla.subtitle",
+  "description": [
+    "guide.integrated_boogaloo.entry.antarchy_antzilla.body_1",
+    "guide.integrated_boogaloo.entry.antarchy_antzilla.body_2",
+    "guide.integrated_boogaloo.entry.antarchy_antzilla.body_3",
+    "guide.integrated_boogaloo.entry.antarchy_antzilla.body_4"
+  ],
+  "entity": "antarchy:antzilla",
+  "cover_entity": "antarchy:antzilla",
+  "rotation": 45,
+  "render_scale": 0.2,
+  "gallery": [
+    {
+      "item": "antarchy:fission_heart"
+    },
+    {
+      "item": "antarchy:antzilla_scale"
+    },
+    {
+      "item": "antarchy:antzilla_pincer"
+    }
+  ],
+  "lookup": [
+    "antarchy:fission_heart",
+    "antarchy:antzilla_scale",
+    "antarchy:antzilla_pincer",
+    "antarchy:antzilla_spawn_egg",
+    "antarchy:antzilla_helmet",
+    "antarchy:antzilla_chestplate",
+    "antarchy:antzilla_leggings",
+    "antarchy:antzilla_boots",
+    "antarchy:big_antonia"
+  ]
+}

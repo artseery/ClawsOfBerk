@@ -1,0 +1,23 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Now you're thinking with portals\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Portal Gun!\", \"color\": \"aqua\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:portal_gun"
+    }
+  ]
+}

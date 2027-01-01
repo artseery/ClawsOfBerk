@@ -1,0 +1,12 @@
+{
+  "sender": "doom@antmail.com",
+  "sender_display": "Victor von Doom",
+  "sender_avatar_entity": "thematic:villain_doom",
+  "subject": "A proposal",
+  "body": "All six. Doom is impressed, and Doom is rarely impressed.\n\nYou have the Gauntlet and no idea what to do with it. Doom has several ideas. Hand it over and you may keep the arm it is on.\n\nDoom has opened an embassy on your computer. Type embassy in your Terminal and give Doom your answer.\n\nDoctor Doom",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/complete",
+    "delay_minutes": 60
+  }
+}

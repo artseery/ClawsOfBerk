@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.engineering_bedrock_dust.title",
+  "description": "task.integrated_boogaloo.engineering_bedrock_dust.description",
+  "showcase": [
+    "@item:pastel:bedrock_dust",
+    "@recipe:pastel:bottle_of_ruin"
+  ],
+  "icon": "pastel:bedrock_dust",
+  "program": "integrated_boogaloo:engineering",
+  "category": "integrated_boogaloo:engineering",
+  "sort_order": 10,
+  "position": {
+    "x": 10,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:engineering/ace"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "pastel:bedrock_dust",
+      "description": "task.integrated_boogaloo.engineering_bedrock_dust.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ],
+  "line_axis": "vertical"
+}

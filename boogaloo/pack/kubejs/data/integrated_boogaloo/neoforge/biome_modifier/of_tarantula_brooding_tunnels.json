@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:brooding_tunnels"
+  ],
+  "spawners": {
+    "type": "opposing_force:tarantula",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

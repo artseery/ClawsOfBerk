@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_spud_gun.title",
+  "description": "task.integrated_boogaloo.potato_spud_gun.description",
+  "showcase": [
+    "@recipe:boogaloo_core:spud_gun"
+  ],
+  "icon": "boogaloo_core:spud_gun",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 5,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "boogaloo_core:spud_gun",
+      "description": "task.integrated_boogaloo.potato_spud_gun.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    }
+  ]
+}

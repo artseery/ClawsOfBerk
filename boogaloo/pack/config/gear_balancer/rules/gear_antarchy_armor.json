@@ -1,0 +1,735 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "antarchy_ultimate_helmet",
+      "select": {
+        "items": [
+          "antarchy:ultimate_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_ultimate_chestplate",
+      "select": {
+        "items": [
+          "antarchy:ultimate_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_ultimate_leggings",
+      "select": {
+        "items": [
+          "antarchy:ultimate_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_ultimate_boots",
+      "select": {
+        "items": [
+          "antarchy:ultimate_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_guardian_helmet",
+      "select": {
+        "items": [
+          "antarchy:royal_guardian_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_guardian_chestplate",
+      "select": {
+        "items": [
+          "antarchy:royal_guardian_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_guardian_leggings",
+      "select": {
+        "items": [
+          "antarchy:royal_guardian_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_guardian_boots",
+      "select": {
+        "items": [
+          "antarchy:royal_guardian_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_assailant_helmet",
+      "select": {
+        "items": [
+          "antarchy:royal_assailant_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 5
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_assailant_chestplate",
+      "select": {
+        "items": [
+          "antarchy:royal_assailant_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 5
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_assailant_leggings",
+      "select": {
+        "items": [
+          "antarchy:royal_assailant_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 5
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_assailant_boots",
+      "select": {
+        "items": [
+          "antarchy:royal_assailant_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 5
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "antarchy_antzilla_helmet",
+      "select": {
+        "items": [
+          "antarchy:antzilla_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "antarchy_antzilla_chestplate",
+      "select": {
+        "items": [
+          "antarchy:antzilla_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "antarchy_antzilla_leggings",
+      "select": {
+        "items": [
+          "antarchy:antzilla_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "antarchy_antzilla_boots",
+      "select": {
+        "items": [
+          "antarchy:antzilla_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "antarchy_nightmare_helmet",
+      "select": {
+        "items": [
+          "antarchy:nightmare_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_nightmare_chestplate",
+      "select": {
+        "items": [
+          "antarchy:nightmare_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_nightmare_leggings",
+      "select": {
+        "items": [
+          "antarchy:nightmare_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_nightmare_boots",
+      "select": {
+        "items": [
+          "antarchy:nightmare_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_crystal_helmet",
+      "select": {
+        "items": [
+          "antarchy:blood_crystal_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_crystal_chestplate",
+      "select": {
+        "items": [
+          "antarchy:blood_crystal_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_crystal_leggings",
+      "select": {
+        "items": [
+          "antarchy:blood_crystal_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_crystal_boots",
+      "select": {
+        "items": [
+          "antarchy:blood_crystal_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_tigers_eye_helmet",
+      "select": {
+        "items": [
+          "antarchy:tigers_eye_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "antarchy_tigers_eye_chestplate",
+      "select": {
+        "items": [
+          "antarchy:tigers_eye_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "antarchy_tigers_eye_leggings",
+      "select": {
+        "items": [
+          "antarchy:tigers_eye_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "antarchy_tigers_eye_boots",
+      "select": {
+        "items": [
+          "antarchy:tigers_eye_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_primordial_helmet",
+      "select": {
+        "items": [
+          "antarchy:primordial_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_primordial_chestplate",
+      "select": {
+        "items": [
+          "antarchy:primordial_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_primordial_leggings",
+      "select": {
+        "items": [
+          "antarchy:primordial_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_primordial_boots",
+      "select": {
+        "items": [
+          "antarchy:primordial_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    }
+  ]
+}

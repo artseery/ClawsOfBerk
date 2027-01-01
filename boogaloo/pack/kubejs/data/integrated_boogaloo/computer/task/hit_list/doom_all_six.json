@@ -1,0 +1,30 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_doom_all_six.title",
+  "description": "task.integrated_boogaloo.hit_list_doom_all_six.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 600,
+  "position": {
+    "x": 0,
+    "y": 6
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "gauntlet",
+      "type": "advancement",
+      "target": "integrated_boogaloo:gauntlet/complete",
+      "description": "task.integrated_boogaloo.hit_list_doom_all_six.gauntlet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ],
+  "shape": "hexagon",
+  "icon": "integrated_superheroes:infinity_gauntlet"
+}

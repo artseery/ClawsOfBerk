@@ -1,0 +1,77 @@
+{
+    "forEntity": "witchery:werewolf",
+    "variantNbtStrip": [
+        "CanInfect",
+        "FromVillager",
+        "VillagerData",
+        "HowlCooldown",
+        "BiteCooldown"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitWitcheryLunarVigor",
+            "condition": "night",
+            "effects": [
+                {
+                    "id": "minecraft:speed",
+                    "amplifier": 0
+                },
+                {
+                    "id": "minecraft:jump_boost",
+                    "amplifier": 0
+                },
+                {
+                    "id": "minecraft:night_vision",
+                    "amplifier": 0
+                }
+            ]
+        },
+        {
+            "type": "abilityWitcheryBite",
+            "slot": 1,
+            "range": 4.0,
+            "damage": 20.0,
+            "lunge": 0.8,
+            "knockback": 0.2,
+            "effects": [
+                {
+                    "id": "minecraft:slowness",
+                    "duration": 40,
+                    "amplifier": 1
+                }
+            ],
+            "infectPlayers": true,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.wolf.growl"
+        },
+        {
+            "type": "abilityWitcheryHowl",
+            "slot": 2,
+            "radius": 12.0,
+            "effects": [
+                {
+                    "id": "minecraft:slowness",
+                    "duration": 100,
+                    "amplifier": 2
+                }
+            ],
+            "dropTargets": true,
+            "fakeDataField": "IS_HOWLING",
+            "fakeDataTicks": 40,
+            "cooldown": 800,
+            "soundEventId": "witchery:wolf_howl",
+            "soundVolume": 2.0,
+            "soundPitch": 0.8
+        },
+        {
+            "type": "abilityWitcheryPackCall",
+            "slot": 3,
+            "count": 3,
+            "lifetimeTicks": 600,
+            "cooldown": 900
+        }
+    ]
+}

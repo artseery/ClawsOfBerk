@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_no_strings.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_no_strings.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 450,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "suit",
+      "type": "item",
+      "target": "thematic:ultron",
+      "description": "task.integrated_boogaloo.hit_list_ultron_no_strings.suit"
+    }
+  ],
+  "shape": "pentagon",
+  "requires": [
+    "integrated_boogaloo:hit_list/ultron"
+  ],
+  "rewards": [
+    {
+      "type": "experience_levels",
+      "levels": 15
+    }
+  ]
+}

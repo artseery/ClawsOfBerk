@@ -1,0 +1,36 @@
+{
+    "forEntity": "scguns:praetor",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 0.7
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 4.0,
+            "damage": 50.0,
+            "arcDegrees": 120.0,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.player.attack.strong",
+            "slot": 1
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 5.0,
+            "damage": 42.0,
+            "knockback": 1.5,
+            "cooldown": 200,
+            "soundEventId": "scguns:entity.praetor.roar",
+            "slot": 2
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.25,
+            "heldItemNamespace": "scguns"
+        }
+    ]
+}

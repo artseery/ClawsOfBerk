@@ -1,0 +1,25 @@
+{
+    "forEntity": "antarchy:crawling_blight",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 2.5,
+            "damage": 20.0,
+            "knockback": 0.5,
+            "cooldown": 20,
+            "soundEventId": "antarchy:creeping_horror_bite",
+            "slot": 1
+        }
+    ]
+}

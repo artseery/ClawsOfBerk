@@ -1,0 +1,36 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Boomstick!",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "scguns:boomstick",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "scguns:doublet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "lucky:item",
+      "item": "scguns:shotgun_shell",
+      "count": 16
+    }
+  ]
+}

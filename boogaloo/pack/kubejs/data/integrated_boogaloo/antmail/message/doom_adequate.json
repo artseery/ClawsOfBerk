@@ -1,0 +1,12 @@
+{
+  "sender": "doom@antmail.com",
+  "sender_display": "Victor von Doom",
+  "sender_avatar_entity": "thematic:villain_doom",
+  "subject": "Adequate",
+  "body": "You destroyed a Doombot. A good one. Doom built it on a Tuesday.\n\nDid you think Doom would cross the world to fight you in person? Doom will now. Nightfall.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_superheroes:villains/doom_decoy",
+    "delay_minutes": 5
+  }
+}

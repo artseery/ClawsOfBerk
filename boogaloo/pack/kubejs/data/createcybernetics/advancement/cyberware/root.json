@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "background": "createcybernetics:textures/block/blankmachine.png",
+    "description": {
+      "translate": "advancement.cybernetics.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "createcybernetics:basecyberware_cybereyes"
+    },
+    "title": {
+      "translate": "advancement.cybernetics"
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ]
+}

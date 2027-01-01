@@ -1,0 +1,91 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_iron_man.title",
+  "description": "task.integrated_boogaloo.potato_iron_man.description",
+  "showcase": [
+    "@recipe:integrated_superheroes:poisonous_potato_iron_man_helmet",
+    "@recipe:integrated_superheroes:poisonous_potato_iron_man_chestplate",
+    "@recipe:integrated_superheroes:poisonous_potato_iron_man_leggings",
+    "@recipe:integrated_superheroes:poisonous_potato_iron_man_boots"
+  ],
+  "icon": "integrated_superheroes:poisonous_potato_iron_man_chestplate",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 13,
+  "position": {
+    "x": 3,
+    "y": 2
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "helmet",
+      "type": "item",
+      "target": "integrated_superheroes:poisonous_potato_iron_man_helmet",
+      "description": "task.integrated_boogaloo.potato_iron_man.helmet",
+      "count": 1
+    },
+    {
+      "id": "chest",
+      "type": "item",
+      "target": "integrated_superheroes:poisonous_potato_iron_man_chestplate",
+      "description": "task.integrated_boogaloo.potato_iron_man.chest",
+      "count": 1
+    },
+    {
+      "id": "legs",
+      "type": "item",
+      "target": "integrated_superheroes:poisonous_potato_iron_man_leggings",
+      "description": "task.integrated_boogaloo.potato_iron_man.legs",
+      "count": 1
+    },
+    {
+      "id": "boots",
+      "type": "item",
+      "target": "integrated_superheroes:poisonous_potato_iron_man_boots",
+      "description": "task.integrated_boogaloo.potato_iron_man.boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "forEntity": "iceandfire:pixie",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityIceAndFireDragonCharge",
+            "element": "pixie",
+            "cooldown": 55,
+            "range": 28.0,
+            "speed": 0.18,
+            "slot": 1
+        },
+        {
+            "type": "abilityStealItem",
+            "range": 6.0,
+            "slownessTicks": 160,
+            "slownessAmplifier": 2,
+            "cooldown": 600,
+            "soundEventId": "iceandfire:pixie_taunt",
+            "slot": 2
+        }
+    ]
+}

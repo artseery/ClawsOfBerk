@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_dragonproof.title",
+  "description": "task.integrated_boogaloo.dragon_academy_dragonproof.description",
+  "showcase": [
+    "@item:iceandfire:armor_red_chestplate"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 424,
+  "position": {
+    "x": 4,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/fresh_out_of_the_shell"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/dragonproof",
+      "description": "task.integrated_boogaloo.dragon_academy_dragonproof.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 300
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_rare",
+      "mode": "random"
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "iceandfire:armor_red_chestplate"
+}

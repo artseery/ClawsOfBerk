@@ -1,0 +1,16 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "CLANG",
+  "body": "So you went after a royal without Big Bertha!\n\nThey wear some kind of ward. Most of what you hit them with just bounces off. The ants have been whispering. \"Big Bertha brings down the royals.\"\n\nTwenty-seven pieces of the worst things alive in one sword. Go build her, then go back.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 2,
+    "type": "advancement",
+    "value": "integrated_boogaloo:boogaloo/royal_ward"
+  },
+  "conditions": {
+    "not_advancements": [
+      "integrated_boogaloo:deadpool/has_big_bertha"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+    "forEntity": "mutantmonsters:mutant_creeper",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.5,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 5.0,
+        "minecraft:generic.knockback_resistance": 1.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitExplosionHeal",
+            "fraction": 0.5
+        },
+        {
+            "type": "abilityMutantMonstersCreeperJumpBomb",
+            "slot": 1,
+            "cooldown": 100,
+            "range": 32.0,
+            "jumpVelocity": 1.4,
+            "radius": 4.0,
+            "chargedRadius": 6.0
+        },
+        {
+            "type": "abilityMutantMonstersCreeperCharge",
+            "slot": 2,
+            "holdToUse": true,
+            "cooldown": 200,
+            "maxChargeTicks": 100,
+            "heal": 30.0,
+            "thornsDamage": 25.0,
+            "lightningRange": 32.0
+        },
+        {
+            "type": "abilityMutantMonstersCreeperMinions",
+            "slot": 3,
+            "cooldown": 300,
+            "count": 4,
+            "lifetime": 1200,
+            "range": 32.0
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "command": "netstat",
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ]
+  },
+  "action": "boogaloo_core:netstat",
+  "once": false
+}

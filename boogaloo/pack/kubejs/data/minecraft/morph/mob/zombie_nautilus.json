@@ -1,0 +1,21 @@
+{
+    "forEntity": "minecraft:zombie_nautilus",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 3.0,
+            "landMultiplier": 0.1,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "traitWaterBreather",
+            "suffocatesOnLand": true
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#integrated_api:collections/deserts",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/badlands",
+      "required": false
+    },
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands"
+  ]
+}

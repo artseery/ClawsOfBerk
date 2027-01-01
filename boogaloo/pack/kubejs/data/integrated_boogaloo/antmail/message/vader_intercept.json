@@ -1,0 +1,13 @@
+{
+  "sender": "vader@antmail.com",
+  "sender_display": "IMPERIAL CHANNEL",
+  "sender_avatar_entity": "thematic:villain_vader",
+  "subject": "[intercepted] seeking target",
+  "body": "...signal recovered from Latverian relay...\n\nThe one who defeated Doom. Locate them.\n\nDoom was a king who hid in a castle. This one fights in the open. I want to see that for myself.\n\nLord Vader\n\n...end of recovered signal...\n\nType imperial in your Terminal to reply.",
+  "style": "hijacked",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_superheroes:villains/doom",
+    "delay_minutes": 60
+  }
+}

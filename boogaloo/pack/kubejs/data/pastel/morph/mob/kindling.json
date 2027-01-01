@@ -1,0 +1,30 @@
+{
+    "forEntity": "pastel:kindling",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0
+    },
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "abilitySlowFall",
+            "velocityMultiplier": 0.6,
+            "resetFallDistance": true
+        },
+        {
+            "type": "abilityFireball",
+            "isLarge": false,
+            "cooldown": 60,
+            "slot": 1
+        },
+        {
+            "type": "abilityRideable",
+            "requiresSaddle": false
+        }
+    ]
+}

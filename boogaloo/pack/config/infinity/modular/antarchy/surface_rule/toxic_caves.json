@@ -1,0 +1,18 @@
+{
+	"biomes": [
+		"antarchy:toxic_caves"
+	],
+	"rule": {
+		"type": "minecraft:sequence",
+		"sequence": [
+			{
+				"type": "antarchy:optional_block",
+				"block": "alexscaves:radrock"
+			},
+			{
+				"type": "antarchy:optional_block",
+				"block": "alexscaves:radrock"
+			}
+		]
+	}
+}

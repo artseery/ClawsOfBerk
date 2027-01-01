@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Its always Thawne",
+  "body": "NINE seasons. The CW Flash ran nine seasons and every single year the big bad was some evil speedster, and like half the time it was Thawne again, or Thawne wearing Harrison Wells' face, or a guy who was secretly Thawne's fan club. Barry would run back in time to fix it, come back with a worse timeline, and Cisco would give the new problem a cool name. I watched all of it. I'm not proud.\n\nStill better than the movie Barry. I'm legally not allowed to say why, but Hawaii knows",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/kill_reverse_flash",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "forEntity": "minecraft:bat",
+    "traits": [
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "traitWitcheryPassiveEffect",
+            "condition": "always",
+            "effects": [
+                {
+                    "id": "minecraft:night_vision",
+                    "amplifier": 0
+                }
+            ]
+        },
+        {
+            "type": "abilityPulseReveal",
+            "radius": 24.0,
+            "glowTicks": 100,
+            "cooldown": 200,
+            "soundEventId": "minecraft:entity.bat.ambient",
+            "particleId": "minecraft:note",
+            "slot": 1
+        }
+    ]
+}

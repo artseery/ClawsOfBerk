@@ -1,0 +1,49 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_temple.title",
+  "description": "task.integrated_boogaloo.pastel_temple.description",
+  "showcase": [
+    "@item:pastel:pedestal_tier_2_structure_placer",
+    "@recipe:pastel:pedestal_tier_2_structure_placer"
+  ],
+  "icon": "pastel:onyx_chiseled_basalt",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 11,
+  "position": {
+    "x": 8,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/onyx_pedestal"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:midgame/build_advanced_pedestal_structure",
+      "description": "task.integrated_boogaloo.pastel_temple.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_pedestal"
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:prismarine_crystals",
+      "count": 4
+    },
+    {
+      "type": "antcoins",
+      "amount": 15
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_temple"
+    }
+  ],
+  "line_axis": "vertical"
+}

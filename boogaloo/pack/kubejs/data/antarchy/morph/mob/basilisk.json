@@ -1,0 +1,39 @@
+{
+    "forEntity": "antarchy:basilisk",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "traitEffectResistance",
+            "effectId": "minecraft:poison"
+        },
+        {
+            "type": "abilityAntarchyBasiliskGaze",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.basilisk.BasiliskEntity",
+            "intMethods": {
+                "setAnimationState": 2
+            },
+            "triggerControllerName": "main",
+            "triggerAnimName": "attack",
+            "lineAttack": true,
+            "range": 8.0,
+            "radius": 1.4,
+            "damage": 35.0,
+            "effectId": "antarchy:paralyzed",
+            "effectDuration": 100,
+            "effectAmplifier": 0,
+            "cooldown": 200,
+            "soundEventId": "antarchy:basilisk_hiss",
+            "slot": 1
+        }
+    ],
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0
+    }
+}

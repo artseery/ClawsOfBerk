@@ -1,0 +1,12 @@
+{
+  "sender": "gobber@antmail.com",
+  "sender_display": "Gobber",
+  "sender_avatar_item": "bda:war_hammer",
+  "subject": "Ye killed HER?",
+  "body": "Ye killed HER? I'm floored. Literally, I fell to the floor. A fang that size belongs on display. Berk owes ye, apprentice, and so do I. Don't let it go to your head. It's much too large already.\n\nGobber",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "bda:academy/the_red_death"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_alpha_mantis.title",
+  "description": "task.integrated_boogaloo.elythia_alpha_mantis.description",
+  "showcase": [
+    "@entity:antarchy:alpha_mantis"
+  ],
+  "icon": "antarchy:alpha_mantis_spawn_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 21,
+  "position": {
+    "x": 3,
+    "y": 4
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:bugged_out",
+      "description": "task.integrated_boogaloo.elythia_alpha_mantis.goal",
+      "count": 1
+    },
+    {
+      "id": "claw",
+      "type": "item",
+      "target": "antarchy:mantis_claw",
+      "description": "task.integrated_boogaloo.elythia_alpha_mantis.claw",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

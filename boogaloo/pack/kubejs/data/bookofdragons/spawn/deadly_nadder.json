@@ -1,0 +1,100 @@
+{
+  "entity": "deadlynadder",
+  "weight": 45,
+  "group": {
+    "min": 1,
+    "max": 2
+  },
+  "radius_cap": {
+    "radius": 128,
+    "max": 4
+  },
+  "where": {
+    "forest": {
+      "conditions": [
+        {
+          "biome": [
+            "#bookofdragons:forests",
+            "#bookofdragons:jungles",
+            "minecraft:cherry_grove"
+          ]
+        },
+        {
+          "temperature": {
+            "min": 0.5
+          }
+        },
+        {
+          "sky": "exposed"
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "flowers": {
+      "weight": 40,
+      "group": {
+        "min": 2,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "biome": [
+            "minecraft:flower_forest",
+            "minecraft:meadow",
+            "minecraft:sunflower_plains",
+            "minecraft:cherry_grove",
+            "#bookofdragons:flower_valleys"
+          ]
+        },
+        {
+          "nearby_block": {
+            "is": "#minecraft:flowers",
+            "radius": 4,
+            "min_count": 3
+          }
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "elythia_groves": {
+      "weight": 10,
+      "conditions": [
+        {
+          "dimension": "antarchy:elythia"
+        },
+        {
+          "biome": [
+            "antarchy:peach_forest",
+            "integrated_boogaloo:elythia_prismatic_grove",
+            "antarchy:butterfly_fields"
+          ]
+        },
+        {
+          "sky": "exposed"
+        }
+      ]
+    }
+  },
+  "when": [
+    {
+      "time": "active"
+    }
+  ],
+  "special": [
+    {
+      "near_roost": {
+        "within": 160,
+        "kind": "glade"
+      },
+      "weight": 40
+    },
+    {
+      "weather": "clear",
+      "weight": 10
+    }
+  ]
+}

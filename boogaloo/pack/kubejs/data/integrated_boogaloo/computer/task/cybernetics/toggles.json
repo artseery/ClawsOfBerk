@@ -1,0 +1,21 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_toggles.title",
+  "description": "task.integrated_boogaloo.cybernetics_toggles.description",
+  "icon": "createcybernetics:eyeupgrades_nightvision",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 5,
+  "position": {
+    "x": 2,
+    "y": 2
+  },
+  "shape": "circle",
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:cybernetics/install"
+  ],
+  "objectives": [],
+  "rewards": [],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,13 @@
+{
+  "condition": {
+    "type": "databank:always_true"
+  },
+  "type": {
+    "type": "databank:block",
+    "drop_original_loot_condition": {
+      "type": "databank:always_true"
+    },
+    "hidden_as": "minecraft:oak_leaves",
+    "original": "pastel:purple_leaves"
+  }
+}

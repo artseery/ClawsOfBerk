@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "D": {
+      "item": "antarchy:bluestone_repeater"
+    },
+    "C": {
+      "item": "oritech:magnetic_coil"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "G": {
+      "item": "minecraft:green_dye"
+    }
+  },
+  "pattern": [
+    "DP   ",
+    "PSCG ",
+    " CBC ",
+    " GC  ",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:boneupgrades_boneflex"
+  }
+}

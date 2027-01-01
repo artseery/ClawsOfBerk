@@ -1,0 +1,29 @@
+{
+    "forEntity": "alexscaves:tremorsaurus",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.25
+        },
+        {
+            "type": "abilityAlexsCavesTremorsaurusRoar",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.TremorsaurusEntity",
+            "animationFieldName": "ANIMATION_ROAR",
+            "noArgMethods": [
+                "tryRoar"
+            ],
+            "radius": 8.0,
+            "damage": 20.0,
+            "knockback": 1.6,
+            "cooldown": 120,
+            "soundEventId": "alexscaves:tremorsaurus_roar",
+            "slot": 1
+        }
+    ]
+}

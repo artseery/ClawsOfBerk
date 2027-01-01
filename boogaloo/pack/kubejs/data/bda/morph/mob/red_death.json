@@ -1,0 +1,86 @@
+{
+    "forEntity": "bda:red_death",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 6.0,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 120.0,
+        "minecraft:generic.attack_damage": 12.0,
+        "minecraft:generic.attack_knockback": 3.0,
+        "minecraft:generic.knockback_resistance": 1.0,
+        "minecraft:player.entity_interaction_range": 10.0,
+        "minecraft:player.block_interaction_range": 10.0
+    },
+    "variantNbtStrip": [
+        "RedDeathArenaCenter",
+        "RedDeathBeachAnchor",
+        "RedDeathBiteCooldown",
+        "RedDeathEngaged",
+        "RedDeathFireCooldown",
+        "RedDeathHomeReturnStartedGameTime",
+        "RedDeathIslandReadinessQuarantineSetInvisible",
+        "RedDeathIslandReadinessQuarantineSetInvulnerable",
+        "RedDeathIslandReadinessQuarantineSetNoAi",
+        "RedDeathIslandReadinessQuarantineSuppressedBossEvent",
+        "RedDeathIslandReadinessQuarantined",
+        "RedDeathLastCombatantGameTime",
+        "RedDeathParticipants",
+        "RedDeathReturningHome",
+        "RedDeathRoarCooldown",
+        "RedDeathSandboxSpawn",
+        "RedDeathStaffCommand",
+        "RedDeathStaffOwner",
+        "NoAI",
+        "Invulnerable",
+        "Invisible",
+        "PersistenceRequired"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitBdaRedDeathPose"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true,
+            "velocityAdded": 0.55
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "flySpeed": 0.14,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityBdaRedDeathFlameWall",
+            "slot": 1,
+            "cooldown": 200,
+            "windupTicks": 15,
+            "shots": 12,
+            "intervalTicks": 4
+        },
+        {
+            "type": "abilityBdaRedDeathBite",
+            "slot": 2,
+            "cooldown": 60,
+            "damage": 60.0,
+            "reach": 9.0,
+            "radius": 4.0,
+            "knockback": 2.0
+        },
+        {
+            "type": "abilityBdaRedDeathRoar",
+            "slot": 3,
+            "cooldown": 400,
+            "radius": 24.0,
+            "effectTicks": 160
+        }
+    ]
+}

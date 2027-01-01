@@ -1,0 +1,29 @@
+{
+  "type": "lucky:random",
+  "luck": 2,
+  "chance": 0.3,
+  "outcomes": [
+    {
+      "type": "lucky:group",
+      "luck": 2,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "antarchy:ultimate_helmet"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:ultimate_chestplate"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:ultimate_leggings"
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:ultimate_boots"
+        }
+      ]
+    }
+  ]
+}

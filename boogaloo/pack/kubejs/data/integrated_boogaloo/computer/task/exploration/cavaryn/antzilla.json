@@ -1,0 +1,55 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_antzilla.title",
+  "description": "task.integrated_boogaloo.cavaryn_antzilla.description",
+  "showcase": [
+    "@entity:antarchy:antzilla"
+  ],
+  "icon": "antarchy:fission_heart",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 32,
+  "position": {
+    "x": 5,
+    "y": 5
+  },
+  "shape": "octagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:quiet_hive",
+      "description": "task.integrated_boogaloo.cavaryn_antzilla.goal",
+      "count": 1
+    },
+    {
+      "id": "pincer",
+      "type": "item",
+      "target": "antarchy:antzilla_pincer",
+      "description": "task.integrated_boogaloo.cavaryn_antzilla.pincer",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:exploration/cavaryn/brood_womb"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 800
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:prestige",
+      "mode": "choice"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:antarchy_antzilla"
+    }
+  ],
+  "line_axis": "horizontal"
+}

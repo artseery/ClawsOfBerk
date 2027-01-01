@@ -1,0 +1,440 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_active_cyberware",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_arms",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_auditory",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_burnout",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_cascade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_contagion",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_corrupt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_cyberdeck",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_cyberoptics",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_delay",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_dermal",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_desync",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_drain",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_duration_plus",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_duration_plus_plus",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_efficiency",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_highest_draw",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_intensity_plus",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_internal_organs",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_legs",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_loop",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_malfunction",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_motor_control",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_neural_system",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_overclock",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_persistent",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_ping",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_power_system",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_processor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_purge",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_random_implant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_randomize",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_reboot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_repeat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_silent",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_skeleton",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_spike",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_system_all",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_toggle_off",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_toggle_on",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:microprogram_trace",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:titanium_ingot",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:silicon_wafer",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:processing_unit",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:magnetic_coil",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:bluestone",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:quickhack_shard",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:neuropozyne_autoinjector",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:advanced_computing_engine",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_ramdeck",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_neuralprocessor",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_chipwareslots",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_iceprotocol",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_kerenzikov",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_coaxialport",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_cyberdeck",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lucky:lucky_block",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 24
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:macroprogram_recovery",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:macroprogram_packet_sniffer",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:macroprogram_basic_armor",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:macroprogram_vpn_shroud",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 12
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "antos:floppy_disk",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "antos:floppy_disk": "integrated_boogaloo:rook_login"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 9
+        }
+      ]
+    }
+  ],
+  "random_sequence": "createcybernetics:chests/data_cache"
+}

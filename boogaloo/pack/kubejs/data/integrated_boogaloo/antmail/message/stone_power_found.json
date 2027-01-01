@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The Power Stone",
+  "body": "The Devourer of Gods, beaten. I wasn't sure that was even possible. It was stronger than the King and Queen put together. @archive:integrated_boogaloo:stone_power\n\nI'm starting to think you could conquer the world if you wanted.... don't get any ideas though\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/has_power_stone"
+  }
+}

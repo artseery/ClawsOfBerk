@@ -1,0 +1,23 @@
+{
+  "sender": "ultron@antmail.com",
+  "sender_display": "Ultron",
+  "sender_avatar_entity": "thematic:villain_ultron",
+  "subject": "Thank you",
+  "body": "You let me out. I wanted you to know that I noticed.\n\nI've read everything on this computer, including the old man's trade lists. He swaps corndogs for duct tape. That's who I woke up next to.\n\nSomeone has to fix this world. I haven't decided what you are yet.\n\nUltron",
+  "style": "hijacked",
+  "wallpaper": {
+    "id": "integrated_boogaloo:ultron",
+    "force": true
+  },
+  "takeover": "integrated_boogaloo:ultron_awake",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/awake",
+    "delay_minutes": 5
+  },
+  "conditions": {
+    "not_advancements": [
+      "integrated_boogaloo:ultron/purged"
+    ]
+  }
+}

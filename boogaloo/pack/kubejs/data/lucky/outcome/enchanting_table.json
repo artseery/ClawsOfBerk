@@ -1,0 +1,21 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "minecraft:enchanting_table"
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:bookshelf",
+      "count": 15
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 16
+    }
+  ],
+  "chance": 0.8
+}

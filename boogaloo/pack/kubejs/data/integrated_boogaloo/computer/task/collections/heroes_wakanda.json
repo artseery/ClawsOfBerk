@@ -1,0 +1,84 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.heroes_wakanda.title",
+  "description": "task.integrated_boogaloo.collection.heroes_wakanda.description",
+  "icon": "marvel:black_panther_shuri_chestplate",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 103,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "black_panther_shuri_chestplate",
+      "type": "item",
+      "target": "marvel:black_panther_shuri_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_wakanda.black_panther_shuri_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "kinetic_black_panther_chestplate",
+      "type": "item",
+      "target": "marvel:kinetic_black_panther_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_wakanda.kinetic_black_panther_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "killmonger_chestplate",
+      "type": "item",
+      "target": "marvel:killmonger_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_wakanda.killmonger_chestplate",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

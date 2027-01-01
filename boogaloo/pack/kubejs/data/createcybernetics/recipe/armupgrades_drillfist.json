@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "M": {
+      "item": "oritech:nickel_ingot"
+    },
+    "T": {
+      "item": "antarchy:titanium_bars"
+    },
+    "S": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "A": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "  D  ",
+    " DMD ",
+    "DMTMD",
+    "DPSPD",
+    " AAA "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:armupgrades_drillfist"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_forbidden_friendship.title",
+  "description": "task.integrated_boogaloo.dragon_academy_forbidden_friendship.description",
+  "showcase": [
+    "@item:bookofdragons:dragon_whistle"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 412,
+  "position": {
+    "x": 2,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/dragon_rider"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:dragon_tamer",
+      "description": "task.integrated_boogaloo.dragon_academy_forbidden_friendship.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    },
+    {
+      "type": "item",
+      "item": "bookofdragons:dragon_whistle",
+      "count": 1
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:bda_dragon_training"
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "bookofdragons:dragon_whistle",
+  "archive_entries": [
+    "integrated_boogaloo:bda_dragon_training"
+  ]
+}

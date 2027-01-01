@@ -1,0 +1,210 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Armed and ready!",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:boomstick"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:shotgun_ammo_box"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:scrapper"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:pistol_ammo_box"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:umax_pistol"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:pistol_ammo_box"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:makeshift_rifle"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:rifle_ammo_box"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:greaser_smg"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:pistol_ammo_box"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:m3_carabine"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:rifle_ammo_box"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:gyrojet_pistol"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:special_ammo_box"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:grenade",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:stun_grenade",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:molotov_cocktail",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:nail_bomb",
+              "count": 4
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:boomstick"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:shotgun_shell",
+              "count": 16
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "marvel:winter_soldier_knife",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "marvel:katanas",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "marvel:flamethrower",
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "supplementaries:cannon"
+            },
+            {
+              "type": "lucky:item",
+              "item": "supplementaries:cannonball",
+              "count": 16
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "iceandfire:troll_weapon_hammer",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mutantmonsters:hulk_hammer",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:squidzooka",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:rpo_launcher",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

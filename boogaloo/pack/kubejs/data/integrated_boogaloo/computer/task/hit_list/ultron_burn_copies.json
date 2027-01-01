@@ -1,0 +1,36 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_burn_copies.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_burn_copies.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 425,
+  "position": {
+    "x": 2,
+    "y": 5
+  },
+  "size": 1.0,
+  "availability": "automatic",
+  "line_axis": "vertical",
+  "objectives": [
+    {
+      "id": "purged",
+      "type": "program_ending",
+      "target": "integrated_boogaloo:ultron_trace",
+      "description": "task.integrated_boogaloo.hit_list_ultron_burn_copies.purged",
+      "ending": "purged"
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/ultron_trace"
+  ],
+  "rewards": [
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:ultron/purged"
+    }
+  ],
+  "icon": "antos:computer",
+  "connects": [
+    "integrated_boogaloo:hit_list/ultron_purge"
+  ]
+}

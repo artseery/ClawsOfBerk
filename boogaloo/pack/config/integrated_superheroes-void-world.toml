@@ -1,0 +1,186 @@
+[tier]
+	#Distance from 0,0 where each Void tier starts, tier 0 first. Six values for tiers 0 to 5.
+	ringEdges = [0, 600, 1800, 3600, 6000, 9000]
+	#Minutes spent in the Void on one visit that add one tier for a player (spawns and loot only). 0 turns the time part off.
+	# Default: 10
+	# Range: 0 ~ 1440
+	minutesPerTimeTier = 10
+	#Most tiers time in the Void can add on top of distance.
+	# Default: 5
+	# Range: 0 ~ 5
+	maxTimeTiers = 5
+
+[travel]
+	# Default: 64
+	# Range: 0 ~ 100000
+	arrivalMinRadius = 64
+	# Default: 256
+	# Range: 0 ~ 100000
+	arrivalMaxRadius = 256
+	# Default: 100
+	# Range: 0 ~ 1200
+	arrivalSlowFallTicks = 100
+	#Players below this height in the Void have fallen through and get caught.
+	# Default: 16
+	# Range: -64 ~ 255
+	catchY = 16
+
+[spawns]
+	#Share of natural mob spawns in the Void that go through. Variants come from their own spawner and ignore this.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	naturalSpawnChance = 0.1
+
+[storm]
+	#A roaming Witherstorm lives in the Void whenever a player is there.
+	enabled = true
+	#Stage the roaming storm starts at.
+	# Default: 3
+	# Range: 2 ~ 5
+	startStage = 3
+	#Blocks from a player where the storm appears. Capped to the server view distance so it can be seen.
+	# Default: 160
+	# Range: 48 ~ 512
+	spawnDistance = 160
+	#The storm creeps in over time until it is this many blocks from the nearest player.
+	# Default: 48
+	# Range: 0 ~ 512
+	closestDistance = 48
+	#Blocks per minute the storm closes in while players stay in the Void.
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	approachBlocksPerMinute = 6.0
+	#Most terrain blocks the storm eats per tick.
+	# Default: 24
+	# Range: 0 ~ 256
+	blocksPerTick = 24
+	#Most eaten blocks flying into its mouth at once.
+	# Default: 24
+	# Range: 0 ~ 128
+	maxFlyingBlocks = 24
+	#Minutes before a new storm appears after one is killed or removed.
+	# Default: 60
+	# Range: 0 ~ 10080
+	respawnMinutes = 60
+	#How much the storm has to eat to grow a stage, times its current stage. A block counts 1, a mob 200, a Variant 1000. 0 turns growth off.
+	# Default: 150000
+	# Range: 0 ~ 100000000
+	growthPerStage = 150000
+	#Storm Command Blocks a Witherstorm gives the player who kills it, by the stage it died at. Stage 1 first, five values.
+	commandBlockDrops = [0, 0, 1, 2, 4]
+	#Witherstorm attack damage multiplier by stage. Stage 1 first, five values.
+	stageDamage = [1.0, 1.5, 2.25, 3.0, 4.0]
+
+[pruning]
+	#Pieces of other realities get pruned and fall into the Void near players.
+	enabled = true
+	#Average seconds between pruned pieces falling near each player, by that player's tier, tier 0 first.
+	intervalSeconds = [150, 120, 100, 80, 65, 50]
+	#Random spread on each interval, as a share of it.
+	# Default: 0.25
+	# Range: 0.0 ~ 0.9
+	intervalJitter = 0.25
+	#Ticks of warning (tear, ground marker, sound) before a piece starts falling.
+	# Default: 100
+	# Range: 20 ~ 1200
+	warnTicks = 100
+	#Blocks above the landing spot where the tear opens. Each drop varies this by up to 15.
+	# Default: 135
+	# Range: 40 ~ 300
+	tearHeight = 135
+	#Closest a piece lands to the player it was rolled for.
+	# Default: 24
+	# Range: 4 ~ 256
+	minDistance = 24
+	#Farthest a piece lands from the player it was rolled for.
+	# Default: 80
+	# Range: 8 ~ 256
+	maxDistance = 80
+	#Most pieces warning or falling at once in the Void.
+	# Default: 3
+	# Range: 1 ~ 32
+	maxConcurrent = 3
+	#Chance for each Variant rider slot on a landed piece. Higher tiers get more slots, up to three.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	riderChance = 0.35
+	#Damage at the centre of the landing shockwave, falling off to nothing at its edge.
+	# Default: 8.0
+	# Range: 0.0 ~ 200.0
+	shockwaveDamage = 8.0
+	#Blocks past the edge of the landed piece that the shockwave reaches.
+	# Default: 8
+	# Range: 0 ~ 48
+	shockwaveRadius = 8
+
+[vehicles]
+	#Abandoned Immersive Vehicles turn up around the Void near players, fitted out and fuelled so they can be driven off. Needs Immersive Vehicles.
+	enabled = true
+	#Seconds between vehicle checks for each player.
+	# Default: 20
+	# Range: 1 ~ 3600
+	checkSeconds = 20
+	#Chance a check places a vehicle near that player.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	chancePerCheck = 0.12
+	#Extra chance per check for each Void tier the player is at.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	chancePerTier = 0.01
+	#Share of vehicles that arrive through a tear, already rolling, instead of sitting on the ground.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	tearChance = 0.7
+	#Most unclaimed vehicles loaded in the Void at once. Vehicles a player has driven no longer count.
+	# Default: 6
+	# Range: 0 ~ 64
+	maxLoaded = 6
+	#Most unclaimed vehicles within despawnDistance of one player before no more are placed near them.
+	# Default: 2
+	# Range: 0 ~ 64
+	maxNearPlayer = 2
+	#Closest a vehicle is placed to the player it was rolled for.
+	# Default: 24
+	# Range: 4 ~ 256
+	minDistance = 24
+	#Farthest a vehicle is placed from the player it was rolled for.
+	# Default: 64
+	# Range: 8 ~ 256
+	maxDistance = 64
+	#Lowest share of a full tank a vehicle turns up with.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	fuelMin = 0.15
+	#Highest share of a full tank a vehicle turns up with.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	fuelMax = 0.6
+	#Vehicles that can turn up, as globs matched against pack:vehicle (mtsofficialpack:scout) or the item id (mts:mtsofficialpack.scout_red).
+	allowed = ["*"]
+	#Vehicles that never turn up, same format as allowed. Wins over allowed.
+	denied = ["oamp:ikarus", "oamp:ecoline"]
+	#Lowest player tier where an aircraft can turn up instead of a land vehicle.
+	# Default: 3
+	# Range: 0 ~ 6
+	aircraftMinTier = 3
+	#Chance a vehicle is an aircraft once the tier allows it.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	aircraftChance = 0.15
+	#Unclaimed vehicles farther than this from every player start counting down to despawn.
+	# Default: 96
+	# Range: 16 ~ 1024
+	despawnDistance = 96
+	#Seconds an unclaimed vehicle has to stay far from every player before it despawns. 0 keeps them. Vehicles a player has ridden never despawn.
+	# Default: 180
+	# Range: 0 ~ 86400
+	despawnSeconds = 180
+	#Chance a vehicle coming through a tear has a hostile Variant at the wheel, who gets out once it stops.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	driverChance = 0.15
+	#Chance a vehicle coming through a tear is thrown out of it from above the ground instead of rolling out.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	launchChance = 0.25

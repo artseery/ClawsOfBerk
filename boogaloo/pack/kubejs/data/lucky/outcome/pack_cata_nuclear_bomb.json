@@ -1,0 +1,111 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 0 60 10"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"You have 15 seconds. RUN.\", \"color\": \"yellow\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"NUCLEAR LAUNCH DETECTED\", \"color\": \"red\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/setblock ~2 ~ ~ alexscaves:nuclear_siren"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "alexscaves:nuclear_siren"
+      },
+      "delay": 0,
+      "volume": 4.0,
+      "pitch": 1.0
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "alexscaves:nuclear_siren"
+      },
+      "delay": 60,
+      "volume": 4.0,
+      "pitch": 1.0
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "alexscaves:nuclear_siren"
+      },
+      "delay": 120,
+      "volume": 4.0,
+      "pitch": 1.0
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "alexscaves:nuclear_siren"
+      },
+      "delay": 180,
+      "volume": 4.0,
+      "pitch": 1.0
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:speed",
+        "amplifier": 2,
+        "duration": 400
+      }
+    },
+    {
+      "type": "lucky:command",
+      "command": "/summon alexscaves:nuclear_bomb ~ ~ ~"
+    },
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "10...",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true,
+      "delay": 100
+    },
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "5...",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true,
+      "delay": 200
+    },
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "3...",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true,
+      "delay": 240
+    },
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "1...",
+        "color": "dark_red",
+        "bold": true
+      },
+      "overlay": true,
+      "delay": 280
+    }
+  ]
+}

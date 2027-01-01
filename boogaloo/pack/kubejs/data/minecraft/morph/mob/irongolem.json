@@ -1,0 +1,38 @@
+{
+    "forEntity": "minecraft:iron_golem",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitSink"
+        },
+        {
+            "type": "traitWaterBreather"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 3.0,
+            "damage": 20.0,
+            "knockback": 1.2,
+            "cooldown": 60,
+            "soundEventId": "minecraft:entity.iron_golem.attack",
+            "slot": 1
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.25,
+            "nearEntities": [
+                "minecraft:villager"
+            ]
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.25,
+            "nearEntities": [
+                "minecraft:villager"
+            ],
+            "selfEffectId": "minecraft:hero_of_the_village"
+        }
+    ]
+}

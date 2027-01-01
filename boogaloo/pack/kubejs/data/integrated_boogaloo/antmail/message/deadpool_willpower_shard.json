@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "I was in that movie",
+  "body": "oh no. Oh nonono. You found the green rocks. Do you know who played Hal Jordan in 2011? ME. Well, the guy who plays me. They made the entire suit out of CGI, it bombed so hard that I went back in time in my own movie and shot him in the head while he was reading the script, and that's still the best scene I've ever been in.\n\nSo whatever you build with those, do better than we did. The bar is on the floor, green, and glowing.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/willpower_shard",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.storage_creative_network.title",
+  "description": "task.integrated_boogaloo.storage_creative_network.description",
+  "showcase": [
+    "@recipe:refinedstorage:creative_controller",
+    "@recipe:refinedstorage:creative_wireless_grid",
+    "@recipe:refinedstorage:creative_wireless_autocrafting_monitor",
+    "@recipe:refinedstorage:creative_range_upgrade"
+  ],
+  "icon": "refinedstorage:creative_controller",
+  "program": "integrated_boogaloo:storage",
+  "category": "integrated_boogaloo:storage",
+  "sort_order": 29,
+  "position": {
+    "x": 9,
+    "y": 0
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:storage/disk_infinite",
+    "integrated_boogaloo:hit_list/king",
+    "integrated_boogaloo:hit_list/queen"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "refinedstorage:creative_controller",
+      "description": "task.integrated_boogaloo.storage_creative_network.goal",
+      "count": 1
+    },
+    {
+      "id": "grid",
+      "type": "item",
+      "target": "refinedstorage:creative_wireless_grid",
+      "description": "task.integrated_boogaloo.storage_creative_network.grid",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "monitor",
+      "type": "item",
+      "target": "refinedstorage:creative_wireless_autocrafting_monitor",
+      "description": "task.integrated_boogaloo.storage_creative_network.monitor",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "range",
+      "type": "item",
+      "target": "refinedstorage:creative_range_upgrade",
+      "description": "task.integrated_boogaloo.storage_creative_network.range",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 3000
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,83 @@
+#Antsanity: a random morph and a random twist every Minecraft day.
+[antsanity]
+	#Chance a day is a Double Feature with two twists.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	double_feature_chance = 0.1
+	#How likely a boss morph you've earned is compared to a normal one. 1 is the same odds, 0 is never.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	boss_morph_weight = 0.25
+	#Zombies kept around each player during a Zombie Apocalypse. Lower it if the server struggles.
+	# Default: 35
+	# Range: 0 ~ 100
+	zombies_per_player = 35
+	#Most AntCoins one player can earn from mobs in one Payday.
+	# Default: 150
+	# Range: 0 ~ 100000
+	payday_cap = 150
+	#Least ticks between two Lucky Block events from dying mobs on Piñata Day, for each player. 20 is one second.
+	# Default: 30
+	# Range: 0 ~ 12000
+	pinata_cooldown_ticks = 30
+
+#Lucky Block events that go off while you mine natural blocks outside claims.
+[lucky_events]
+	#One in this many natural blocks sets one off. 0 turns them off.
+	# Default: 150
+	# Range: 0 ~ 1000000
+	odds = 150
+	#Least seconds between two of them for one player.
+	# Default: 60
+	# Range: 0 ~ 86400
+	cooldown_seconds = 60
+	#Lucky Block luck for Terrible, Bad, Normal, Good and Amazing days.
+	luck = [-60, -30, 0, 30, 60]
+
+#Turn a twist off to keep it out of the deck.
+[twists]
+	cats_and_dogs = true
+	red_light = true
+	sharknado = true
+	prime_day = true
+	lucky_rain = true
+	zeus = true
+	long_arms = true
+	midas = true
+	floor_is_lava = true
+	upside_down = true
+	musical_chairs = true
+	moon = true
+	bouncy_castle = true
+	slip_n_slide = true
+	home_run = true
+	sugar_rush = true
+	musical = true
+	big = true
+	small = true
+	explosive = true
+	hydra = true
+	dont_blink = true
+	infernal = true
+	antfestation = true
+	most_wanted = true
+	zombies = true
+	big_head = true
+	dinnerbone = true
+	truce = true
+	payday = true
+	wrong_address = true
+	normal = true
+	pinata = true
+	dragons = true
+	cyber_monday = true
+	armed = true
+	portals = true
+	clear_skies = true
+	duck_and_cover = true
+	in_space = true
+	waka_waka = true
+	mutants = true
+	hitchhikers = true
+	stinky = true
+	spud_day = true

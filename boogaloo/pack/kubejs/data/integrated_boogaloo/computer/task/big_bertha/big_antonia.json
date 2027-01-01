@@ -1,0 +1,42 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.big_bertha_big_antonia.title",
+  "description": "task.integrated_boogaloo.big_bertha_big_antonia.description",
+  "showcase": [
+    "@recipe:antarchy:big_antonia"
+  ],
+  "icon": "antarchy:big_antonia",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 54,
+  "position": {
+    "x": 5,
+    "y": -2
+  },
+  "shape": "pentagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "antarchy:big_antonia",
+      "description": "task.integrated_boogaloo.big_bertha_big_antonia.goal",
+      "count": 1
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:big_bertha/big_bertha"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 5000
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:prestige",
+      "mode": "choice"
+    }
+  ],
+  "line_axis": "horizontal"
+}

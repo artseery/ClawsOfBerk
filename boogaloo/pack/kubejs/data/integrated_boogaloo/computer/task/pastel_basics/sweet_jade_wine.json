@@ -1,0 +1,45 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_sweet_jade_wine.title",
+  "description": "task.integrated_boogaloo.pastel_sweet_jade_wine.description",
+  "showcase": [
+    "@item:pastel:jade_wine",
+    "@item:pastel:moonstruck_nectar"
+  ],
+  "icon": "pastel:jade_wine",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 32,
+  "position": {
+    "x": 2,
+    "y": -2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/suspicious_brew"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:color/sweet_jade_wine",
+      "description": "task.integrated_boogaloo.pastel_sweet_jade_wine.goal",
+      "count": 1
+    },
+    {
+      "id": "nectar",
+      "type": "item",
+      "target": "pastel:moonstruck_nectar",
+      "description": "task.integrated_boogaloo.pastel_sweet_jade_wine.nectar",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ],
+  "line_axis": "horizontal"
+}

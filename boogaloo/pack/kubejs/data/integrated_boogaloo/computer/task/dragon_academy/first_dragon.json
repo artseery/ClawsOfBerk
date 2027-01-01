@@ -1,0 +1,39 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_first_dragon.title",
+  "description": "task.integrated_boogaloo.dragon_academy_first_dragon.description",
+  "showcase": [
+    "@item:bookofdragons:book_of_dragons"
+  ],
+  "icon": "bookofdragons:book_of_dragons",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 399,
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/first_dragon",
+      "description": "task.integrated_boogaloo.dragon_academy_first_dragon.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    },
+    {
+      "type": "item",
+      "item": "bookofdragons:book_of_dragons",
+      "count": 1
+    }
+  ],
+  "line_axis": "horizontal"
+}

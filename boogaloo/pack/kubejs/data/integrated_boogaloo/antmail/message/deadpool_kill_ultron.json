@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Ten minutes on the internet",
+  "body": "Tony Stark built a robot to protect the world and the robot spent ten minutes on the internet and decided the world had to go. FAIR. I read the comments asking for girlfriends in Antarchy and I was ready to end it all too.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/defeated",
+    "delay_minutes": 6
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

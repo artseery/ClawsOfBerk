@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "M": {
+      "item": "antarchy:titanium_bars"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    }
+  },
+  "pattern": [
+    "NPMPN",
+    "PNPNP",
+    "M P M",
+    "PN NP",
+    "MPMPM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:skinupgrades_faceplate"
+  }
+}

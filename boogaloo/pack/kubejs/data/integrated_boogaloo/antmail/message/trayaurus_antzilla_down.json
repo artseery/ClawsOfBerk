@@ -1,0 +1,13 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_display": "Dr. Trayaurus",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "It's very quiet",
+  "body": "My instruments stopped shaking, so I think you won. The whole hive went quiet at once.\n\nDon't leave the body there. Its scales go around Bedrock armor, and the ants will follow whoever wears them. One pincer fits on Big Bertha if you have her. Save the other for the Starlit Factory, because the Cosmic Worm needs it.\n\nI've always wanted an army of ants. I'm a little jealous.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "advancement",
+    "value": "antarchy:quiet_hive",
+    "delay_minutes": 3
+  },
+  "once": true
+}

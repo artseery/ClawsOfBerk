@@ -1,0 +1,292 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.pets_integrated.title",
+  "description": "task.integrated_boogaloo.collection.pets_integrated.description",
+  "icon": "integrated_inventory_pets:pet_leafy",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 605,
+  "position": {
+    "x": 5,
+    "y": 6
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "pet_alien",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_alien",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_alien",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_apple_cow",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_apple_cow",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_apple_cow",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_caramel_cube",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_caramel_cube",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_caramel_cube",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_darkness",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_darkness",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_darkness",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_deep_one",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_deep_one",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_deep_one",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_dimensional_door",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_dimensional_door",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_dimensional_door",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_easter_bunny",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_easter_bunny",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_easter_bunny",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_fairie",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_fairie",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_fairie",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_leafy",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_leafy",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_leafy",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_lucky_block",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_lucky_block",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_lucky_block",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_luxtructosaurus",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_luxtructosaurus",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_luxtructosaurus",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_magnet",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_magnet",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_magnet",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_monolith",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_monolith",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_monolith",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_mussel",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_mussel",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_mussel",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_nightmare",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_nightmare",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_nightmare",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_rainbow_ant",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_rainbow_ant",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_rainbow_ant",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_raycat",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_raycat",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_raycat",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_tornado",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_tornado",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_tornado",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_disco",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_disco",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_disco",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_stratoshark",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_stratoshark",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_stratoshark",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_siren",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_siren",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_siren",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_deadpool",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_deadpool",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_deadpool",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_night_fury",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_night_fury",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_night_fury",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_tardis",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_tardis",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_tardis",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_weeping_angel",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_weeping_angel",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_weeping_angel",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_tremorsaurus",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_tremorsaurus",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_tremorsaurus",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_tremorzilla",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_tremorzilla",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_tremorzilla",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_vesper",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_vesper",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_vesper",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_waystone",
+      "type": "item",
+      "target": "integrated_inventory_pets:pet_waystone",
+      "description": "task.integrated_boogaloo.collection.pets_integrated.pet_waystone",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 2500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

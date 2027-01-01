@@ -1,0 +1,26 @@
+{
+  "name": "computer.integrated_boogaloo.product.furniture.kitchen.name",
+  "description": "computer.integrated_boogaloo.product.furniture.kitchen.description",
+  "category": "furniture",
+  "green_tint": false,
+  "quantity": 2,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 60
+    }
+  ],
+  "thumbnail": {
+    "item": "refurbished_furniture:oak_kitchen_cabinetry"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 16,
+    "player_limit_reset": "minecraft_day"
+  },
+  "variants": {
+    "tag": "integrated_boogaloo:antazon_furniture/kitchen",
+    "mode": "choose"
+  }
+}

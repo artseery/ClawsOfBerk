@@ -1,0 +1,39 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"LUXTRUCTOSAURUS\", \"color\": \"red\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"The earth is shaking\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:entity.ender_dragon.growl"
+      },
+      "delay": 0,
+      "volume": 4.0,
+      "pitch": 0.5
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "alexscaves:luxtructosaurus",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}",
+        "{blockPosZ}+8"
+      ],
+      "delay": 40
+    }
+  ]
+}

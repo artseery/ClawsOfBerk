@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_trace.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_trace.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 420,
+  "position": {
+    "x": 2,
+    "y": 4
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "traced",
+      "type": "advancement",
+      "target": "integrated_boogaloo:ultron/traced",
+      "description": "task.integrated_boogaloo.hit_list_ultron_trace.traced"
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/ultron_uninvited"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "icon": "thematic:ultron_chip"
+}

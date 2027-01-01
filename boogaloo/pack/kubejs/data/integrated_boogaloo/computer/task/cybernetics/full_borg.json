@@ -1,0 +1,43 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_full_borg.title",
+  "description": "task.integrated_boogaloo.cybernetics_full_borg.description",
+  "icon": "createcybernetics:basecyberware_linearframe",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 11,
+  "position": {
+    "x": 4,
+    "y": 1
+  },
+  "availability": "automatic",
+  "shape": "pentagon",
+  "requires": [
+    "integrated_boogaloo:cybernetics/robosurgeon"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "createcybernetics:cyberware/weak_flesh",
+      "description": "task.integrated_boogaloo.cybernetics_full_borg.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_fbc"
+    },
+    {
+      "type": "antcoins",
+      "amount": 250
+    },
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 3
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_village.title",
+  "description": "task.integrated_boogaloo.potato_village.description",
+  "showcase": [
+    "@item:reimaginingpotatoes:toxic_resin",
+    "@item:reimaginingpotatoes:potato_eye"
+  ],
+  "icon": "reimaginingpotatoes:potato_planks",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 2,
+  "position": {
+    "x": 1,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "structure_entered",
+      "target": "reimaginingpotatoes:village_potato",
+      "description": "task.integrated_boogaloo.potato_village.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    }
+  ]
+}

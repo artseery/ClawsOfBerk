@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_vader"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "KBN",
+    " I "
+  ],
+  "key": {
+    "K": {
+      "item": "antarchy:king_scale"
+    },
+    "B": {
+      "item": "pastel:bedrock_boots"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "I": {
+      "item": "integrated_superheroes:imperial_durasteel"
+    }
+  },
+  "result": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darth_vader"
+    },
+    "count": 1
+  }
+}

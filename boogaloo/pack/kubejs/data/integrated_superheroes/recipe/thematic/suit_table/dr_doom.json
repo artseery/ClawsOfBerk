@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_doom"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "marvel:titanium_block"
+    },
+    {
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "item": "thematic:advanced_technology"
+    },
+    {
+      "item": "antarchy:temporal_tuner"
+    },
+    {
+      "item": "marvellegacy:cloth_green"
+    },
+    {
+      "item": "integrated_superheroes:doombot_circuitry"
+    },
+    {
+      "item": "integrated_superheroes:doombot_circuitry"
+    },
+    {
+      "item": "integrated_superheroes:latverian_sigil"
+    },
+    {
+      "item": "integrated_superheroes:latverian_sigil"
+    }
+  ],
+  "results": {
+    "id": "thematic:dr_doom"
+  }
+}

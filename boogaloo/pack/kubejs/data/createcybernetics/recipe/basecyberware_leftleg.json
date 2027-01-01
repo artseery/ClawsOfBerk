@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "A": {
+      "item": "oritech:motor"
+    }
+  },
+  "pattern": [
+    "   PP",
+    "  PNP",
+    " PAP ",
+    " PNP ",
+    "PTT  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:basecyberware_leftleg"
+  }
+}

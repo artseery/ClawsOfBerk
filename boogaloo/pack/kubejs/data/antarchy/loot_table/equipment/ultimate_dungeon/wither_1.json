@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_boots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:blood_crystal_katana",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:nightmare_sword",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

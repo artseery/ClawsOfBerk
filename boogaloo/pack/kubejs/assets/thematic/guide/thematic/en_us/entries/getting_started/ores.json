@@ -1,0 +1,119 @@
+{
+  "name": "Ores",
+  "category": "thematic:getting_started",
+  "icon": "thematic:nth_ore",
+  "sort": 1,
+  "pages": [
+    "Thematic adds various ores that you will need on the way to a suit. Each chart below is read from the world's generation data, so it is always current: the bars show how much of the ore you can expect at each Y level. Hover a level to read it.\n\nThey all require an Iron Pickaxe or greater to mine.",
+    {
+      "type": "ore",
+      "title": "Ruby Ore",
+      "item": "thematic:ruby_ore,thematic:deepslate_ruby_ore,thematic:ruby",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Kryptonite Ore",
+      "item": "thematic:kryptonite_ore,thematic:deepslate_kryptonite_ore,thematic:kryptonite",
+      "link_recipe": true,
+      "text": "Similar to Ancient Debris, it will not spawn exposed to air.\n\nKryptonite will apply [Kryptonite Weakness](abilities/weakness_kryptonite) to nearby Kryptonians up to 24 times, shattering the Kryptonite once fully depleted."
+    },
+    {
+      "type": "ore",
+      "title": "Titanium Ore",
+      "item": "thematic:titanium_ore,thematic:deepslate_titanium_ore,thematic:titanium_ingot",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Nth Ore",
+      "item": "thematic:nth_ore,thematic:deepslate_nth_ore,thematic:nth_metal",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Vibranium Ore",
+      "item": "thematic:vibranium_ore,thematic:vibranium",
+      "link_recipe": true,
+      "text": "Vibranium does not spawn in a Deepslate variant."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:cosmic_debris_block,thematic:cosmic_debris",
+      "link_recipe": true,
+      "text": "Cosmic Debris can be found in the [Meteor](thematic:structures/meteor) structure."
+    },
+    {
+      "type": "ore",
+      "title": "Infernal Fossil Ore",
+      "item": "thematic:infernal_fossil_ore,thematic:infernal_fossil",
+      "link_recipe": true,
+      "text": "Infernal Fossil Ore spawns inside patches of Magma Blocks."
+    },
+    {
+      "type": "ore",
+      "title": "Blood Diamond Ore",
+      "item": "thematic:blood_diamonds_ore,thematic:deepslate_blood_diamonds_ore,thematic:blood_diamond",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Crimson Iron Ore",
+      "item": "thematic:crimson_iron_ore,thematic:deepslate_crimson_iron_ore,thematic:crimson_iron_ingot",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Dark Iron Ore",
+      "item": "thematic:dark_iron_ore,thematic:deepslate_dark_iron_ore,thematic:dark_iron_ingot",
+      "link_recipe": true,
+      "text": "Best around Y -32 to 32; scattered smaller veins down to -64."
+    },
+    {
+      "type": "ore",
+      "title": "Magnesium Ore",
+      "item": "thematic:magnesium_ore,thematic:deepslate_magnesium_ore,thematic:magnesium_ingot",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Peridot Ore",
+      "item": "thematic:peridot_ore,thematic:deepslate_peridot_ore,thematic:peridot",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Sapphire Ore",
+      "item": "thematic:sapphire_ore,thematic:deepslate_sapphire_ore,thematic:sapphire",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Scarlet Emerald Ore",
+      "item": "thematic:scarlet_emeralds_ore,thematic:deepslate_scarlet_emeralds_ore,thematic:scarlet_emerald",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Silver Ore",
+      "item": "thematic:silver_ore,thematic:deepslate_silver_ore,thematic:silver_ingot",
+      "link_recipe": true,
+      "text": "Found anywhere from Y -14 to 232."
+    },
+    {
+      "type": "ore",
+      "title": "Thunder Infused Rock",
+      "item": "thematic:thunder_infused_rock_ore,thematic:deepslate_thunder_infused_rock_ore,thematic:thunder_infused_ingot",
+      "link_recipe": true
+    },
+    {
+      "type": "ore",
+      "title": "Tin Ore",
+      "item": "thematic:tin_ore,thematic:deepslate_tin_ore,thematic:tin_ingot",
+      "link_recipe": true,
+      "text": "Best around Y -24 to 56, with more high up (Y 80 and above)."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

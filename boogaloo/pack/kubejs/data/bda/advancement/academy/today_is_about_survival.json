@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#bda:academy_weapons"
+          },
+          {
+            "items": "#bda:academy_shields"
+          },
+          {
+            "items": "bda:hooligan_bolas"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": false,
+  "parent": "bda:academy/welcome_to_berk"
+}

@@ -1,0 +1,76 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_one_bad_day.title",
+  "description": "task.integrated_boogaloo.hit_list_one_bad_day.description",
+  "showcase": [
+    "@item:thematic:batman",
+    "@entity:thematic:villain_joker"
+  ],
+  "icon": "thematic:batman",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 408,
+  "position": {
+    "x": 8,
+    "y": 3
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/joker"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:heroes/one_bad_day",
+      "description": "task.integrated_boogaloo.hit_list_one_bad_day.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 30
+    }
+  ],
+  "line_axis": "horizontal"
+}

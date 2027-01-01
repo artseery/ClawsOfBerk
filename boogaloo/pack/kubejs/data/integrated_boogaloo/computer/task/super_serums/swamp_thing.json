@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_swamp_thing.title",
+  "description": "task.integrated_boogaloo.super_serums_swamp_thing.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_avatar_of_the_green_alec_holland"
+  ],
+  "icon": "integrated_superheroes:syringe_avatar_of_the_green_alec_holland",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 87,
+  "position": {
+    "x": 9,
+    "y": 4
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_swamp_thing"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_swamp_thing",
+      "description": "task.integrated_boogaloo.super_serums_swamp_thing.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ]
+}

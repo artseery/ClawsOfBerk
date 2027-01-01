@@ -1,0 +1,147 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A butterfly garden!",
+        "color": "light_purple",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:block",
+      "state_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "sizeable_foliage:big_bush"
+        }
+      },
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              4,
+              1,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "lucky:block",
+      "state_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "sizeable_foliage:big_bush"
+        }
+      },
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              4,
+              1,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "lucky:block",
+      "state_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "sizeable_foliage:torchflower_bush"
+        }
+      },
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              4,
+              1,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:butterfly",
+      "reinit": true,
+      "count": 4,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            3,
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:caterpillar",
+      "reinit": true,
+      "count": 2,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  ]
+}

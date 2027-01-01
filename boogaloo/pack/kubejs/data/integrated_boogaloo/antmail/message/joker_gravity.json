@@ -1,0 +1,12 @@
+{
+  "sender": "joker@antmail.com",
+  "sender_display": "J",
+  "sender_avatar_item": "thematic:joker_cards",
+  "subject": "Gravity",
+  "body": "I'm not a schemer. I'm a dog chasing cars. I wouldn't know what to do with one if I caught one.\n\nYour doctor friend, though. The lab, the robot, the little creature called Grim, a book full of everything he's ever learned. Men like that think they're holding the world up. They're not. Madness is like gravity. All it takes is a little push.\n\nJ",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:joker_nobody_panics",
+    "delay_minutes": 40
+  }
+}

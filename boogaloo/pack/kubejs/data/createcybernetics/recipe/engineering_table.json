@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:crafting_table"
+    },
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "I": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "a": {
+      "item": "oritech:processing_unit"
+    }
+  },
+  "pattern": [
+    "II ",
+    "TCT",
+    "aTR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:engineering_table"
+  }
+}

@@ -1,0 +1,34 @@
+{
+    "forEntity": "minecraft:evoker",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.npc.AbstractVillager",
+            "distance": 12.0,
+            "farRunSpeed": 0.5,
+            "nearRunSpeed": 0.5
+        },
+        {
+            "type": "abilityFangLine",
+            "count": 12,
+            "spacing": 1.25,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.evoker.cast_spell",
+            "slot": 1
+        },
+        {
+            "type": "abilitySummonAlly",
+            "mobEntityId": "minecraft:vex",
+            "count": 3,
+            "maxActive": 3,
+            "spawnHeight": 1.0,
+            "lifetimeTicks": 600,
+            "cooldown": 900,
+            "soundEventId": "minecraft:entity.evoker.prepare_summon",
+            "slot": 2
+        }
+    ]
+}

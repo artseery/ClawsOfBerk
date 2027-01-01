@@ -1,0 +1,58 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Something green is coming down\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"INCOMING\", \"color\": \"green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 2 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/particle minecraft:explosion_emitter ~4 ~1 ~4",
+      "delay": 30
+    },
+    {
+      "type": "lucky:command",
+      "command": "/playsound minecraft:entity.generic.explode master @a ~4 ~ ~4 2 0.8",
+      "delay": 30
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fill ~3 ~-1 ~3 ~5 ~-1 ~5 alexscaves:radrock",
+      "delay": 31
+    },
+    {
+      "type": "lucky:command",
+      "command": "/setblock ~4 ~-1 ~4 alexscaves:radrock_uranium_ore",
+      "delay": 32
+    },
+    {
+      "type": "lucky:command",
+      "command": "/setblock ~4 ~ ~4 minecraft:fire",
+      "delay": 32
+    },
+    {
+      "type": "lucky:command",
+      "command": "/summon minecraft:item ~4 ~1 ~3 {Item:{id:\"alexscaves:uranium_shard\",count:3}}",
+      "delay": 34
+    },
+    {
+      "type": "lucky:command",
+      "command": "/summon minecraft:item ~3 ~1 ~4 {Item:{id:\"alexscaves:uranium\",count:1}}",
+      "delay": 34
+    }
+  ]
+}

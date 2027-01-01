@@ -1,0 +1,76 @@
+{
+  "name": "computer.integrated_boogaloo.product.black_market.microprogram.name",
+  "description": "computer.integrated_boogaloo.product.black_market.microprogram.description",
+  "category": "black_market",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 45
+    }
+  ],
+  "unlock_commands": [
+    "integrated_boogaloo:netrunner/fence"
+  ],
+  "unlock_mode": "all",
+  "hidden_until_unlocked": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 3,
+    "player_limit_reset": "minecraft_day"
+  },
+  "item_pool": {
+    "items": [
+      "createcybernetics:microprogram_active_cyberware",
+      "createcybernetics:microprogram_arms",
+      "createcybernetics:microprogram_auditory",
+      "createcybernetics:microprogram_burnout",
+      "createcybernetics:microprogram_cascade",
+      "createcybernetics:microprogram_contagion",
+      "createcybernetics:microprogram_corrupt",
+      "createcybernetics:microprogram_cyberdeck",
+      "createcybernetics:microprogram_cyberoptics",
+      "createcybernetics:microprogram_delay",
+      "createcybernetics:microprogram_dermal",
+      "createcybernetics:microprogram_desync",
+      "createcybernetics:microprogram_drain",
+      "createcybernetics:microprogram_duration_plus",
+      "createcybernetics:microprogram_duration_plus_plus",
+      "createcybernetics:microprogram_efficiency",
+      "createcybernetics:microprogram_highest_draw",
+      "createcybernetics:microprogram_intensity_plus",
+      "createcybernetics:microprogram_internal_organs",
+      "createcybernetics:microprogram_legs",
+      "createcybernetics:microprogram_loop",
+      "createcybernetics:microprogram_malfunction",
+      "createcybernetics:microprogram_motor_control",
+      "createcybernetics:microprogram_neural_system",
+      "createcybernetics:microprogram_overclock",
+      "createcybernetics:microprogram_persistent",
+      "createcybernetics:microprogram_ping",
+      "createcybernetics:microprogram_power_system",
+      "createcybernetics:microprogram_processor",
+      "createcybernetics:microprogram_purge",
+      "createcybernetics:microprogram_random_implant",
+      "createcybernetics:microprogram_randomize",
+      "createcybernetics:microprogram_reboot",
+      "createcybernetics:microprogram_repeat",
+      "createcybernetics:microprogram_silent",
+      "createcybernetics:microprogram_skeleton",
+      "createcybernetics:microprogram_spike",
+      "createcybernetics:microprogram_system_all",
+      "createcybernetics:microprogram_toggle_off",
+      "createcybernetics:microprogram_toggle_on",
+      "createcybernetics:microprogram_trace"
+    ],
+    "count": 1,
+    "mode": "rotate",
+    "rotation": {
+      "picks": 3,
+      "every_minecraft_days": 1,
+      "order": "shuffled"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "computer.integrated_boogaloo.product.materials.titanium_ingot.name",
+  "description": "computer.integrated_boogaloo.product.materials.titanium_ingot.description",
+  "category": "materials",
+  "tags": [
+    "no_deals"
+  ],
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 450
+    }
+  ],
+  "thumbnail": {
+    "item": "antarchy:titanium_ingot"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 16,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "antarchy:titanium_ingot",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Plates",
+  "category": "thematic:getting_started",
+  "icon": "thematic:iron_plate",
+  "sort": 2,
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "thematic:plate_press",
+      "title": "Plates",
+      "text": "Plates are required for various characters and materials in Thematic, including [Technology](getting_started/tech). They can also be made in the Plate Press."
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gold_plate",
+      "recipe2": "thematic:iron_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:crimson_iron_plate",
+      "recipe2": "thematic:dark_iron_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:silver_plate",
+      "recipe2": "thematic:tin_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:amazonium_plate",
+      "recipe2": "thematic:promethium_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gold_titanium_alloy_plate",
+      "recipe2": "thematic:white_dwarf_star_alloy_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:nth_metal_plate",
+      "recipe2": "thematic:atlantean_plate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:adamantium_plate"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

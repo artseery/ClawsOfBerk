@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The skies are yours!!",
+  "body": "You killed the Kraken!! Every form you’ve got with wings can fly for real now, no more flapping like a chicken on fire.\n\nGo on, get up there. Grim wants you to do a fly-by over the lab.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 1,
+    "type": "advancement",
+    "value": "antarchy:davy_jones_locker"
+  }
+}

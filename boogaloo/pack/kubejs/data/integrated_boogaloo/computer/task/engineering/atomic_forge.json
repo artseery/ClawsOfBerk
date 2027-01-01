@@ -1,0 +1,90 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.engineering_atomic_forge.title",
+  "description": "task.integrated_boogaloo.engineering_atomic_forge.description",
+  "showcase": [
+    "@item:oritech:atomic_forge_block",
+    "@recipe:oritech:atomic_forge_block"
+  ],
+  "icon": "oritech:atomic_forge_block",
+  "program": "integrated_boogaloo:engineering",
+  "category": "integrated_boogaloo:engineering",
+  "sort_order": 9,
+  "position": {
+    "x": 8,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:engineering/crimson_gate"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "minecraft:oritech/atomicforge",
+      "description": "task.integrated_boogaloo.engineering_atomic_forge.goal",
+      "count": 1
+    },
+    {
+      "id": "block",
+      "type": "item",
+      "target": "antarchy:blood_crystal_block",
+      "description": "task.integrated_boogaloo.engineering_atomic_forge.block",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "gate",
+      "type": "item",
+      "target": "oritech:flux_gate",
+      "description": "task.integrated_boogaloo.engineering_atomic_forge.gate",
+      "count": 2,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:tech_atomic_forge"
+    }
+  ],
+  "line_axis": "horizontal"
+}

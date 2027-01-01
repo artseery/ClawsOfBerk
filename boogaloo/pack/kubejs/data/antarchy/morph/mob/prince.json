@@ -1,0 +1,46 @@
+{
+    "forEntity": "antarchy:prince",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true,
+            "velocityAdded": 0.55
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityAntarchyRoyalAction",
+            "actionId": "prince_beam",
+            "animControllerName": "main",
+            "animName": "shoot",
+            "range": 28.0,
+            "radius": 1.5,
+            "damage": 50.0,
+            "cooldown": 90,
+            "slot": 1
+        },
+        {
+            "type": "abilityAntarchyRoyalAction",
+            "actionId": "prince_bite",
+            "animControllerName": "main",
+            "animName": "bite",
+            "range": 5.0,
+            "radius": 1.0,
+            "damage": 33.0,
+            "force": 0.35,
+            "cooldown": 300,
+            "slot": 2
+        }
+    ],
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.attack_damage": 9.0
+    }
+}

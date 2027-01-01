@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "mate. MATE.",
+  "body": "I ran that signal three times. It's him!! Big black helmet, breathing like a broken fridge, THAT one!!\n\nThe bad news is Doom's leftover Doombots are still sending your coordinates home, and somebody else is listening. The worse news is I don't think he wants the Gauntlet. I think he wants you.\n\nDon't reply. You're going to reply, aren't you.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:vader_intercept",
+    "delay_minutes": 2
+  }
+}

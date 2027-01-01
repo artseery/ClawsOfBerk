@@ -1,0 +1,159 @@
+{
+  "workstation": "thematic:cosmic_treadmill",
+  "render": {
+    "model": "thematic:star_labs",
+    "scale": 0.9
+  },
+  "looks": [
+    {
+      "model": "thematic:silas_stone",
+      "name": "Silas Stone",
+      "chance": 0.05
+    }
+  ],
+  "clips": {
+    "walk": "brute.walk",
+    "idle": "misc.idle"
+  },
+  "replaces": "thematic:star_labs_scientist",
+  "merchant": {
+    "pick": 5,
+    "trades": [
+      {
+        "buy": "thematic:lightning_shard",
+        "sell": "thematic:flash_statue",
+        "max_uses": 1,
+        "xp": 40,
+        "price_multiplier": 0.25
+      },
+      {
+        "buy": "minecraft:skeleton_skull",
+        "sell": {
+          "item": "thematic:lightning_shard",
+          "count": [
+            2,
+            3
+          ]
+        },
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.15
+      },
+      {
+        "buy": {
+          "item": "minecraft:netherite_ingot",
+          "count": 3
+        },
+        "sell": {
+          "item": "thematic:lightning_shard",
+          "count": [
+            3,
+            4
+          ]
+        },
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.15
+      },
+      {
+        "buy": "alexscaves:uranium",
+        "sell": {
+          "item": "thematic:lightning_shard",
+          "count": [
+            3,
+            4
+          ]
+        },
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.15
+      },
+      {
+        "buy": "pastel:star_fragment",
+        "sell": {
+          "item": "thematic:lightning_shard",
+          "count": [
+            3,
+            4
+          ]
+        },
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.15
+      },
+      {
+        "buy": "oritech:super_ai_chip",
+        "sell": {
+          "item": "thematic:lightning_shard",
+          "count": [
+            3,
+            4
+          ]
+        },
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.15
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 2
+        },
+        "sell": "thematic:retro_computer",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.5
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 3
+        },
+        "sell": "thematic:microscope",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.5
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 4
+        },
+        "sell": "thematic:vaultboy",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.5
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 3
+        },
+        "sell": "thematic:scale",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.5
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 7
+        },
+        "sell": "thematic:flask_set",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 1.25
+      },
+      {
+        "buy": {
+          "item": "minecraft:emerald_block",
+          "count": 2
+        },
+        "sell": "thematic:heart_rate_monitor",
+        "max_uses": 3,
+        "xp": 20,
+        "price_multiplier": 0.5
+      }
+    ]
+  }
+}

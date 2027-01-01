@@ -1,0 +1,396 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.hats_fantasy.title",
+  "description": "task.integrated_boogaloo.collection.hats_fantasy.description",
+  "icon": "hats:demonhorns",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 506,
+  "position": {
+    "x": 6,
+    "y": 5
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "aegishat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/aegishat",
+      "description": "item.hats.aegishat",
+      "count": 1
+    },
+    {
+      "id": "alien_antennae",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/alien_antennae",
+      "description": "item.hats.alien_antennae",
+      "count": 1
+    },
+    {
+      "id": "alienphil",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/alienphil",
+      "description": "item.hats.alienphil",
+      "count": 1
+    },
+    {
+      "id": "amalgalichhat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/amalgalichhat",
+      "description": "item.hats.amalgalichhat",
+      "count": 1
+    },
+    {
+      "id": "angel_and_devil",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/angel_and_devil",
+      "description": "item.hats.angel_and_devil",
+      "count": 1
+    },
+    {
+      "id": "antlers",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/antlers",
+      "description": "item.hats.antlers",
+      "count": 1
+    },
+    {
+      "id": "batwinghat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/batwinghat",
+      "description": "item.hats.batwinghat",
+      "count": 1
+    },
+    {
+      "id": "crystal_horns",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/crystal_horns",
+      "description": "item.hats.crystal_horns",
+      "count": 1
+    },
+    {
+      "id": "demoneyes",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/demoneyes",
+      "description": "item.hats.demoneyes",
+      "count": 1
+    },
+    {
+      "id": "demonhorns",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/demonhorns",
+      "description": "item.hats.demonhorns",
+      "count": 1
+    },
+    {
+      "id": "dragonhead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dragonhead",
+      "description": "item.hats.dragonhead",
+      "count": 1
+    },
+    {
+      "id": "dragonskull",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dragonskull",
+      "description": "item.hats.dragonskull",
+      "count": 1
+    },
+    {
+      "id": "dragonskullender",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dragonskullender",
+      "description": "item.hats.dragonskullender",
+      "count": 1
+    },
+    {
+      "id": "druid_antlers",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/druid_antlers",
+      "description": "item.hats.druid_antlers",
+      "count": 1
+    },
+    {
+      "id": "druid_antlers_rare",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/druid_antlers_rare",
+      "description": "item.hats.druid_antlers_rare",
+      "count": 1
+    },
+    {
+      "id": "eyeholder_beeholder",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eyeholder_beeholder",
+      "description": "item.hats.eyeholder_beeholder",
+      "count": 1
+    },
+    {
+      "id": "eyeholder_dark",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eyeholder_dark",
+      "description": "item.hats.eyeholder_dark",
+      "count": 1
+    },
+    {
+      "id": "eyeholder_evil",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eyeholder_evil",
+      "description": "item.hats.eyeholder_evil",
+      "count": 1
+    },
+    {
+      "id": "eyeholder_warm",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eyeholder_warm",
+      "description": "item.hats.eyeholder_warm",
+      "count": 1
+    },
+    {
+      "id": "eyeholder_xanath",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eyeholder_xanath",
+      "description": "item.hats.eyeholder_xanath",
+      "count": 1
+    },
+    {
+      "id": "fakeblight",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/fakeblight",
+      "description": "item.hats.fakeblight",
+      "count": 1
+    },
+    {
+      "id": "fakefire",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/fakefire",
+      "description": "item.hats.fakefire",
+      "count": 1
+    },
+    {
+      "id": "floatinghearts",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/floatinghearts",
+      "description": "item.hats.floatinghearts",
+      "count": 1
+    },
+    {
+      "id": "floatingstar",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/floatingstar",
+      "description": "item.hats.floatingstar",
+      "count": 1
+    },
+    {
+      "id": "fronthorns",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/fronthorns",
+      "description": "item.hats.fronthorns",
+      "count": 1
+    },
+    {
+      "id": "ghostmask",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/ghostmask",
+      "description": "item.hats.ghostmask",
+      "count": 1
+    },
+    {
+      "id": "gnome",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/gnome",
+      "description": "item.hats.gnome",
+      "count": 1
+    },
+    {
+      "id": "halo",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/halo",
+      "description": "item.hats.halo",
+      "count": 1
+    },
+    {
+      "id": "headbolts",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/headbolts",
+      "description": "item.hats.headbolts",
+      "count": 1
+    },
+    {
+      "id": "hockeymask",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/hockeymask",
+      "description": "item.hats.hockeymask",
+      "count": 1
+    },
+    {
+      "id": "holyhead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/holyhead",
+      "description": "item.hats.holyhead",
+      "count": 1
+    },
+    {
+      "id": "icedragonskull",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/icedragonskull",
+      "description": "item.hats.icedragonskull",
+      "count": 1
+    },
+    {
+      "id": "largehorns",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/largehorns",
+      "description": "item.hats.largehorns",
+      "count": 1
+    },
+    {
+      "id": "medusa",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/medusa",
+      "description": "item.hats.medusa",
+      "count": 1
+    },
+    {
+      "id": "mimic_head",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mimic_head",
+      "description": "item.hats.mimic_head",
+      "count": 1
+    },
+    {
+      "id": "mimic_head_dark",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mimic_head_dark",
+      "description": "item.hats.mimic_head_dark",
+      "count": 1
+    },
+    {
+      "id": "mimic_head_gold",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mimic_head_gold",
+      "description": "item.hats.mimic_head_gold",
+      "count": 1
+    },
+    {
+      "id": "mindflayer",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mindflayer",
+      "description": "item.hats.mindflayer",
+      "count": 1
+    },
+    {
+      "id": "mindflayer_alhoon",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mindflayer_alhoon",
+      "description": "item.hats.mindflayer_alhoon",
+      "count": 1
+    },
+    {
+      "id": "murdered",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/murdered",
+      "description": "item.hats.murdered",
+      "count": 1
+    },
+    {
+      "id": "pinhead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/pinhead",
+      "description": "item.hats.pinhead",
+      "count": 1
+    },
+    {
+      "id": "slime_cube_dnd",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/slime_cube_dnd",
+      "description": "item.hats.slime_cube_dnd",
+      "count": 1
+    },
+    {
+      "id": "slime_head",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/slime_head",
+      "description": "item.hats.slime_head",
+      "count": 1
+    },
+    {
+      "id": "spiderweb",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/spiderweb",
+      "description": "item.hats.spiderweb",
+      "count": 1
+    },
+    {
+      "id": "spyzombie",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/spyzombie",
+      "description": "item.hats.spyzombie",
+      "count": 1
+    },
+    {
+      "id": "unicornhorn",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/unicornhorn",
+      "description": "item.hats.unicornhorn",
+      "count": 1
+    },
+    {
+      "id": "winghat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/winghat",
+      "description": "item.hats.winghat",
+      "count": 1
+    },
+    {
+      "id": "zigzagwitchhat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/zigzagwitchhat",
+      "description": "item.hats.zigzagwitchhat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 2500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

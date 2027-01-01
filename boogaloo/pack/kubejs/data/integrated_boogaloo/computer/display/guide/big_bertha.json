@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "title": "literal:Big Bertha",
+  "width": 250,
+  "height": 200,
+  "elements": [
+    {
+      "type": "text",
+      "x": 6,
+      "y": 4,
+      "width": 76,
+      "text": "literal:Blade",
+      "color": "text"
+    },
+    {
+      "type": "group",
+      "x": 6,
+      "y": 16,
+      "layout": "grid",
+      "columns": 3,
+      "cell_width": 20,
+      "cell_height": 20,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:ultimate_sword",
+          "role": "input",
+          "tooltip": "literal:From: Ultimate Sword"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:basilisk_fang",
+          "role": "input",
+          "tooltip": "literal:From: Basilisk",
+          "task": "integrated_boogaloo:hit_list/basilisk"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:stratoshark_fin",
+          "role": "input",
+          "tooltip": "literal:From: Stratoshark",
+          "task": "integrated_boogaloo:hit_list/stratoshark"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:kraken_tooth",
+          "role": "input",
+          "tooltip": "literal:From: Kraken",
+          "task": "integrated_boogaloo:hit_list/kraken"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:lucid_eye",
+          "role": "input",
+          "tooltip": "literal:From: Lucid",
+          "task": "integrated_boogaloo:hit_list/lucid"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:emperor_scorpion_stinger",
+          "role": "input",
+          "tooltip": "literal:From: Emperor Scorpion",
+          "task": "integrated_boogaloo:hit_list/emperor_scorpion"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "iceandfire:hydra_fang",
+          "role": "input",
+          "tooltip": "literal:From: Hydra",
+          "task": "integrated_boogaloo:hit_list/hydra"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:pure_darkness",
+          "role": "input",
+          "tooltip": "literal:From: Abyssal caves"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:heavyweight",
+          "role": "input",
+          "tooltip": "literal:From: Magnetic caves"
+        }
+      ]
+    },
+    {
+      "type": "arrow",
+      "x": 36,
+      "y": 82,
+      "x2": 36,
+      "y2": 96
+    },
+    {
+      "type": "slot",
+      "x": 26,
+      "y": 100,
+      "item": "antarchy:big_bertha_blade",
+      "role": "output",
+      "task": "integrated_boogaloo:big_bertha/blade"
+    },
+    {
+      "type": "text",
+      "x": 88,
+      "y": 4,
+      "width": 76,
+      "text": "literal:Hilt",
+      "color": "text"
+    },
+    {
+      "type": "group",
+      "x": 88,
+      "y": 16,
+      "layout": "grid",
+      "columns": 3,
+      "cell_width": 20,
+      "cell_height": 20,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:nightmare_scale",
+          "role": "input",
+          "tooltip": "literal:From: Nightmare",
+          "task": "integrated_boogaloo:hit_list/nightmare"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "witchery:demon_heart",
+          "role": "input",
+          "tooltip": "literal:From: A demon"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:molevore_nose",
+          "role": "input",
+          "tooltip": "literal:From: Molevore"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:hercules_horn",
+          "role": "input",
+          "tooltip": "literal:From: Hercules Beetle",
+          "task": "integrated_boogaloo:hit_list/hercules_beetle"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:springbug_leg",
+          "role": "input",
+          "tooltip": "literal:From: Springbug"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:primordial_scute",
+          "role": "input",
+          "tooltip": "literal:From: Primordial caves"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "reimaginingpotatoes:potato_staff",
+          "role": "input",
+          "tooltip": "literal:From: Mega Spud"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:sweet_tooth",
+          "role": "input",
+          "tooltip": "literal:From: Candy cavity"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:heavy_bone",
+          "role": "input",
+          "tooltip": "literal:From: Big dinosaurs"
+        }
+      ]
+    },
+    {
+      "type": "arrow",
+      "x": 118,
+      "y": 82,
+      "x2": 118,
+      "y2": 96
+    },
+    {
+      "type": "slot",
+      "x": 108,
+      "y": 100,
+      "item": "antarchy:big_bertha_hilt",
+      "role": "output",
+      "task": "integrated_boogaloo:big_bertha/hilt"
+    },
+    {
+      "type": "text",
+      "x": 170,
+      "y": 4,
+      "width": 76,
+      "text": "literal:Handle",
+      "color": "text"
+    },
+    {
+      "type": "group",
+      "x": 170,
+      "y": 16,
+      "layout": "grid",
+      "columns": 3,
+      "cell_width": 20,
+      "cell_height": 20,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:mantis_claw",
+          "role": "input",
+          "tooltip": "literal:From: Alpha Mantis",
+          "task": "integrated_boogaloo:hit_list/alpha_mantis"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:brutalfly_wing",
+          "role": "input",
+          "tooltip": "literal:From: Brutalfly",
+          "task": "integrated_boogaloo:hit_list/brutalfly"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "iceandfire:sea_serpent_fang",
+          "role": "input",
+          "tooltip": "literal:From: Sea Serpent",
+          "task": "integrated_boogaloo:hit_list/sea_serpent"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "iceandfire:cyclops_eye",
+          "role": "input",
+          "tooltip": "literal:From: Cyclops",
+          "task": "integrated_boogaloo:hit_list/cyclops"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "kubejs:red_death_fang",
+          "role": "input",
+          "tooltip": "literal:From: Red Death",
+          "task": "integrated_boogaloo:dragon_academy/the_red_death"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:manticore_wing",
+          "role": "input",
+          "tooltip": "literal:From: Manticore",
+          "task": "integrated_boogaloo:hit_list/manticore"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:raygun",
+          "role": "input",
+          "tooltip": "literal:From: Toxic caves"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "alexscaves:immortal_embryo",
+          "role": "input",
+          "tooltip": "literal:From: Primordial caves"
+        },
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "antarchy:cooked_corndog",
+          "role": "input",
+          "tooltip": "literal:From: A snack"
+        }
+      ]
+    },
+    {
+      "type": "arrow",
+      "x": 200,
+      "y": 82,
+      "x2": 200,
+      "y2": 96
+    },
+    {
+      "type": "slot",
+      "x": 190,
+      "y": 100,
+      "item": "antarchy:big_bertha_handle",
+      "role": "output",
+      "task": "integrated_boogaloo:big_bertha/handle"
+    },
+    {
+      "type": "arrow",
+      "x": 36,
+      "y": 128,
+      "x2": 110,
+      "y2": 146
+    },
+    {
+      "type": "arrow",
+      "x": 128,
+      "y": 128,
+      "x2": 128,
+      "y2": 146
+    },
+    {
+      "type": "arrow",
+      "x": 210,
+      "y": 128,
+      "x2": 146,
+      "y2": 146
+    },
+    {
+      "type": "slot",
+      "x": 118,
+      "y": 150,
+      "item": "antarchy:big_bertha",
+      "size": 22,
+      "role": "output",
+      "task": "integrated_boogaloo:big_bertha/big_bertha"
+    },
+    {
+      "type": "text",
+      "x": 6,
+      "y": 176,
+      "width": 238,
+      "text": "literal:Click a part to open the task for whatever drops it.",
+      "color": "muted"
+    }
+  ],
+  "reflow": true,
+  "auto_height": true
+}

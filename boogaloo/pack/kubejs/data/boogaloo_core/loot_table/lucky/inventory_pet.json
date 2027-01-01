@@ -1,0 +1,520 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_ghast",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_creeper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_enderman",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_iron_golem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_snow_golem",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_spider",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_magma_cube",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_sheep",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_cow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_chicken",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_pig",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_squid",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_ocelot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_furnace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_enchanting_table",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_crafting_table",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_chest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_sated_chest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_double_chest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_sated_double_chest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_bed",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_jukebox",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_anvil",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_brewing_stand",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_nether_portal",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_end_portal",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_pingot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_mickerson",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_purplicious_cow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_qcm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_shield",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_moon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_heart",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_dubstep",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_sponge",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_banana",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_blaze",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_mooshroom",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_loot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_juggernaut",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_dingot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_illuminati",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_pacman",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_quiver",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_april_fool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_cheetah",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_house",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_silverfish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_wolf",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_apple",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_torch",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_siamese",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_biome",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_lead",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_saddle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_flying_saddle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_pixie",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_dirt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_cobblestone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_fan",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_aoe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_peaceful",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_100",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_75",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_50",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_25",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_utility",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_mob",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_youtuber",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_meta_special",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_christmas_tree",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_menorah",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_mishumaa_saba",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_politically_correct",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_magnet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_lucky_block",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_monolith",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_dimensional_door",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_apple_cow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_fairie",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_leafy",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_alien",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_caramel_cube",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_darkness",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_deep_one",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_luxtructosaurus",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_mussel",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_nightmare",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_raycat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_tornado",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_disco",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_stratoshark",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_siren",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_deadpool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_night_fury",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_tardis",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_weeping_angel",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_tremorsaurus",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_tremorzilla",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_vesper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_waystone",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

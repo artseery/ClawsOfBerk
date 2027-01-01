@@ -1,0 +1,164 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.records_mixtape.title",
+  "description": "task.integrated_boogaloo.collection.records_mixtape.description",
+  "icon": "antarchy:music_disc_the_queen",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 701,
+  "position": {
+    "x": 1,
+    "y": 7
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "music_disc_fusion",
+      "type": "item",
+      "target": "alexscaves:music_disc_fusion",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_fusion",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_tasty",
+      "type": "item",
+      "target": "alexscaves:music_disc_tasty",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_tasty",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_the_queen",
+      "type": "item",
+      "target": "antarchy:music_disc_the_queen",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_the_queen",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_verdance",
+      "type": "item",
+      "target": "antarchy:music_disc_verdance",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_verdance",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_eulogy",
+      "type": "item",
+      "target": "dog:music_disc_eulogy",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_eulogy",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_buckshot_wonderland",
+      "type": "item",
+      "target": "netherexp:music_disc_buckshot_wonderland",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_buckshot_wonderland",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_credits",
+      "type": "item",
+      "target": "pastel:music_disc_credits",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_credits",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_discovery",
+      "type": "item",
+      "target": "pastel:music_disc_discovery",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_discovery",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_divinity",
+      "type": "item",
+      "target": "pastel:music_disc_divinity",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_divinity",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_mass_destruction",
+      "type": "item",
+      "target": "scguns:music_disc_mass_destruction",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_mass_destruction",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_mass_destruction_extended",
+      "type": "item",
+      "target": "scguns:music_disc_mass_destruction_extended",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_mass_destruction_extended",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_mass_production",
+      "type": "item",
+      "target": "scguns:music_disc_mass_production",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_mass_production",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "music_disc_sojourn",
+      "type": "item",
+      "target": "vista:music_disc_sojourn",
+      "description": "task.integrated_boogaloo.collection.records_mixtape.music_disc_sojourn",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 3000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

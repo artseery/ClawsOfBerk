@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.witchery_colored_sapling.title",
+  "description": "task.integrated_boogaloo.witchery_colored_sapling.description",
+  "showcase": [
+    "@item:pastel:magenta_sapling",
+    "@recipe:pastel:magenta_sapling"
+  ],
+  "icon": "pastel:magenta_sapling",
+  "program": "integrated_boogaloo:witchcraft",
+  "category": "integrated_boogaloo:witchcraft",
+  "sort_order": 3,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:witchery_basics/oven"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "pastel:colored_saplings",
+      "description": "task.integrated_boogaloo.witchery_colored_sapling.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_pigment",
+    "integrated_boogaloo:pastel_color_mixing"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 10
+    }
+  ],
+  "line_axis": "vertical"
+}

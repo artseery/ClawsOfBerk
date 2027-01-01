@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "reimaginingpotatoes"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "reimaginingpotatoes:potato_battery"
+    },
+    "T": {
+      "item": "minecraft:poisonous_potato"
+    },
+    "I": {
+      "item": "createcybernetics:bodypart_intestines"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "  PPG",
+    " PTTP",
+    "PIBTP",
+    "PRRP ",
+    "GPP  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "boogaloo_core:potato_battery_implant"
+  }
+}

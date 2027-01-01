@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "thematic:tree_willow",
+    "thematic:tree_driftwood"
+  ],
+  "steps": "vegetal_decoration"
+}

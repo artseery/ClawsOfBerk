@@ -1,0 +1,11 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 1.4,
+  "outcomes": [
+    {
+      "type": "lucky:entity",
+      "entity_type": "minecraft:warden"
+    }
+  ]
+}

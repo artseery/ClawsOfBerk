@@ -1,0 +1,15 @@
+{
+    "forEntity": "minecraft:tadpole",
+    "traits": [
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 2.0,
+            "landMultiplier": 0.05,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "traitWaterBreather",
+            "suffocatesOnLand": true
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:ouranwood_forest",
+    "antarchy:primordial_massif",
+    "antarchy:shelfback_highlands",
+    "integrated_boogaloo:elythia_ginkgo_grove",
+    "antarchy:zebra_scarps"
+  ],
+  "spawners": {
+    "type": "wan_ancient_beasts:soarer",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+    "forEntity": "alexscaves:brainiac",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "alexscaves:irradiated"
+            ]
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.5,
+            "damage": 35.0,
+            "arcDegrees": 100.0,
+            "cooldown": 40,
+            "soundEventId": "alexscaves:brainiac_attack",
+            "slot": 1
+        },
+        {
+            "type": "abilityGrapple",
+            "range": 7.0,
+            "damage": 30.0,
+            "pullDurationTicks": 10,
+            "cooldown": 120,
+            "soundEventId": "alexscaves:brainiac_lick",
+            "slot": 2
+        },
+        {
+            "type": "abilitySelfBuff",
+            "effectId": "minecraft:strength",
+            "amplifier": 0,
+            "durationTicks": 200,
+            "cooldown": 600,
+            "soundEventId": "minecraft:entity.generic.drink",
+            "slot": 3
+        }
+    ]
+}

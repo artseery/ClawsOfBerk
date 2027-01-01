@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "T": {
+      "item": "minecraft:iron_nugget"
+    },
+    "E": {
+      "item": "antarchy:bluestone_torch"
+    },
+    "V": {
+      "item": "minecraft:light_blue_dye"
+    }
+  },
+  "pattern": [
+    "     ",
+    "NTNTN",
+    "PPPVT",
+    "PSEPN",
+    "VPPPT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:muscleupgrades_wiredreflexes"
+  }
+}

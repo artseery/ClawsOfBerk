@@ -1,0 +1,11 @@
+{
+    "forEntity": "minecraft:armadillo",
+    "traits": [
+        {
+            "type": "abilityCurlUp",
+            "amplifier": 1,
+            "soundEventId": "minecraft:entity.armadillo.roll",
+            "slot": 1
+        }
+    ]
+}

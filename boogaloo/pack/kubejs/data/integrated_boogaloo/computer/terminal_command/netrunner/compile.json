@@ -1,0 +1,14 @@
+{
+  "command": "compile",
+  "arguments": [
+    "*"
+  ],
+  "variadic": true,
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ]
+  },
+  "action": "boogaloo_core:compile",
+  "once": false
+}

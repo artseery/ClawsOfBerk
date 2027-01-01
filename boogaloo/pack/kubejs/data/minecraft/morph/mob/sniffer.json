@@ -1,0 +1,23 @@
+{
+    "forEntity": "minecraft:sniffer",
+    "traits": [
+        {
+            "type": "abilityConvertItem",
+            "conversions": [
+                {
+                    "outputs": [
+                        "minecraft:torchflower_seeds",
+                        "minecraft:pitcher_pod"
+                    ],
+                    "hunger": 6,
+                    "requiresBlockBelow": [
+                        "#minecraft:sniffer_diggable_block"
+                    ]
+                }
+            ],
+            "cooldown": 2400,
+            "soundEventId": "minecraft:entity.sniffer.digging",
+            "slot": 1
+        }
+    ]
+}

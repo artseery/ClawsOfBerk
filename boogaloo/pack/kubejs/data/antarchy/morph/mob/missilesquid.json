@@ -1,0 +1,38 @@
+{
+    "forEntity": "antarchy:missile_squid",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitMoistSkin"
+        },
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 2.5,
+            "landMultiplier": 0.1
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityRide",
+            "range": 6.0,
+            "damagePerTick": 2.0,
+            "damageIntervalTicks": 15,
+            "maxDurationTicks": 100,
+            "soundEventId": "antarchy:missile_squid_attack",
+            "slot": 1
+        }
+    ]
+}

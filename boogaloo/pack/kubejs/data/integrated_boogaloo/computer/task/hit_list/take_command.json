@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_take_command.title",
+  "description": "task.integrated_boogaloo.hit_list_take_command.description",
+  "showcase": [
+    "@recipe:iceandfire:dragon_stick"
+  ],
+  "icon": "iceandfire:dragon_stick",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 336,
+  "position": {
+    "x": 4,
+    "y": 4
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/dragon_egg"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "iceandfire:dragon_stick",
+      "description": "task.integrated_boogaloo.hit_list_take_command.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:iaf_tamed_dragons"
+    }
+  ],
+  "line_axis": "horizontal"
+}

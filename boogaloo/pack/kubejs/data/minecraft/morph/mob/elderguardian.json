@@ -1,0 +1,50 @@
+{
+    "forEntity": "minecraft:elder_guardian",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.animal.Dolphin",
+            "distance": 8.0,
+            "farRunSpeed": 1.0,
+            "nearRunSpeed": 1.0
+        },
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 3.0,
+            "landMultiplier": 0.1
+        },
+        {
+            "type": "traitWaterBreather",
+            "suffocatesOnLand": true
+        },
+        {
+            "type": "abilityBeam",
+            "range": 16.0,
+            "width": 0.5,
+            "damage": 20.0,
+            "damageType": "magic",
+            "particleId": "minecraft:bubble",
+            "cooldown": 60,
+            "soundEventId": "minecraft:entity.guardian.attack",
+            "slot": 1
+        },
+        {
+            "type": "abilityAreaEffect",
+            "radius": 10.0,
+            "effectId": "minecraft:slowness",
+            "durationTicks": 200,
+            "amplifier": 1,
+            "particleId": "minecraft:bubble_pop",
+            "cooldown": 400,
+            "soundEventId": "minecraft:entity.elder_guardian.curse",
+            "slot": 2
+        },
+        {
+            "type": "traitThorns",
+            "damage": 3.0
+        }
+    ]
+}

@@ -1,0 +1,206 @@
+{
+  "type": "lucky:random",
+  "outcomes": [
+    {
+      "type": "lucky:group",
+      "luck": 0,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:wooden_sword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:wooden_shovel"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:wooden_pickaxe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:wooden_axe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:wooden_hoe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:wood_longsword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:wood_spear"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:wood_dagger"
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "luck": 0,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:stone_sword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:stone_shovel"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:stone_pickaxe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:stone_axe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:stone_hoe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:stone_longsword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:stone_spear"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:stone_dagger"
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "luck": 1,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_sword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_shovel"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_pickaxe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_axe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_hoe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:gold_longsword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:gold_spear"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:gold_dagger"
+        }
+      ]
+    },
+    {
+      "type": "lucky:random",
+      "luck": 1,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:iron_sword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:iron_shovel"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:iron_axe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:iron_hoe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:iron_longsword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:iron_spear"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:iron_dagger"
+        }
+      ],
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "lucky:random",
+      "luck": 2,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_sword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_shovel"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_pickaxe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_axe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_hoe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:diamond_longsword"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:diamond_spear"
+        },
+        {
+          "type": "lucky:item",
+          "item": "fight_club:diamond_dagger"
+        }
+      ],
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    }
+  ],
+  "chance": 1.0
+}

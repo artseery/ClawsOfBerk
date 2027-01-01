@@ -1,0 +1,24 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Found the temple!",
+  "body": "Three Stones!! You're actually doing this, mate.\n\nI think I've found where the Soul Stone is kept. There's a temple hanging off the roof of the Underside, right on the tip of an upside-down mountain over the dream dunes. Craig is dropping a map off now. @archive:integrated_boogaloo:survey_soul_temple\n\nSomebody lives up there. Well. Sort of lives. He knows how the Stone works and he'll tell you, but I don't think it's going to be anything nice. Be polite to him.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/three_stones"
+  },
+  "conditions": {
+    "dimension": "antarchy:thoraxis"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "explorer_map": "boogaloo_core:soul_temple",
+        "dimension": "antarchy:thoraxis",
+        "name": "item.integrated_boogaloo.soul_temple_map"
+      }
+    ]
+  }
+}

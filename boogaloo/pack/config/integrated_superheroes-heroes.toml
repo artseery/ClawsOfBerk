@@ -1,0 +1,6409 @@
+[spiderPowersPeterParker]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.04
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.04
+	# Default: 0.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 0.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.16;ADD_VALUE", "sinew:air_speed;0.02;ADD_VALUE"]
+	# Default: 2
+	# Range: 0 ~ 255
+	strengthLevel = 2
+
+[weaponXLogan]
+	# Default: 18.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 18.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 5.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 21.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 21.0
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	clawAttackBaseDamage = 22.0
+	# Default: 0.025
+	# Range: 0.0 ~ 1.0
+	regenPercentOfMaxHealthPerSecond = 0.025
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:healing_received;0.6;ADD_VALUE", "apothic_attributes:crit_damage;0.4;ADD_VALUE"]
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	revive1DownedSeconds = 5.0
+	# Default: 0.4
+	# Range: 0.01 ~ 1.0
+	revive1StandHealthFraction = 0.4
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+
+[superSoldierSteveRogers]
+	# Default: 27.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 27.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 30.0
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	shieldChargeShieldMultiplier = 1.5
+	# Default: 1.8
+	# Range: 0.0 ~ 10.0
+	shieldChargeSpeed = 1.8
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	shieldChargeCooldownSeconds = 8.0
+	# Default: 12.0
+	# Range: 0.0 ~ 64.0
+	rallyRadius = 12.0
+	# Default: 200
+	# Range: 0 ~ 12000
+	rallyDurationTicks = 200
+	# Default: 45.0
+	# Range: 0.0 ~ 600.0
+	rallyCooldownSeconds = 45.0
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	crouchJumpMultiplier = 3.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:healing_received;0.3;ADD_VALUE", "minecraft:generic.knockback_resistance;0.2;ADD_VALUE"]
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	# Default: 70.0
+	# Range: 0.0 ~ 10000.0
+	shieldChargeDamage = 70.0
+
+[heartShapedHerbTchalla]
+	# Default: 32.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 32.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 5.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 42.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	pounceCooldownSeconds = 6.0
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	clawSwipeCooldownSeconds = 4.0
+	# Default: 600.0
+	# Range: 0.0 ~ 36000.0
+	ancestralPlaneCooldownSeconds = 600.0
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	arrowDeflectChance = 0.6
+	# Default: 24.0
+	# Range: 0.0 ~ 128.0
+	heightenedSensesRadius = 24.0
+	# Default: 100
+	# Range: 0 ~ 1200
+	clawSwipeBleedTicks = 100
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:crit_chance;0.08;ADD_VALUE", "apothic_attributes:crit_damage;0.3;ADD_VALUE"]
+	# Default: 2
+	# Range: 0 ~ 255
+	strengthLevel = 2
+	# Default: 83.0
+	# Range: 0.0 ~ 10000.0
+	pounceDamage = 83.0
+	# Default: 111.0
+	# Range: 0.0 ~ 10000.0
+	clawSwipeDamage = 111.0
+
+[weaponXWadeWilson]
+	# Default: 32.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 32.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 28.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 28.0
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	regenPercentOfMaxHealthPerSecond = 0.02
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:healing_received;0.4;ADD_VALUE", "apothic_attributes:crit_damage;0.4;ADD_VALUE"]
+	# Default: 8
+	# Range: 1 ~ 64
+	unloadShots = 8
+	# Default: 24.0
+	# Range: 1.0 ~ 128.0
+	unloadRange = 24.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	unloadCooldownSeconds = 6.0
+	# Default: 1.5
+	# Range: 0.1 ~ 10.0
+	unloadFireRateMultiplier = 1.5
+	# Default: 3.0
+	# Range: 0.1 ~ 60.0
+	unloadMaxSeconds = 3.0
+	# Default: 3
+	# Range: 1 ~ 64
+	unloadMinShots = 3
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	gunDamageBonus = 0.25
+	# Default: 3.5
+	# Range: 0.5 ~ 16.0
+	grenadeRadius = 3.5
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	grenadeFumbleChance = 0.08
+	# Default: 10.5
+	# Range: 0.0 ~ 10000.0
+	grenadeFumbleSelfDamage = 10.5
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	grenadeCooldownSeconds = 8.0
+	# Default: 5
+	# Range: 1 ~ 30
+	retconSeconds = 5
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	retconHealCap = 6.0
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	retconCooldownSeconds = 20.0
+	# Default: 300.0
+	# Range: 0.0 ~ 6000.0
+	smashCutCooldownSeconds = 300.0
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	pauseMenuRadius = 8.0
+	# Default: 3.0
+	# Range: 0.5 ~ 60.0
+	pauseMenuSeconds = 3.0
+	# Default: 30.0
+	# Range: 0.0 ~ 600.0
+	pauseMenuCooldownSeconds = 30.0
+	# Default: 10.0
+	# Range: 0.0 ~ 120.0
+	readTheScriptWindowSeconds = 10.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	readTheScriptCooldownSeconds = 8.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	narrationCooldownSeconds = 8.0
+	# Default: 16.0
+	# Range: 0.0 ~ 128.0
+	narrationRange = 16.0
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	revive1DownedSeconds = 3.0
+	# Default: 0.5
+	# Range: 0.01 ~ 1.0
+	revive1StandHealthFraction = 0.5
+	# Default: 180.0
+	# Range: 1.0 ~ 86400.0
+	reviveStackDecaySeconds = 180.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	regenPauseAfterReviveSeconds = 5.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	snapReformSeconds = 10.0
+	# Default: 30.0
+	# Range: 1.0 ~ 600.0
+	nahButtonTimeoutSeconds = 30.0
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	rageQuitRadius = 6.0
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	rageQuitKnockback = 2.0
+	# Default: 4.0
+	# Range: 0.5 ~ 30.0
+	rageQuitCrackSeconds = 4.0
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	rageQuitCooldownSeconds = 20.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	unloadDamagePerShot = 20.0
+	# Default: 68.0
+	# Range: 0.0 ~ 10000.0
+	grenadeDamage = 68.0
+	# Default: 51.0
+	# Range: 0.0 ~ 10000.0
+	rageQuitDamage = 51.0
+
+[superSpeedPietroMaximoff]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 14.0
+	# Default: 10.0
+	# Range: 1.0 ~ 20.0
+	speedForceMaxRate = 10.0
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	speedForceStartRate = 2.0
+	# Default: 0.5
+	# Range: 0.05 ~ 5.0
+	speedForceScrollStep = 0.5
+	# Default: 0.02
+	# Range: 0.0 ~ 10.0
+	speedForceExhaustionPerRatePerTick = 0.02
+	# Default: 64.0
+	# Range: 1.0 ~ 160.0
+	bulletTimeRadius = 64.0
+	# Default: 0.1
+	# Range: 0.05 ~ 1.0
+	bulletTimeRate = 0.1
+	# Default: 240
+	# Range: 20 ~ 12000
+	bulletTimeDurationTicks = 240
+	# Default: 60.0
+	# Range: 0.0 ~ 600.0
+	bulletTimeCooldownSeconds = 60.0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	sonicBoomDamageAtMinRate = 30.0
+	# Default: 5.0
+	# Range: 0.0 ~ 32.0
+	sonicBoomRadius = 5.0
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	sonicBoomMinimumRate = 3.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	sonicBoomCooldownSeconds = 6.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.16;ADD_VALUE"]
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+
+[opticBlastsScottSummers]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 2.8
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 2.8
+	# Default: 64.0
+	# Range: 1.0 ~ 256.0
+	opticBlastRange = 64.0
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	opticBlastCooldownSeconds = 3.0
+	# Default: 18.0
+	# Range: 1.0 ~ 64.0
+	wideBlastRange = 18.0
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	wideBlastCooldownSeconds = 4.0
+	# Default: 70.0
+	# Range: 0.0 ~ 10000.0
+	opticBlastDamagePerHit = 70.0
+	# Default: 20
+	# Range: 1 ~ 200
+	opticBlastDurationTicks = 20
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	wideBlastDamagePerHit = 60.0
+	# Default: 14
+	# Range: 1 ~ 200
+	wideBlastDurationTicks = 14
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	uncontrolledBeamDamagePerHit = 60.0
+	# Default: 40.0
+	# Range: 1.0 ~ 256.0
+	uncontrolledBeamRange = 40.0
+	# Default: 5
+	# Range: 0 ~ 60
+	beamFireSeconds = 5
+	# Default: 1.5
+	# Range: 0.0 ~ 8.0
+	beamTerrainRadius = 1.5
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	beamBlockDropChance = 0.1
+	# Default: 50.0
+	# Range: 0.0 ~ 3600000.0
+	beamMaxBlockBlastResistance = 50.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:crit_chance;0.12;ADD_VALUE", "apothic_attributes:armor_pierce;10.0;ADD_VALUE"]
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+
+[binaryCarolDanvers]
+	# Default: 64.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 64.0
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 8.0
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 3.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 126.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 126.0
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.1
+	# Default: 64.0
+	# Range: 1.0 ~ 256.0
+	photonBlastRange = 64.0
+	# Default: 2.0
+	# Range: 0.0 ~ 600.0
+	photonBlastCooldownSeconds = 2.0
+	# Default: 300
+	# Range: 20 ~ 12000
+	binaryModeDurationTicks = 300
+	# Default: 38.0
+	# Range: 0.0 ~ 10000.0
+	binaryModeAuraDamage = 38.0
+	# Default: 6.0
+	# Range: 0.0 ~ 32.0
+	binaryModeAuraRadius = 6.0
+	# Default: 120.0
+	# Range: 0.0 ~ 3600.0
+	binaryModeCooldownSeconds = 120.0
+	# Default: 3.0
+	# Range: 0.0 ~ 10.0
+	cosmicDashSpeed = 3.0
+	# Default: 90.0
+	# Range: 0.0 ~ 10000.0
+	cosmicDashDamage = 90.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	cosmicDashCooldownSeconds = 5.0
+	# Default: 90.0
+	# Range: 0.0 ~ 10000.0
+	photonBlastDamagePerHit = 90.0
+	# Default: 2.5
+	# Range: 0.0 ~ 10.0
+	photonBlastTerrainRadius = 2.5
+	# Default: 24
+	# Range: 1 ~ 200
+	photonBlastDurationTicks = 24
+	# Default: 8
+	# Range: 0 ~ 60
+	photonBlastFireSeconds = 8
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:armor_shred;0.8;ADD_VALUE", "apothic_attributes:crit_damage;0.6;ADD_VALUE"]
+	# Default: 2
+	# Range: 0 ~ 255
+	strengthLevel = 2
+
+#Iron Man / War Machine suit stats, one section per suit.
+#Armor values are per piece; armorToughness is added on every piece.
+#repulsorDamage and unibeamDamage also apply to sentry suits wearing that mark.
+#flightSpeed multiplies horizontal flying speed while the full suit is worn (Marvel's own Mk19 2x stacks on top).
+#reactorOutput is FE per tick the arc reactor adds to the whole suit while worn; reactorCap is the share
+#of the bar (0-1) it refills to. Above the cap only chargers, Veronica or lightning add power.
+[ironMan]
+	#Damage per flame from the Mk1 flamethrower (Marvel default: 2).
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	flamethrowerDamage = 4.0
+	#Enchanting table enchantability of every Iron Man, War Machine and Iron Patriot piece.
+	# Default: 15
+	# Range: 1 ~ 100
+	enchantability = 15
+	#Suits that still ice up and lose flight above their ceiling (Y 256, Mk2 Y 128). Every other suit flies as high as it likes.
+	icingSuits = ["iron_man_mark_1", "iron_man_mark_2", "iron_man_mark_3", "iron_man_mark_5", "iron_man_mark_6", "war_machine_mark_1"]
+
+	[ironMan.iron_man_mark_1]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 3.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 8.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 6.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 3.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 1.0
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 0.0
+		# Default: 15
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 15
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 0.0
+		# Default: 1.0
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.0
+		# Default: 20
+		# Range: > 0
+		reactorOutput = 20
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.3
+
+	[ironMan.iron_man_mark_2]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 3.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 8.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 6.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 3.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 2.0
+		# Default: 10.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 10.0
+		# Default: 15
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 15
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 0.0
+		# Default: 1.03
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.03
+		# Default: 40
+		# Range: > 0
+		reactorOutput = 40
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.4
+
+	[ironMan.iron_man_mark_3]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 8.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 6.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 3.0
+		# Default: 2.2
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 2.2
+		# Default: 11.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 11.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 0.0
+		# Default: 1.08
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.08
+		# Default: 50
+		# Range: > 0
+		reactorOutput = 50
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.4
+
+	[ironMan.iron_man_mark_5]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 9.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 6.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 3.0
+		# Default: 2.4
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 2.4
+		# Default: 11.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 11.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 0.0
+		# Default: 1.13
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.13
+		# Default: 65
+		# Range: > 0
+		reactorOutput = 65
+		# Default: 0.45
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.45
+
+	[ironMan.iron_man_mark_6]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 9.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 3.0
+		# Default: 2.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 2.6
+		# Default: 12.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 12.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 0.0
+		# Default: 1.19
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.19
+		# Default: 80
+		# Range: > 0
+		reactorOutput = 80
+		# Default: 0.45
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.45
+
+	[ironMan.iron_man_mark_7]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 9.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.0
+		# Default: 13.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 13.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 40.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 40.0
+		# Default: 1.26
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.26
+		# Default: 120
+		# Range: > 0
+		reactorOutput = 120
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.5
+
+	[ironMan.iron_man_mark_11]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.1
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.1
+		# Default: 14.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 14.0
+		# Default: 13
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 13
+		# Default: 42.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 42.0
+		# Default: 1.33
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.33
+		# Default: 150
+		# Range: > 0
+		reactorOutput = 150
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.5
+
+	[ironMan.iron_man_mark_15]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.2
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.2
+		# Default: 15.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 15.0
+		# Default: 13
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 13
+		# Default: 46.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 46.0
+		# Default: 1.4
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.4
+		# Default: 180
+		# Range: > 0
+		reactorOutput = 180
+		# Default: 0.55
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.55
+
+	[ironMan.iron_man_mark_17]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.25
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.25
+		# Default: 17.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 17.0
+		# Default: 13
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 13
+		# Default: 102.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 102.0
+		# Default: 1.48
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.48
+		# Default: 210
+		# Range: > 0
+		reactorOutput = 210
+		# Default: 0.55
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.55
+
+	[ironMan.iron_man_mark_19]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.3
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.3
+		# Default: 19.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 19.0
+		# Default: 12
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 12
+		# Default: 57.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 57.0
+		# Default: 1.56
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.56
+		# Default: 240
+		# Range: > 0
+		reactorOutput = 240
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.6
+
+	[ironMan.iron_man_mark_20]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.35
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.35
+		# Default: 20.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 20.0
+		# Default: 12
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 12
+		# Default: 65.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 65.0
+		# Default: 1.64
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.64
+		# Default: 270
+		# Range: > 0
+		reactorOutput = 270
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.6
+
+	[ironMan.iron_man_mark_21]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.4
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.4
+		# Default: 22.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 22.0
+		# Default: 12
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 12
+		# Default: 73.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 73.0
+		# Default: 1.73
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.73
+		# Default: 300
+		# Range: > 0
+		reactorOutput = 300
+		# Default: 0.65
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.65
+
+	[ironMan.iron_man_mark_22]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 3.5
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.5
+		# Default: 24.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 24.0
+		# Default: 12
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 12
+		# Default: 82.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 82.0
+		# Default: 1.81
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.81
+		# Default: 400
+		# Range: > 0
+		reactorOutput = 400
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.7
+
+	[ironMan.iron_man_mark_23]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 11.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 11.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 3.55
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.55
+		# Default: 27.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 27.0
+		# Default: 11
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 11
+		# Default: 93.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 93.0
+		# Default: 1.9
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.9
+		# Default: 450
+		# Range: > 0
+		reactorOutput = 450
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.7
+
+	[ironMan.iron_man_mark_24]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 3.8
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.8
+		# Default: 29.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 29.0
+		# Default: 11
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 11
+		# Default: 104.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 104.0
+		# Default: 1.7
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.7
+		# Default: 500
+		# Range: > 0
+		reactorOutput = 500
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.7
+
+	[ironMan.iron_man_mark_25]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 11.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 11.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 3.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.6
+		# Default: 31.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 31.0
+		# Default: 11
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 11
+		# Default: 115.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 115.0
+		# Default: 2.09
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.09
+		# Default: 550
+		# Range: > 0
+		reactorOutput = 550
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.75
+
+	[ironMan.iron_man_mark_28]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.0
+		# Default: 34.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 34.0
+		# Default: 10
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 10
+		# Default: 128.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 128.0
+		# Default: 2.18
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.18
+		# Default: 620
+		# Range: > 0
+		reactorOutput = 620
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.75
+
+	[ironMan.iron_man_mark_30]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.1
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.1
+		# Default: 37.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 37.0
+		# Default: 10
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 10
+		# Default: 141.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 141.0
+		# Default: 2.28
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.28
+		# Default: 700
+		# Range: > 0
+		reactorOutput = 700
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.8
+
+	[ironMan.iron_man_mark_33]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.25
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.25
+		# Default: 40.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 40.0
+		# Default: 10
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 10
+		# Default: 154.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 154.0
+		# Default: 2.38
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.38
+		# Default: 800
+		# Range: > 0
+		reactorOutput = 800
+		# Default: 0.85
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.85
+
+	[ironMan.iron_man_mark_35]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.4
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.4
+		# Default: 43.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 43.0
+		# Default: 9
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 9
+		# Default: 169.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 169.0
+		# Default: 2.48
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.48
+		# Default: 900
+		# Range: > 0
+		reactorOutput = 900
+		# Default: 0.85
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.85
+
+	[ironMan.iron_man_mark_37]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 4.5
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.5
+		# Default: 46.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 46.0
+		# Default: 9
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 9
+		# Default: 184.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 184.0
+		# Default: 2.58
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.58
+		# Default: 1000
+		# Range: > 0
+		reactorOutput = 1000
+		# Default: 0.9
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.9
+
+	[ironMan.iron_man_mark_38]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 4.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.6
+		# Default: 49.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 49.0
+		# Default: 9
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 9
+		# Default: 200.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 200.0
+		# Default: 2.3
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.3
+		# Default: 1100
+		# Range: > 0
+		reactorOutput = 1100
+		# Default: 0.9
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.9
+
+	[ironMan.iron_man_mark_39]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 4.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.6
+		# Default: 53.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 53.0
+		# Default: 9
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 9
+		# Default: 216.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 216.0
+		# Default: 3.1
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 3.1
+		# Default: 1200
+		# Range: > 0
+		reactorOutput = 1200
+		# Default: 0.95
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.95
+
+	[ironMan.iron_man_mark_42]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 14.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.8
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.8
+		# Default: 56.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 56.0
+		# Default: 8
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 8
+		# Default: 233.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 233.0
+		# Default: 2.89
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.89
+		# Default: 1500
+		# Range: > 0
+		reactorOutput = 1500
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.iron_man_mark_43]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 14.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 5.0
+		# Default: 60.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 60.0
+		# Default: 8
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 8
+		# Default: 250.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 250.0
+		# Default: 3.0
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 3.0
+		# Default: 1500
+		# Range: > 0
+		reactorOutput = 1500
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.war_machine_mark_1]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 9.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.0
+		# Default: 13.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 13.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 40.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 40.0
+		# Default: 1.2
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.2
+		# Default: 120
+		# Range: > 0
+		reactorOutput = 120
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.5
+
+	[ironMan.war_machine_mark_2]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 3.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.6
+		# Default: 27.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 27.0
+		# Default: 11
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 11
+		# Default: 93.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 93.0
+		# Default: 1.8
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.8
+		# Default: 450
+		# Range: > 0
+		reactorOutput = 450
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.7
+
+	[ironMan.iron_patriot]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 5.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 12.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 9.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 3.6
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.6
+		# Default: 27.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 27.0
+		# Default: 11
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 11
+		# Default: 93.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 93.0
+		# Default: 1.9
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.9
+		# Default: 450
+		# Range: > 0
+		reactorOutput = 450
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.7
+
+	#Iron Man / War Machine suit abilities on Marvel Legacy's ability hotkeys, granted while a full suit is worn.
+	#damageMultiplier is a multiple of the worn mark's repulsorDamage (Proton Cannon: of its unibeamDamage, per hit).
+	#energyCost is out of the chestplate's 100.
+	[ironMan.abilities]
+		#Master switch for suit abilities.
+		enabled = true
+
+		[ironMan.abilities.missiles]
+			#Missiles may target other players (only when the server has PvP on, never teammates).
+			targetPlayers = true
+			#How far the crosshair lock-on reaches.
+			# Default: 48.0
+			# Range: 1.0 ~ 256.0
+			lockRange = 48.0
+			#How far auto-targeting looks when nothing is under the crosshair.
+			# Default: 32.0
+			# Range: 1.0 ~ 256.0
+			coneRange = 32.0
+			#Half-angle of the auto-targeting cone.
+			# Default: 35.0
+			# Range: 1.0 ~ 180.0
+			coneDegrees = 35.0
+			#How sharply a micro-missile can turn per tick.
+			# Default: 10.0
+			# Range: 0.0 ~ 180.0
+			turnDegreesPerTick = 10.0
+			#Micro-missiles deal half damage to other valid targets within this radius.
+			# Default: 2.0
+			# Range: 0.0 ~ 16.0
+			splashRadius = 2.0
+
+		[ironMan.abilities.afterburner]
+			# Default: 4.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 4.0
+			# Default: 5.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 5.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.0
+			# Default: 2.2
+			# Range: 0.0 ~ 10.0
+			speed = 2.2
+			#How long the dash damages mobs it passes through.
+			# Default: 8
+			# Range: 1 ~ 100
+			damageTicks = 8
+
+		[ironMan.abilities.microMissiles]
+			# Default: 8.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 8.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.0
+			#Missiles per volley on the first missile suit (Mk7).
+			# Default: 3
+			# Range: 1 ~ 32
+			minMissiles = 3
+			#Missiles per volley on the strongest suit (Mk43).
+			# Default: 8
+			# Range: 1 ~ 32
+			maxMissiles = 8
+
+		[ironMan.abilities.superheroLanding]
+			# Default: 6.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 6.0
+			# Default: 5.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 5.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.0
+			#Extra damage multiplier per block fallen.
+			# Default: 0.25
+			# Range: 0.0 ~ 10.0
+			multiplierPerBlock = 0.25
+			# Default: 4.0
+			# Range: 0.0 ~ 100.0
+			maxMultiplier = 4.0
+			# Default: 4.0
+			# Range: 0.0 ~ 32.0
+			radius = 4.0
+
+		[ironMan.abilities.flares]
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 12.0
+			# Default: 5.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 5.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 8.0
+			# Range: 0.0 ~ 64.0
+			radius = 8.0
+			#Also lob a Scorched Guns stun grenade ahead (suit helmets from Mk2 on are flash-proof).
+			flashbang = true
+
+		[ironMan.abilities.shoulderRocket]
+			# Default: 10.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 3.0
+
+		[ironMan.abilities.laserRing]
+			# Default: 25.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 25.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 4.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 4.0
+			# Default: 6.0
+			# Range: 0.0 ~ 32.0
+			radius = 6.0
+
+		[ironMan.abilities.stealth]
+			# Default: 30.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 30.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 160
+			# Range: 1 ~ 6000
+			durationTicks = 160
+
+		[ironMan.abilities.overcharge]
+			# Default: 45.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 45.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			#Extra unibeam damage multiplier at a full 100 energy (scales down with less).
+			# Default: 2.0
+			# Range: 0.0 ~ 100.0
+			maxBonusMultiplier = 2.0
+
+		[ironMan.abilities.brace]
+			# Default: 20.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 20.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 80
+			# Range: 1 ~ 6000
+			durationTicks = 80
+
+		[ironMan.abilities.hydraulicPunch]
+			# Default: 10.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 10.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 3.0
+			#Alex's Caves Stunned duration.
+			# Default: 40
+			# Range: 0 ~ 1200
+			stunTicks = 40
+			#Blocks up to this hardness break when the superpowerGriefing gamerule is on.
+			# Default: 3.0
+			# Range: 0.0 ~ 100.0
+			maxBlockHardness = 3.0
+
+		[ironMan.abilities.grapple]
+			# Default: 15.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 15.0
+			# Default: 5.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 5.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 20.0
+			# Range: 1.0 ~ 64.0
+			range = 20.0
+
+		[ironMan.abilities.heavyThrow]
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 12.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			#How long a grabbed mob is held before it's thrown automatically.
+			# Default: 60
+			# Range: 1 ~ 600
+			holdTicks = 60
+
+		[ironMan.abilities.starboost]
+			# Default: 10.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 10.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 40
+			# Range: 1 ~ 600
+			durationTicks = 40
+
+		[ironMan.abilities.rocketPunch]
+			# Default: 8.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 8.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+
+		[ironMan.abilities.ordnanceDrop]
+			# Default: 30.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 30.0
+			# Default: 20.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 20.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.0
+			# Default: 6
+			# Range: 1 ~ 32
+			missiles = 6
+			#Each missile's blast radius.
+			# Default: 3.0
+			# Range: 0.0 ~ 16.0
+			radius = 3.0
+
+		[ironMan.abilities.rally]
+			# Default: 40.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 40.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 10.0
+			# Range: 0.0 ~ 64.0
+			radius = 10.0
+			# Default: 200
+			# Range: 1 ~ 6000
+			durationTicks = 200
+
+		[ironMan.abilities.nuclearMissile]
+			# Default: 600.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 600.0
+			# Default: 60.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 60.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			#Irradiated immunity for whoever fires it.
+			# Default: 1200
+			# Range: 0 ~ 72000
+			firerImmunityTicks = 1200
+			#Seconds between pressing the key and the launch. Pressing the key again before then cancels it. 0 launches at once.
+			# Default: 5
+			# Range: 0 ~ 60
+			countdownSeconds = 5
+
+		[ironMan.abilities.cryoCharge]
+			# Default: 8.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 8.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+
+		[ironMan.abilities.fireCharge]
+			# Default: 8.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 8.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+
+		[ironMan.abilities.arcCharge]
+			# Default: 8.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 8.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 6.0
+			# Range: 0.0 ~ 32.0
+			chainRange = 6.0
+
+		[ironMan.abilities.depthCharge]
+			# Default: 10.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 10.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.magnetPulse]
+			# Default: 15.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 15.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 12.0
+			# Range: 0.0 ~ 64.0
+			radius = 12.0
+
+		[ironMan.abilities.protonCannon]
+			# Default: 30.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 30.0
+			# Default: 30.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 30.0
+			# Default: 0.4
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.4
+			# Default: 48.0
+			# Range: 1.0 ~ 256.0
+			range = 48.0
+			#How long the beam fires.
+			# Default: 50
+			# Range: 1 ~ 600
+			durationTicks = 50
+			#Ticks between damage pulses along the beam.
+			# Default: 5
+			# Range: 1 ~ 100
+			hitIntervalTicks = 5
+
+		[ironMan.abilities.grenadeLauncher]
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 12.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 1.5
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.5
+			# Default: 3
+			# Range: 1 ~ 16
+			grenades = 3
+			#Each Scorched Guns grenade's blast radius.
+			# Default: 2.5
+			# Range: 0.0 ~ 16.0
+			radius = 2.5
+
+		[ironMan.abilities.shoulderTurret]
+			#Damage of the Shoulder Turret's Scorched Guns rounds, as a multiple of the gun each round comes from.
+			# Default: 0.75
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.75
+
+		[ironMan.abilities.hellfireBomb]
+			# Default: 15.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 15.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.powerItems]
+			#Marvel suit powers that used to sit in the hotbar as items (repulsor, unibeam, flamethrower, shoulder turret,
+			#mining drill, Centurion blade, rescue claws, Pym shrink/grow and sting) go on the ability hotkeys instead.
+			#Flamethrower and shoulder turret fire while the key is held. Drill and blade toggle and work with an empty main hand.
+			onHotkeys = true
+			# Default: 5.0
+			# Range: 0.0 ~ 3600.0
+			unibeamCooldownSeconds = 5.0
+			#How far the rescue claws reach to grab a mob or player.
+			# Default: 5.0
+			# Range: 1.0 ~ 32.0
+			rescueGrabRange = 5.0
+
+		[ironMan.abilities.singularityRound]
+			# Default: 45.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 45.0
+			# Default: 40.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 40.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 8.0
+			#Black hole radius (Antarchy's Queen uses 14, the Royal Assailant Battleaxe 28).
+			# Default: 32.0
+			# Range: 1.0 ~ 128.0
+			radius = 32.0
+			# Default: 200
+			# Range: 20 ~ 2400
+			activeTicks = 200
+			#Pull strength as a multiple of the Queen's.
+			# Default: 2.0
+			# Range: 0.0 ~ 20.0
+			pullMultiplier = 2.0
+			# Default: 64.0
+			# Range: 1.0 ~ 256.0
+			range = 64.0
+
+		[ironMan.abilities.graviticUpheaval]
+			# Default: 20.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 20.0
+			# Default: 20.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 20.0
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 3.0
+			# Default: 14.0
+			# Range: 1.0 ~ 64.0
+			radius = 14.0
+			#How long targets hang in the air before the slam.
+			# Default: 30
+			# Range: 1 ~ 200
+			liftTicks = 30
+
+		[ironMan.abilities.temporalDilation]
+			# Default: 40.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 40.0
+			# Default: 30.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 30.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+			# Default: 24.0
+			# Range: 1.0 ~ 128.0
+			radius = 24.0
+			#Speed of everything else inside the bubble (the Queen uses 0.14).
+			# Default: 0.14
+			# Range: 0.01 ~ 1.0
+			rate = 0.14
+			# Default: 200
+			# Range: 1 ~ 2400
+			durationTicks = 200
+
+		[ironMan.abilities.triHeadVolley]
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 12.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			#Enemies the lightning jumps to after the first.
+			# Default: 6
+			# Range: 0 ~ 32
+			chainTargets = 6
+			# Default: 5
+			# Range: 1 ~ 16
+			iceSpikes = 5
+
+		[ironMan.abilities.sovereignAegis]
+			# Default: 30.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 30.0
+			# Default: 20.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 20.0
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 3.0
+			# Default: 120
+			# Range: 1 ~ 1200
+			durationTicks = 120
+			#Share of incoming damage the aegis soaks.
+			# Default: 0.8
+			# Range: 0.0 ~ 1.0
+			reduction = 0.8
+			#Soaked damage is released as this multiple on top of the base blast.
+			# Default: 1.5
+			# Range: 0.0 ~ 100.0
+			returnMultiplier = 1.5
+			# Default: 10.0
+			# Range: 1.0 ~ 64.0
+			radius = 10.0
+
+		[ironMan.abilities.theSkyIsMine]
+			# Default: 30.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 30.0
+			# Default: 20.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 20.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 200
+			# Range: 1 ~ 2400
+			durationTicks = 200
+			#Flying foes inside this radius around you are slammed down and kept on the ground. Bosses are skipped.
+			# Default: 32.0
+			# Range: 1.0 ~ 128.0
+			radius = 32.0
+			#Your flight speed multiplier while the decree lasts.
+			# Default: 1.5
+			# Range: 1.0 ~ 10.0
+			flightBoost = 1.5
+
+		[ironMan.abilities.handsOffTheCrown]
+			# Default: 25.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 25.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 1.5
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.5
+			#How long projectiles that hit you are sent back at their shooter, with damageMultiplier x repulsor added.
+			# Default: 100
+			# Range: 1 ~ 1200
+			durationTicks = 100
+
+		[ironMan.abilities.nightTerror]
+			# Default: 25.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 25.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 16.0
+			# Range: 1.0 ~ 64.0
+			radius = 16.0
+			#How many of the nearest foes get bitten.
+			# Default: 6
+			# Range: 1 ~ 32
+			targets = 6
+			#Darkness on bitten foes; players also get Dread for this long.
+			# Default: 120
+			# Range: 0 ~ 2400
+			darknessTicks = 120
+
+		[ironMan.abilities.bloodglassBurst]
+			# Default: 20.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 20.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 1.0
+			# Default: 8.0
+			# Range: 1.0 ~ 64.0
+			radius = 8.0
+			#Health restored per Bloodglass heart spent (2 = one heart).
+			# Default: 4.0
+			# Range: 0.0 ~ 100.0
+			healPerHeart = 4.0
+
+		[ironMan.abilities.primalQuake]
+			# Default: 18.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 18.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 15.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 12.0
+			# Range: 1.0 ~ 64.0
+			radius = 12.0
+			#Horizontal launch speed. Ignores knockback resistance.
+			# Default: 1.8
+			# Range: 0.0 ~ 10.0
+			launch = 1.8
+
+		[ironMan.abilities.ambush]
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 12.0
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 10.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 24.0
+			# Range: 1.0 ~ 128.0
+			range = 24.0
+			#Damage multiplier when you are camouflaged or the target is not targeting you.
+			# Default: 2.0
+			# Range: 1.0 ~ 100.0
+			hiddenMultiplier = 2.0
+
+		[ironMan.abilities.invert]
+			# Default: 1.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 1.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.royalBoundary]
+			# Default: 0.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.antCommand]
+			# Default: 0.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.antWave]
+			# Default: 1.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 1.0
+			# Default: 0.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 0.0
+
+		[ironMan.abilities.meteorShower]
+			# Default: 20.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 20.0
+			# Default: 20.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 20.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+
+		[ironMan.abilities.meltdown]
+			# Default: 45.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 45.0
+			# Default: 40.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 40.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 8.0
+
+		[ironMan.abilities.hotPotato]
+			# Default: 10.0
+			# Range: 0.0 ~ 3600.0
+			cooldownSeconds = 10.0
+			# Default: 8.0
+			# Range: 0.0 ~ 100.0
+			energyCost = 8.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			damageMultiplier = 2.0
+			# Default: 3.0
+			# Range: 0.5 ~ 32.0
+			radius = 3.0
+			# Default: 6.0
+			# Range: 0.0 ~ 60.0
+			burnSeconds = 6.0
+
+	#Suit energy in FE. Every Marvel energy cost is a percent of baseCapacity, so a suit with a
+	#bigger battery pays the same FE per shot but a smaller share of its bar.
+	#Suits charge in Marvel's Suit Charger / Large Suit Charger (fed FE by cables), the
+	#Oritech Charger or any FE item charger, and slowly from Veronica. A worn suit's arc reactor
+	#refills it up to that mark's reactorCap, and only drains passively while flying.
+	[ironMan.energy]
+		#FE that Marvel's 100% means for costs (one Mk1-sized battery). A unibeam costs 7.5% of this.
+		# Default: 250000
+		# Range: > 1
+		baseCapacity = 250000
+		#Seconds for a Marvel charger to fill any suit from empty, if its power keeps up.
+		# Default: 30
+		# Range: 1 ~ 36000
+		chargerFullChargeSeconds = 30
+		#FE the Suit Charger can hold.
+		# Default: 4000000
+		# Range: > 1
+		suitChargerBuffer = 4000000
+		#Max FE per tick the Suit Charger accepts from cables.
+		# Default: 100000
+		# Range: > 1
+		suitChargerMaxInput = 100000
+		#FE the Large Suit Charger (Mk38 dock) can hold.
+		# Default: 10000000
+		# Range: > 1
+		largeChargerBuffer = 10000000
+		#Max FE per tick the Large Suit Charger accepts from cables.
+		# Default: 250000
+		# Range: > 1
+		largeChargerMaxInput = 250000
+		#FE per tick Veronica adds to each piece of every suit she stores.
+		# Default: 100
+		# Range: > 0
+		veronicaFePerTick = 100
+		#Seconds the arc reactor stops recharging after the suit spends power on a weapon or ability.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		reactorPauseSeconds = 3.0
+		#Reactor output multiplier while standing still on the ground.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		reactorIdleMultiplier = 2.0
+
+		#FE capacity per armor piece, per suit. Suits not listed use baseCapacity.
+		[ironMan.energy.capacity]
+			# Default: 290000
+			# Range: > 1
+			iron_man_mark_2 = 290000
+			# Default: 340000
+			# Range: > 1
+			iron_man_mark_3 = 340000
+			# Default: 400000
+			# Range: > 1
+			iron_man_mark_5 = 400000
+			# Default: 460000
+			# Range: > 1
+			iron_man_mark_6 = 460000
+			# Default: 540000
+			# Range: > 1
+			iron_man_mark_7 = 540000
+			# Default: 630000
+			# Range: > 1
+			iron_man_mark_11 = 630000
+			# Default: 730000
+			# Range: > 1
+			iron_man_mark_15 = 730000
+			# Default: 850000
+			# Range: > 1
+			iron_man_mark_17 = 850000
+			# Default: 1000000
+			# Range: > 1
+			iron_man_mark_19 = 1000000
+			# Default: 1160000
+			# Range: > 1
+			iron_man_mark_20 = 1160000
+			# Default: 1360000
+			# Range: > 1
+			iron_man_mark_21 = 1360000
+			# Default: 1580000
+			# Range: > 1
+			iron_man_mark_22 = 1580000
+			# Default: 1840000
+			# Range: > 1
+			iron_man_mark_23 = 1840000
+			# Default: 2150000
+			# Range: > 1
+			iron_man_mark_24 = 2150000
+			# Default: 2500000
+			# Range: > 1
+			iron_man_mark_25 = 2500000
+			# Default: 2900000
+			# Range: > 1
+			iron_man_mark_28 = 2900000
+			# Default: 3400000
+			# Range: > 1
+			iron_man_mark_30 = 3400000
+			# Default: 4000000
+			# Range: > 1
+			iron_man_mark_33 = 4000000
+			# Default: 4600000
+			# Range: > 1
+			iron_man_mark_35 = 4600000
+			# Default: 5400000
+			# Range: > 1
+			iron_man_mark_37 = 5400000
+			# Default: 6300000
+			# Range: > 1
+			iron_man_mark_38 = 6300000
+			# Default: 7350000
+			# Range: > 1
+			iron_man_mark_39 = 7350000
+			# Default: 8600000
+			# Range: > 1
+			iron_man_mark_42 = 8600000
+			# Default: 10000000
+			# Range: > 1
+			iron_man_mark_43 = 10000000
+			# Default: 540000
+			# Range: > 1
+			war_machine_mark_1 = 540000
+			# Default: 1840000
+			# Range: > 1
+			war_machine_mark_2 = 1840000
+			# Default: 1840000
+			# Range: > 1
+			iron_patriot = 1840000
+			# Default: 14000000
+			# Range: > 1
+			royal_assailant_iron_man = 14000000
+			# Default: 16000000
+			# Range: > 1
+			royal_guardian_iron_man = 16000000
+			# Default: 8600000
+			# Range: > 1
+			nightmare_iron_man = 8600000
+			# Default: 540000
+			# Range: > 1
+			blood_crystal_iron_man = 540000
+			# Default: 4000000
+			# Range: > 1
+			primordial_iron_man = 4000000
+			# Default: 850000
+			# Range: > 1
+			tigers_eye_iron_man = 850000
+			# Default: 18000000
+			# Range: > 1
+			antzilla_iron_man = 18000000
+			# Default: 540000
+			# Range: > 1
+			poisonous_potato_iron_man = 540000
+
+	#Ant-Man and Wasp helmet colony control. Requires Antarchy; granted while an Ant-Man or Wasp helmet is worn.
+	[ironMan.pymColony]
+		#Master switch for Pym helmet colony abilities.
+		enabled = true
+		#How far Sic 'Em, Overrun, Sting Storm and Chew reach.
+		# Default: 24.0
+		# Range: 1.0 ~ 128.0
+		commandRange = 24.0
+		#Colony members further than this teleport back to you.
+		# Default: 28.0
+		# Range: 4.0 ~ 128.0
+		leashRange = 28.0
+
+		[ironMan.pymColony.ants]
+			# Default: 8
+			# Range: 0 ~ 64
+			summonCap = 8
+			# Default: 12
+			# Range: 0 ~ 64
+			recruitCap = 12
+			#Relative odds of each summoned ant type.
+			# Default: 60
+			# Range: 0 ~ 1000
+			brownWeight = 60
+			# Default: 25
+			# Range: 0 ~ 1000
+			redWeight = 25
+			# Default: 15
+			# Range: 0 ~ 1000
+			termiteWeight = 15
+			#Health of summoned ants.
+			# Default: 10.0
+			# Range: 1.0 ~ 1000.0
+			health = 10.0
+			#Bite damage of summoned ants.
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damage = 3.0
+			#Red ant bites from your colony set targets alight for this long.
+			# Default: 3
+			# Range: 0 ~ 60
+			redAntFireSeconds = 3
+
+		[ironMan.pymColony.wasps]
+			# Default: 6
+			# Range: 0 ~ 64
+			summonCap = 6
+			# Default: 8
+			# Range: 0 ~ 64
+			recruitCap = 8
+			#Health of summoned wasps.
+			# Default: 8.0
+			# Range: 1.0 ~ 1000.0
+			health = 8.0
+			#Sting damage of summoned wasps.
+			# Default: 3.0
+			# Range: 0.0 ~ 1000.0
+			damage = 3.0
+
+		[ironMan.pymColony.abilities]
+			# Default: 3.0
+			# Range: 0.0 ~ 3600.0
+			callCooldownSeconds = 3.0
+			#While the colony is out, one fallen summon is replaced this often.
+			# Default: 4.0
+			# Range: 0.0 ~ 600.0
+			respawnSeconds = 4.0
+			# Default: 16.0
+			# Range: 1.0 ~ 64.0
+			pheromoneRadius = 16.0
+			# Default: 6.0
+			# Range: 0.0 ~ 3600.0
+			pheromoneCooldownSeconds = 6.0
+			# Default: 2.0
+			# Range: 0.0 ~ 3600.0
+			sicEmCooldownSeconds = 2.0
+			# Default: 14.0
+			# Range: 0.0 ~ 3600.0
+			overrunCooldownSeconds = 14.0
+			#How long Overrun pins its target.
+			# Default: 60
+			# Range: 1 ~ 1200
+			overrunTicks = 60
+			#Damage per ant bite during Overrun.
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			overrunBiteDamage = 2.0
+			# Default: 12.0
+			# Range: 0.0 ~ 3600.0
+			stingStormCooldownSeconds = 12.0
+			#Bonus damage per wasp dive.
+			# Default: 4.0
+			# Range: 0.0 ~ 1000.0
+			stingStormDamage = 4.0
+			#Delay between each wasp's dive.
+			# Default: 4
+			# Range: 0 ~ 100
+			stingStormStaggerTicks = 4
+
+		[ironMan.pymColony.orders]
+			# Default: 16.0
+			# Range: 1.0 ~ 64.0
+			forageRange = 16.0
+			#Termite-ticks needed per point of block hardness.
+			# Default: 30.0
+			# Range: 1.0 ~ 1000.0
+			chewTicksPerHardness = 30.0
+			# Default: 64
+			# Range: 1 ~ 4096
+			chewMaxBlocks = 64
+			chewDrops = true
+			#How long a screening wasp needs between blocked projectiles.
+			# Default: 30
+			# Range: 1 ~ 1200
+			screenRechargeTicks = 30
+
+		[ironMan.pymColony.anthony]
+			#Ant-Man helmets bring Anthony along.
+			enabled = true
+			# Default: 40.0
+			# Range: 1.0 ~ 1000.0
+			health = 40.0
+			# Default: 6.0
+			# Range: 0.0 ~ 1000.0
+			damage = 6.0
+			# Default: 1.4
+			# Range: 0.1 ~ 8.0
+			scale = 1.4
+			#Multiplier on Anthony's speed while ridden.
+			# Default: 1.6
+			# Range: 0.1 ~ 10.0
+			rideSpeed = 1.6
+			#You must be at most this scale (shrunk) to ride Anthony.
+			# Default: 0.5
+			# Range: 0.0 ~ 16.0
+			rideMaxScale = 0.5
+			# Default: 60.0
+			# Range: 0.0 ~ 3600.0
+			respawnSeconds = 60.0
+
+	[ironMan.royal_assailant_iron_man]
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 7.0
+		# Default: 16.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 16.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 12.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 7.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 6.0
+		# Default: 80.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 80.0
+		# Default: 6
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 6
+		# Default: 330.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 330.0
+		# Default: 3.3
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 3.3
+		# Default: 2000
+		# Range: > 0
+		reactorOutput = 2000
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.royal_guardian_iron_man]
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 7.0
+		# Default: 16.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 16.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 12.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 7.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 8.0
+		# Default: 68.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 68.0
+		# Default: 7
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 7
+		# Default: 290.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 290.0
+		# Default: 3.0
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 3.0
+		# Default: 2400
+		# Range: > 0
+		reactorOutput = 2400
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.nightmare_iron_man]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 15.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 15.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.8
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.8
+		# Default: 62.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 62.0
+		# Default: 8
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 8
+		# Default: 256.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 256.0
+		# Default: 2.89
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.89
+		# Default: 1500
+		# Range: > 0
+		reactorOutput = 1500
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.blood_crystal_iron_man]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.0
+		# Default: 14.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 14.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 44.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 44.0
+		# Default: 1.26
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.26
+		# Default: 120
+		# Range: > 0
+		reactorOutput = 120
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.5
+
+	[ironMan.primordial_iron_man]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 5.0
+		# Default: 4.25
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 4.25
+		# Default: 44.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 44.0
+		# Default: 10
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 10
+		# Default: 169.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 169.0
+		# Default: 2.38
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 2.38
+		# Default: 800
+		# Range: > 0
+		reactorOutput = 800
+		# Default: 0.85
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.85
+
+	[ironMan.tigers_eye_iron_man]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 11.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 11.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 8.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.25
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.25
+		# Default: 19.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 19.0
+		# Default: 13
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 13
+		# Default: 112.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 112.0
+		# Default: 1.48
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.48
+		# Default: 210
+		# Range: > 0
+		reactorOutput = 210
+		# Default: 0.55
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.55
+
+	[ironMan.antzilla_iron_man]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 6.0
+		# Default: 13.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 13.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 6.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 8.0
+		# Default: 88.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 88.0
+		# Default: 6
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 6
+		# Default: 360.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 360.0
+		# Default: 3.1
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 3.1
+		# Default: 3000
+		# Range: > 0
+		reactorOutput = 3000
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		reactorCap = 1.0
+
+	[ironMan.poisonous_potato_iron_man]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		helmetArmor = 4.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chestplateArmor = 10.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		leggingsArmor = 7.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		bootsArmor = 4.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		armorToughness = 3.0
+		# Default: 14.0
+		# Range: 0.0 ~ 10000.0
+		repulsorDamage = 14.0
+		# Default: 14
+		# Range: 1 ~ 200
+		repulsorCooldownTicks = 14
+		# Default: 44.0
+		# Range: 0.0 ~ 10000.0
+		unibeamDamage = 44.0
+		# Default: 1.26
+		# Range: 0.1 ~ 20.0
+		flightSpeed = 1.26
+		# Default: 120
+		# Range: > 0
+		reactorOutput = 120
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		reactorCap = 0.5
+
+[gammaMutationBruceBanner]
+	# Default: 89.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 89.0
+	# Default: 9.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 9.0
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 4.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 1.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 115.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 115.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.scale;0.5;ADD_MULTIPLIED_BASE", "minecraft:generic.knockback_resistance;1.0;ADD_VALUE", "apothic_attributes:healing_received;0.5;ADD_VALUE", "minecraft:player.entity_interaction_range;1.0;ADD_VALUE", "minecraft:generic.safe_fall_distance;40.0;ADD_VALUE"]
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	hulkOutCooldownSeconds = 3.0
+	# Default: 12.0
+	# Range: 1.0 ~ 64.0
+	thunderclapRange = 12.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	thunderclapCooldownSeconds = 10.0
+	# Default: 10
+	# Range: 1 ~ 32
+	hulkSmashWaveLength = 10
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	hulkSmashCooldownSeconds = 4.0
+	# Default: 1.8
+	# Range: 0.0 ~ 10.0
+	gammaLeapHorizontal = 1.8
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	gammaLeapVertical = 1.6
+	# Default: 2.6
+	# Range: 0.0 ~ 10.0
+	gammaLeapStandingVertical = 2.6
+	# Default: 20
+	# Range: 0 ~ 1200
+	gammaLeapCooldownTicks = 20
+	# Default: 5.0
+	# Range: 0.0 ~ 32.0
+	gammaLandingRadius = 5.0
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	gammaLandingMaxDamageMultiplier = 1.5
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	ragePerHeartLost = 3.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	ragePerMeleeHit = 1.0
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	ragePerImpact = 5.0
+	# Default: 120
+	# Range: 0 ~ 12000
+	rageDecayDelayTicks = 120
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	rageDecayPerSecond = 4.0
+	# Default: 0.4
+	# Range: 0.0 ~ 10.0
+	rageMaxDamageBonus = 0.4
+	fullRageForcesHulkOut = true
+	# Default: 0.5
+	# Range: 0.0 ~ 0.95
+	rageMaxCooldownReduction = 0.5
+	# Default: 180.0
+	# Range: 0.0 ~ 36000.0
+	lastStandHulkOutCooldownSeconds = 180.0
+	# Default: 4
+	# Range: 0 ~ 10
+	rageMaxStrengthLevel = 4
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 131.0
+	# Range: 0.0 ~ 10000.0
+	thunderclapDamage = 131.0
+	# Default: 105.0
+	# Range: 0.0 ~ 10000.0
+	hulkSmashDamage = 105.0
+	# Default: 131.0
+	# Range: 0.0 ~ 10000.0
+	gammaLandingBaseDamage = 131.0
+	# Default: 0.2
+	# Range: 0.0 ~ 2.0
+	rageMaxExtraScale = 0.2
+	rampageBreaksTerrain = true
+	# Default: 0.6
+	# Range: 0.0 ~ 100.0
+	rampageCalmMaxHardness = 0.6
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	rampageAngryMaxHardness = 3.0
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	rampageFuriousMaxHardness = 10.0
+	# Default: 49.0
+	# Range: 0.0 ~ 100.0
+	rampageUnstoppableMaxHardness = 49.0
+	# Default: 25
+	# Range: 0 ~ 100
+	rampageAngryRage = 25
+	# Default: 60
+	# Range: 0 ~ 100
+	rampageFuriousRage = 60
+	# Default: 200
+	# Range: 1 ~ 2000
+	rampageMaxBlocksPerTick = 200
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	rampageBlockDropChance = 0.15
+	# Default: 6.0
+	# Range: 0.0 ~ 16.0
+	rampageCraterMaxRadius = 6.0
+	# Default: 24
+	# Range: 0 ~ 128
+	rampageThunderclapFlungBlocks = 24
+
+	[gammaMutationBruceBanner.banner]
+		# Default: 4.0
+		# Range: 0.0 ~ 10000.0
+		bonusHealth = 4.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		bonusArmor = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		bonusAttackKnockback = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		bonusStepHeight = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		bonusMovementSpeed = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		bonusUnarmedDamage = 0.0
+		#Extra permanent attribute modifiers while this power is injected.
+		#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+		extraAttributes = []
+		# Default: 0
+		# Range: 0 ~ 255
+		strengthLevel = 0
+
+[magnetismErikLehnsherr]
+	# Default: 44.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 44.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 7.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:armor_shred;0.5;ADD_VALUE", "minecraft:generic.knockback_resistance;0.5;ADD_VALUE"]
+	# Default: 0.06
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.06
+	# Default: 24.0
+	# Range: 1.0 ~ 64.0
+	magneticGripMetalRange = 24.0
+	# Default: 120
+	# Range: 1 ~ 1200
+	magneticGripHoldTicks = 120
+	# Default: 2.5
+	# Range: 0.0 ~ 10.0
+	magneticGripThrowSpeed = 2.5
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	magneticGripCooldownSeconds = 6.0
+	# Default: 24.0
+	# Range: 1.0 ~ 64.0
+	magneticCrushRange = 24.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	magneticCrushCooldownSeconds = 8.0
+	# Default: 400
+	# Range: 20 ~ 12000
+	weaponSwarmDurationTicks = 400
+	# Default: 25.0
+	# Range: 0.0 ~ 600.0
+	weaponSwarmCooldownSeconds = 25.0
+	# Default: 5.0
+	# Range: 0.0 ~ 32.0
+	magneticShieldRadius = 5.0
+	# Default: 0.3
+	# Range: 0.0 ~ 40.0
+	magneticShieldExhaustionPerDeflection = 0.3
+	# Default: 4
+	# Range: 1 ~ 9
+	weaponSwarmMaxWeapons = 4
+	# Default: 48
+	# Range: 1 ~ 512
+	metalLiftMaxBlocks = 48
+	# Default: 300
+	# Range: 20 ~ 6000
+	metalLiftHoldTicks = 300
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	metalLiftThrowSpeed = 1.6
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 82.0
+	# Range: 0.0 ~ 10000.0
+	magneticGripThrowDamage = 82.0
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	magneticCrushBaseDamage = 60.0
+	# Default: 8.2
+	# Range: 0.0 ~ 10000.0
+	magneticCrushDamagePerArmorPoint = 8.2
+
+[weatherManipulationOroroMunroe]
+	# Default: 32.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 32.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 5.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 4.2
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 4.2
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.08;ADD_VALUE", "minecraft:generic.safe_fall_distance;20.0;ADD_VALUE"]
+	# Default: 0.08
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.08
+	# Default: 48.0
+	# Range: 1.0 ~ 128.0
+	lightningStrikeRange = 48.0
+	# Default: 3.0
+	# Range: 0.0 ~ 16.0
+	lightningStrikeRadius = 3.0
+	# Default: 2
+	# Range: 0 ~ 16
+	lightningStrikeChainTargets = 2
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	lightningStrikeCooldownSeconds = 6.0
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	lightningStrikeStormCooldownSeconds = 3.0
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	galeCooldownSeconds = 12.0
+	# Default: 10.0
+	# Range: 0.0 ~ 3600.0
+	weatherMinorCooldownSeconds = 10.0
+	# Default: 30.0
+	# Range: 0.0 ~ 3600.0
+	weatherMajorCooldownSeconds = 30.0
+	# Default: 90.0
+	# Range: 0.0 ~ 3600.0
+	weatherTornadoCooldownSeconds = 90.0
+	# Default: 30
+	# Range: 1 ~ 600
+	weatherTornadoSeconds = 30
+	# Default: 512.0
+	# Range: 0.0 ~ 4096.0
+	weatherClearRadius = 512.0
+	# Default: 0.2
+	# Range: 0.0 ~ 10.0
+	stormAuraRainDamageBonus = 0.2
+	# Default: 192.0
+	# Range: 16.0 ~ 2048.0
+	forcedWeatherRadius = 192.0
+	# Default: 300
+	# Range: 10 ~ 36000
+	forcedWeatherSeconds = 300
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 59.0
+	# Range: 0.0 ~ 10000.0
+	lightningStrikeDamage = 59.0
+
+[cryokinesisBobbyDrake]
+	# Default: 26.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 26.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 1.0
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 4.2
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 4.2
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:crit_damage;0.3;ADD_VALUE", "apothic_attributes:dodge_chance;0.06;ADD_VALUE"]
+	# Default: 14.0
+	# Range: 1.0 ~ 64.0
+	freezeBlastRange = 14.0
+	# Default: 80
+	# Range: 1 ~ 1200
+	freezeBlastFreezeTicks = 80
+	# Default: 7.0
+	# Range: 0.0 ~ 600.0
+	freezeBlastCooldownSeconds = 7.0
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	shatterDamageMultiplier = 1.5
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	cryogenesisRadius = 6.0
+	# Default: 60
+	# Range: 1 ~ 1200
+	cryogenesisFreezeTicks = 60
+	# Default: 18.0
+	# Range: 0.0 ~ 600.0
+	cryogenesisCooldownSeconds = 18.0
+	# Default: 160
+	# Range: 1 ~ 12000
+	iceWallTicks = 160
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	iceWallCooldownSeconds = 10.0
+	# Default: 100
+	# Range: 1 ~ 12000
+	iceSlideTicks = 100
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	iceFormFireDamageMultiplier = 1.5
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	freezeBlastDamage = 30.0
+	# Default: 70.0
+	# Range: 0.0 ~ 10000.0
+	cryogenesisDamage = 70.0
+	# Default: 24.0
+	# Range: 1.0 ~ 64.0
+	iceBeamRange = 24.0
+	#Damage per beam pulse. Encased targets stop taking beam damage until they thaw or get shattered.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	iceBeamDamagePerHit = 9.0
+	# Default: 50
+	# Range: 1 ~ 400
+	iceBeamDurationTicks = 50
+	# Default: 5
+	# Range: 1 ~ 40
+	iceBeamHitIntervalTicks = 5
+	# Default: 4
+	# Range: 1 ~ 100
+	iceBeamHitsToEncase = 4
+	# Default: 60
+	# Range: 1 ~ 1200
+	iceBeamEncaseTicks = 60
+	#How long water the beam freezes stays ice. Needs the superpowerGriefing game rule.
+	# Default: 200
+	# Range: 1 ~ 12000
+	iceBeamWaterIceTicks = 200
+	#Starts when the beam starts, so the real downtime is this minus the beam duration.
+	# Default: 9.0
+	# Range: 0.0 ~ 600.0
+	iceBeamCooldownSeconds = 9.0
+
+[chaosMagicWandaMaximoff]
+	# Default: 32.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 32.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 3.5
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 3.5
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.luck;3.0;ADD_VALUE", "apothic_attributes:dodge_chance;0.12;ADD_VALUE"]
+	# Default: 0.05
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.05
+	# Default: 32.0
+	# Range: 1.0 ~ 128.0
+	hexBoltRange = 32.0
+	# Default: 1.0
+	# Range: 0.0 ~ 600.0
+	hexBoltCooldownSeconds = 1.0
+	#Hexes Hex Bolt can roll: jinxed, misfire, turned, pratfall, bad_luck, unravel, dazed.
+	hexEffects = ["jinxed", "misfire", "turned", "pratfall", "bad_luck", "unravel", "dazed"]
+	# Default: 12.0
+	# Range: 1.0 ~ 64.0
+	telekinesisRange = 12.0
+	# Default: 0.0
+	# Range: 0.0 ~ 600.0
+	telekinesisCooldownSeconds = 0.0
+	# Default: 10.0
+	# Range: 1.0 ~ 64.0
+	realityWarpRadius = 10.0
+	# Default: 8
+	# Range: 1 ~ 64
+	realityWarpMaxTargets = 8
+	# Default: 180.0
+	# Range: 0.0 ~ 3600.0
+	realityWarpCooldownSeconds = 180.0
+	# Default: 6.0
+	# Range: 0.0 ~ 32.0
+	hexFieldRadius = 6.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	hexFieldFizzleChance = 0.25
+	# Default: 60.0
+	# Range: 0.0 ~ 3600.0
+	probabilityDodgeCooldownSeconds = 60.0
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	telekinesisThrowSpeed = 2.0
+	# Default: 1
+	# Range: 1 ~ 64
+	telekinesisMaxBlocks = 1
+	# Default: 300
+	# Range: 20 ~ 6000
+	telekinesisBlockHoldTicks = 300
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 27.0
+	# Range: 0.0 ~ 10000.0
+	hexBoltDamage = 27.0
+	# Default: 27.0
+	# Range: 0.0 ~ 10000.0
+	telekinesisThrowDamage = 27.0
+
+[organicSteelPiotrRasputin]
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 10.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 21.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 21.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	# Default: 2.0
+	# Range: 0.0 ~ 600.0
+	steelFormOffCooldownSeconds = 2.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	ricochetDamageMultiplier = 0.25
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	steelFireDamageMultiplier = 0.5
+	# Default: 2.8
+	# Range: 0.0 ~ 10.0
+	fastballSpeed = 2.8
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	fastballNextHitMultiplier = 2.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	fastballCooldownSeconds = 6.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	steelChargeCooldownSeconds = 8.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	ironSlamCooldownSeconds = 10.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	bulwarkProjectileMultiplier = 0.5
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 55.0
+	# Range: 0.0 ~ 10000.0
+	fastballThrowDamage = 55.0
+	# Default: 55.0
+	# Range: 0.0 ~ 10000.0
+	steelChargeDamage = 55.0
+	# Default: 85.0
+	# Range: 0.0 ~ 10000.0
+	ironSlamDamage = 85.0
+
+	[organicSteelPiotrRasputin.steelForm]
+		# Default: 44.0
+		# Range: 0.0 ~ 10000.0
+		bonusHealth = 44.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		bonusArmor = 6.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		bonusAttackKnockback = 2.0
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		bonusStepHeight = 0.5
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		bonusMovementSpeed = 0.0
+		# Default: 45.0
+		# Range: 0.0 ~ 10000.0
+		bonusUnarmedDamage = 45.0
+		#Extra permanent attribute modifiers while this power is injected.
+		#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+		extraAttributes = ["minecraft:generic.scale;0.2;ADD_MULTIPLIED_BASE", "minecraft:generic.armor_toughness;6.0;ADD_VALUE", "minecraft:generic.knockback_resistance;1.0;ADD_VALUE", "minecraft:generic.movement_speed;-0.2;ADD_MULTIPLIED_TOTAL", "minecraft:generic.safe_fall_distance;20.0;ADD_VALUE"]
+		# Default: 0
+		# Range: 0 ~ 255
+		strengthLevel = 0
+
+[radarSenseMattMurdock]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 31.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 31.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.12;ADD_VALUE", "minecraft:generic.safe_fall_distance;8.0;ADD_VALUE"]
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	radarRange = 32.0
+	# Default: 48.0
+	# Range: 4.0 ~ 128.0
+	radarDarkRange = 48.0
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	dangerSenseDodgeChance = 0.2
+	# Default: 3
+	# Range: 1 ~ 16
+	billyClubHits = 3
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	billyClubCooldownSeconds = 3.0
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	grappleRange = 32.0
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	grappleCooldownSeconds = 4.0
+	# Default: 40
+	# Range: 0 ~ 1200
+	takedownStunTicks = 40
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	takedownCooldownSeconds = 10.0
+	# Default: 1.9
+	# Range: 1.0 ~ 20.0
+	crouchJumpMultiplier = 1.9
+	# Default: 1.4
+	# Range: 1.0 ~ 10.0
+	sprintLeapHorizontalMultiplier = 1.4
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	sprintJumpFlipChance = 0.45
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	# Default: 27.0
+	# Range: 0.0 ~ 10000.0
+	billyClubDamage = 27.0
+	# Default: 75.0
+	# Range: 0.0 ~ 10000.0
+	takedownDamage = 75.0
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	staffSweepDamage = 45.0
+	# Default: 3.5
+	# Range: 1.0 ~ 16.0
+	staffSweepRadius = 3.5
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	staffSweepCooldownSeconds = 8.0
+
+[phasingKittyPryde]
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 20.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 4.2
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 4.2
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.16;ADD_VALUE"]
+	#Longest you can stay phased in one go.
+	# Default: 7.0
+	# Range: 1.0 ~ 3600.0
+	phaseMeterSeconds = 7.0
+	#Seconds the phase meter takes to refill from empty.
+	# Default: 7.0
+	# Range: 0.5 ~ 3600.0
+	phaseRechargeSeconds = 7.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	phaseStrikeCooldownSeconds = 5.0
+	# Default: 60
+	# Range: 1 ~ 1200
+	phaseSinkTicks = 60
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	phaseSinkCooldownSeconds = 12.0
+	# Default: 100
+	# Range: 1 ~ 6000
+	phaseOthersTicks = 100
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	phaseOthersCooldownSeconds = 20.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	phaseStrikeDamage = 30.0
+	#Phase Strike damage when you strike out of a phase.
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	phaseStrikePhasedDamage = 45.0
+	#Cooldown on Phase after you leave it yourself or strike out of it.
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	phaseCooldownSeconds = 4.0
+	#Cooldown on Phase after the meter runs out.
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	phaseEmptyCooldownSeconds = 5.0
+	#Ticks at the start of a phase during which you take no damage.
+	# Default: 10
+	# Range: 0 ~ 1200
+	phaseUntouchableTicks = 10
+	#Share of incoming damage taken while phased. Suffocation, cramming and fall damage are always ignored.
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	phaseDamageTaken = 0.4
+
+[squirrelPowersDoreenGreen]
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 14.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 21.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 21.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["apothic_attributes:dodge_chance;0.08;ADD_VALUE", "minecraft:generic.safe_fall_distance;10.0;ADD_VALUE"]
+	# Default: 8
+	# Range: 1 ~ 32
+	swarmSize = 8
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	swarmRespawnSeconds = 4.0
+	# Default: 30.0
+	# Range: 1.0 ~ 10000.0
+	swarmSquirrelHealth = 30.0
+	# Default: 2.0
+	# Range: 0.0 ~ 600.0
+	callSwarmCooldownSeconds = 2.0
+	# Default: 16.0
+	# Range: 2.0 ~ 64.0
+	forageRange = 16.0
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	sicEmRange = 32.0
+	# Default: 1.0
+	# Range: 0.0 ~ 600.0
+	sicEmCooldownSeconds = 1.0
+	# Default: 60
+	# Range: 1 ~ 1200
+	squirrelPileTicks = 60
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	squirrelPileCooldownSeconds = 20.0
+	# Default: 60.0
+	# Range: 1.0 ~ 10000.0
+	gnawTicksPerHardness = 60.0
+	# Default: 64
+	# Range: 1 ~ 4096
+	gnawMaxBlocks = 64
+	gnawDropsItems = true
+	# Default: 60
+	# Range: 1 ~ 3600
+	tippyToeRespawnSeconds = 60
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	swarmBiteDamage = 3.0
+	# Default: 2.6
+	# Range: 0.0 ~ 10000.0
+	squirrelPileBiteDamage = 2.6
+	# Default: 6.4
+	# Range: 0.0 ~ 10000.0
+	tippyToeBiteDamage = 6.4
+
+[flameOnJohnnyStorm]
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 30.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 5.6
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 5.6
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	# Default: 0.09
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.09
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	flameOutCooldownSeconds = 5.0
+	# Default: 0.4
+	# Range: 0.0 ~ 600.0
+	fireballCooldownSeconds = 0.4
+	# Default: 24.0
+	# Range: 2.0 ~ 64.0
+	flameCageRange = 24.0
+	# Default: 80
+	# Range: 1 ~ 1200
+	flameCageTicks = 80
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	flameCageCooldownSeconds = 12.0
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	novaFlareRadius = 8.0
+	# Default: 30.0
+	# Range: 0.0 ~ 600.0
+	novaFlareCooldownSeconds = 30.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	novaFlareBurnoutSeconds = 10.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	fireballDamage = 30.0
+	# Default: 17.0
+	# Range: 0.0 ~ 10000.0
+	flameCageDamagePerSecond = 17.0
+	# Default: 74.0
+	# Range: 0.0 ~ 10000.0
+	novaFlareDamage = 74.0
+
+[invisibilitySueStorm]
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 30.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 3.5
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 3.5
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	vanishCooldownSeconds = 3.0
+	# Default: 200
+	# Range: 1 ~ 6000
+	forceFieldTicks = 200
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	forceFieldCooldownSeconds = 12.0
+	# Default: 10.0
+	# Range: 0.5 ~ 600.0
+	forceBubbleSeconds = 10.0
+	# Default: 15.0
+	# Range: 0.0 ~ 600.0
+	forceBubbleCooldownSeconds = 15.0
+	# Default: 3.5
+	# Range: 1.0 ~ 16.0
+	forceBubbleRadius = 3.5
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	forceBubbleDamageTakenMultiplier = 0.25
+	# Default: 12.0
+	# Range: 2.0 ~ 64.0
+	forceBlastRange = 12.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	forceBlastCooldownSeconds = 5.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 40.0
+	# Range: 0.0 ~ 10000.0
+	forceBlastDamage = 40.0
+
+[elasticityReedRichards]
+	# Default: 28.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 28.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 4.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 35.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 35.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:player.entity_interaction_range;3.0;ADD_VALUE", "minecraft:player.block_interaction_range;3.0;ADD_VALUE"]
+	# Default: 10.0
+	# Range: 2.0 ~ 64.0
+	stretchPunchRange = 10.0
+	# Default: 1.5
+	# Range: 0.0 ~ 600.0
+	stretchPunchCooldownSeconds = 1.5
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	stretchSweepRadius = 6.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	stretchSweepCooldownSeconds = 8.0
+	# Default: 1.4
+	# Range: 0.0 ~ 10.0
+	bounceMaxSpeed = 1.4
+	# Default: 1.0
+	# Range: 0.0 ~ 600.0
+	shapeShiftCooldownSeconds = 1.0
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	slingshotCooldownSeconds = 3.0
+	# Default: 2.6
+	# Range: 0.1 ~ 10.0
+	slingshotSpeed = 2.6
+	# Default: 8.0
+	# Range: 0.5 ~ 600.0
+	bouncyBallSeconds = 8.0
+	# Default: 6.0
+	# Range: 2.0 ~ 32.0
+	stretchHammerRange = 6.0
+	# Default: 3.0
+	# Range: 0.5 ~ 16.0
+	stretchHammerRadius = 3.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	stretchHammerCooldownSeconds = 10.0
+	# Default: 0.75
+	# Range: 0.1 ~ 5.0
+	pogoBounce = 0.75
+	# Default: 1.25
+	# Range: 0.1 ~ 5.0
+	pogoBoostBounce = 1.25
+	# Default: 8
+	# Range: 2 ~ 32
+	bridgeLength = 8
+	# Default: 30.0
+	# Range: 1.0 ~ 600.0
+	bridgeSeconds = 30.0
+	# Default: 1.5
+	# Range: 0.0 ~ 5.0
+	stiltsStepHeight = 1.5
+	# Default: 0.25
+	# Range: 0.0 ~ 5.0
+	stiltsSpeedBonus = 0.25
+	# Default: 0.4
+	# Range: 0.05 ~ 2.0
+	boatSpeed = 0.4
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	# Default: 50.0
+	# Range: 0.0 ~ 10000.0
+	stretchPunchDamage = 50.0
+	# Default: 66.0
+	# Range: 0.0 ~ 10000.0
+	stretchHammerDamage = 66.0
+	# Default: 38.0
+	# Range: 0.0 ~ 10000.0
+	stretchSweepDamage = 38.0
+	# Default: 16.0
+	# Range: 0.0 ~ 10000.0
+	bouncyBallDamage = 16.0
+	# Default: 25.0
+	# Range: 0.0 ~ 10000.0
+	pogoStompDamage = 25.0
+
+[rockHideBenGrimm]
+	# Default: 44.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 44.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 45.0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;1.0;ADD_VALUE", "minecraft:generic.max_absorption;20.0;ADD_VALUE"]
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	rockPlatingMax = 20.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	rockPlatingRegenPerSecond = 2.0
+	# Default: 5
+	# Range: 0 ~ 600
+	rockPlatingRegenDelaySeconds = 5
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	thirdPunchDamageMultiplier = 2.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	clobberCooldownSeconds = 8.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	wrestleCooldownSeconds = 10.0
+	# Default: 4
+	# Range: 1 ~ 64
+	ripAndTossMaxBlocks = 4
+	# Default: 1.6
+	# Range: 0.1 ~ 10.0
+	ripAndTossThrowSpeed = 1.6
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	ripAndTossCooldownSeconds = 6.0
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	braceDamageTakenMultiplier = 0.3
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	superJumpHorizontal = 1.6
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	superJumpVertical = 1.5
+	# Default: 2.3
+	# Range: 0.0 ~ 10.0
+	superJumpStandingVertical = 2.3
+	# Default: 20
+	# Range: 0 ~ 1200
+	superJumpCooldownTicks = 20
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	# Default: 110.0
+	# Range: 0.0 ~ 10000.0
+	clobberDamage = 110.0
+	# Default: 38.0
+	# Range: 0.0 ~ 10000.0
+	landingCraterDamage = 38.0
+	# Default: 90.0
+	# Range: 0.0 ~ 10000.0
+	wrestleDamage = 90.0
+	# Default: 70.0
+	# Range: 0.0 ~ 10000.0
+	ripAndTossDamage = 70.0
+
+[kineticChargeRemyLebeau]
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 24.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 14.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;6.0;ADD_VALUE"]
+	#Damage at the center of a kinetic burst from a normal thrown item.
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	kineticBurstDamage = 24.0
+	# Default: 2.5
+	# Range: 0.5 ~ 16.0
+	kineticBurstRadius = 2.5
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	kineticImpactDamage = 8.0
+	#Thrown weapons add their attack damage times this to the impact.
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	thrownWeaponDamageMultiplier = 1.5
+	# Default: 2.0
+	# Range: 0.1 ~ 10.0
+	throwSpeed = 2.0
+	# Default: 0.6
+	# Range: 0.0 ~ 600.0
+	kineticThrowCooldownSeconds = 0.6
+	#Damage and radius multiplier for the free card thrown with an empty hand.
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	phantomCardMultiplier = 0.6
+	# Default: 0.7
+	# Range: 0.0 ~ 10.0
+	cardRadiusMultiplier = 0.7
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	heavyItemMultiplier = 1.5
+	# Default: 1.8
+	# Range: 0.0 ~ 10.0
+	explosiveItemMultiplier = 1.8
+	#Kinetic bursts break blocks. The superpower griefing game rule must also be on.
+	kineticBlockDamage = true
+	#Durability a returning item loses each time it is thrown.
+	# Default: 4
+	# Range: 0 ~ 1000
+	returnDurabilityCost = 4
+	# Default: 5
+	# Range: 1 ~ 16
+	cardFanCount = 5
+	# Default: 30.0
+	# Range: 0.0 ~ 180.0
+	cardFanSpreadDegrees = 30.0
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	cardFanCooldownSeconds = 4.0
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	chargeTouchRange = 6.0
+	# Default: 50
+	# Range: 1 ~ 1200
+	chargeTouchFuseTicks = 50
+	# Default: 40.0
+	# Range: 0.0 ~ 10000.0
+	chargeTouchDamage = 40.0
+	# Default: 3.5
+	# Range: 0.5 ~ 16.0
+	chargeTouchRadius = 3.5
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	chargeTouchCooldownSeconds = 6.0
+	# Default: 1.4
+	# Range: 0.0 ~ 10.0
+	boVaultHorizontal = 1.4
+	# Default: 0.9
+	# Range: 0.0 ~ 10.0
+	boVaultVertical = 0.9
+	#Vault boost while holding an item in the gambit/staffs tag.
+	# Default: 1.4
+	# Range: 1.0 ~ 10.0
+	boVaultStaffMultiplier = 1.4
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	boVaultStaffSlamDamage = 20.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	boVaultCooldownSeconds = 5.0
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	fullHouseRange = 32.0
+	# Default: 5
+	# Range: 1 ~ 16
+	fullHouseTargets = 5
+	# Default: 36.0
+	# Range: 0.0 ~ 10000.0
+	fullHouseDamage = 36.0
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	fullHouseCooldownSeconds = 20.0
+	# Default: 2.0
+	# Range: 0.5 ~ 16.0
+	chargedAmmoRadius = 2.0
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	chargedAmmoDamage = 14.0
+	#Hunger exhaustion per charged projectile.
+	# Default: 0.6
+	# Range: 0.0 ~ 40.0
+	chargedAmmoExhaustion = 0.6
+	#Charged Ammo also charges Scorched Guns bullets.
+	chargeGunProjectiles = false
+	#Gambit has Hero of the Village while injected.
+	cajunCharm = true
+
+[absorptionAnnaMarie]
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 42.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 0.8
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.8
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 28.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 28.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	# Default: 3
+	# Range: 1 ~ 3
+	memorySlots = 3
+	# Default: 180.0
+	# Range: 1.0 ~ 36000.0
+	memorySeconds = 180.0
+	# Default: 60.0
+	# Range: 1.0 ~ 36000.0
+	bossMemorySeconds = 60.0
+	#Scales the damage of every absorbed ability.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	memoryDamageMultiplier = 1.0
+	#Scales the cooldown of every absorbed ability.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	memoryCooldownMultiplier = 1.0
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	drainDamage = 8.0
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	drainHeal = 4.0
+	# Default: 100
+	# Range: 0 ~ 6000
+	drainWeakenTicks = 100
+	#Damage dealt to mobs that hit Rogue in melee while her gloves are off.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	involuntaryDrainDamage = 3.0
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	siphonTouchRange = 4.0
+	# Default: 16.0
+	# Range: 0.0 ~ 10000.0
+	siphonTouchDamage = 16.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	siphonTouchCooldownSeconds = 8.0
+	absorbPlayers = true
+	#How long Rogue keeps powers borrowed from another player.
+	# Default: 60.0
+	# Range: 1.0 ~ 36000.0
+	borrowSeconds = 60.0
+	#How long an absorbed player's abilities stay on cooldown.
+	# Default: 15.0
+	# Range: 0.0 ~ 600.0
+	victimShutdownSeconds = 15.0
+	#Gorgon and Cockatrice memories turn non-boss mobs to stone (needs Ice and Fire).
+	petrifyMobs = true
+
+[pyrotechnicsJubilationLee]
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 20.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 7.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;4.0;ADD_VALUE"]
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	paffDamage = 14.0
+	# Default: 2.2
+	# Range: 0.1 ~ 10.0
+	paffSpeed = 2.2
+	# Default: 0.5
+	# Range: 0.0 ~ 600.0
+	paffCooldownSeconds = 0.5
+	# Default: 5
+	# Range: 1 ~ 32
+	fireworkVolleyRockets = 5
+	# Default: 18.0
+	# Range: 0.0 ~ 10000.0
+	fireworkVolleyDamage = 18.0
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	fireworkVolleyRange = 32.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	fireworkVolleyCooldownSeconds = 6.0
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	flashbangRadius = 8.0
+	# Default: 80
+	# Range: 1 ~ 1200
+	flashbangTicks = 80
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	flashbangDamage = 6.0
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	flashbangCooldownSeconds = 12.0
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	pyroJumpVertical = 1.2
+	# Default: 1.3
+	# Range: 0.0 ~ 10.0
+	pyroJumpHorizontal = 1.3
+	#Flight duration of the rocket Pyro Jump fires while gliding.
+	# Default: 3
+	# Range: 1 ~ 10
+	pyroJumpElytraFlight = 3
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	pyroJumpCooldownSeconds = 4.0
+	# Default: 16
+	# Range: 1 ~ 128
+	grandFinaleRockets = 16
+	# Default: 10.0
+	# Range: 2.0 ~ 64.0
+	grandFinaleRadius = 10.0
+	# Default: 30.0
+	# Range: 0.0 ~ 10000.0
+	grandFinaleDamage = 30.0
+	# Default: 80
+	# Range: 1 ~ 1200
+	grandFinaleTicks = 80
+	# Default: 60.0
+	# Range: 0.0 ~ 3600.0
+	grandFinaleCooldownSeconds = 60.0
+	#Firework rockets Jubilee boosts an elytra with last this much longer.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	elytraBoostMultiplier = 1.5
+	# Default: 12
+	# Range: 1 ~ 15
+	lightShowLightLevel = 12
+
+[xGenes]
+	#Chance a Hydra base chest holds X-Genes.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	hydraBaseChestChance = 0.25
+	#Chance a Hydra outpost chest holds X-Genes.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	hydraOutpostChestChance = 0.1
+	#Chance a witch killed by a player drops X-Genes.
+	# Default: 0.04
+	# Range: 0.0 ~ 1.0
+	witchDropChance = 0.04
+
+#Only used when the Viltrumite mod is installed.
+[viltrumite]
+	# Default: 54.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 54.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 0.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.8;ADD_VALUE", "minecraft:generic.safe_fall_distance;100.0;ADD_VALUE"]
+	#Viltrumite base damage. Their abilities deal a multiple of it (Sonic Punch 200-500%, Sky Breaker 300-800%).
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	baseDamage = 80.0
+	#Percent of incoming damage ignored. The Viltrumite mod defaults to 97.
+	# Default: 55.0
+	# Range: 0.0 ~ 100.0
+	damageReductionPercent = 80.0
+	#Hits that deal less than this after reduction are ignored completely.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	damageIgnoreThreshold = 4.0
+	#Health healed every 2 seconds while hurt.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	healFactor = 3.0
+	# Default: 6.0
+	# Range: 0.5 ~ 50.0
+	maxFlightSpeed = 9.0
+	# Default: 0.012
+	# Range: 0.001 ~ 1.0
+	flightThrottleAcceleration = 0.017
+	#Turns off the Viltrumite race prompt and default race so the serum is the only way to become a Viltrumite.
+	serumOnly = true
+	takeoffBreaksBlocks = true
+	#Caps the damage reduction of Viltrumite NPCs like Conquest (98.5 by default in their mod) so heroes can hurt them.
+	# Default: 85.0
+	# Range: 0.0 ~ 100.0
+	npcMaxDamageReductionPercent = 85.0
+	# Default: 3
+	# Range: 0 ~ 64
+	npcBloodSampleDrops = 1
+	#Scales the base damage of Viltrumite NPCs. Conquest has 32 by default in their mod and his abilities deal up to 8 times that.
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	npcBaseDamageMultiplier = 0.35
+	#Most damage one hit from a Viltrumite NPC can deal, like the per-hit cap on Hydra villains.
+	# Default: 35.0
+	# Range: 1.0 ~ 100000.0
+	npcPerHitCap = 35.0
+	#Max health of Lucan, Vidor and Thula. Their mod leaves them at 20 like a normal player. 0 keeps that.
+	# Default: 300.0
+	# Range: 0.0 ~ 100000.0
+	npcSquadHealth = 300.0
+	#Max health of Conquest. 0 keeps the default 20.
+	# Default: 600.0
+	# Range: 0.0 ~ 100000.0
+	npcConquestHealth = 600.0
+	#Viltrumite NPCs only take damage from players, their projectiles and their pets. Mobs, falls, fire and drowning can't hurt them.
+	npcOnlyPlayerDamage = true
+	#Lets Viltrumite NPCs pick up dropped items. Anything they pick up is gone when they leave.
+	npcItemPickup = false
+	#Lets Viltrumite NPC attacks break blocks with block entities, like chests, graves and machines.
+	npcBreakBlockEntities = false
+	#Which blocks Viltrumite NPC attacks, flight and launched victims can break. TAGGED only breaks blocks in the integrated_superheroes:viltrumite_npc_breakable tag (natural terrain), NONE breaks nothing and ALL breaks anything their mod allows. Blocks with block entities also need npcBreakBlockEntities. With the mobGriefing game rule off they break nothing.
+	#Allowed Values: NONE, TAGGED, ALL
+	npcBlockBreaking = "NONE"
+	#Random Viltrumite invasions only start once the Ender Dragon has been killed. Rituals and commands still work.
+	randomInvasionsNeedDragon = true
+	#Random Viltrumite invasions only target players with this advancement. Leave empty for any player.
+	randomInvasionsNeedAdvancement = "integrated_boogaloo:deadpool/ultimate_armor"
+	#Gives serum Viltrumites a Viltrumite suit skin and cape while the power is injected.
+	suitCosmetics = true
+	suitSkin = "skin_omniman_1"
+	suitCape = "red"
+	#Plays Viltrumite arm and body animations for Hulk's Thunderclap, Thing's Clobberin' Time and Black Panther's Claw Swipe. Purely cosmetic.
+	heroAnimations = true
+	#Serum heroes who fly with Viltrumite flight instead of plain hovering: double-tap jump to take off, camera roll, sonic booms and the block-breaking takeoff. Their Flight toggle must be on. Shazam only flies while powered, and a Kryptonian near kryptonite drops out of the sky.
+	viltrumiteFlightHeroes = ["binary_carol_danvers", "kryptonian_clark_kent", "compound_v_homelander", "martian_jonn_jonzz", "shazam_billy_batson"]
+	#Lets players who aren't Viltrumites spill human blood when hurt. Viltrumites always bleed Viltrumite blood.
+	humansBleed = false
+	#Gun bullets that would deal this much damage or less bounce off these heroes. Stronger rounds still hit. Format: power_id=max_damage
+	bulletproofHeroes = ["kryptonian_clark_kent=20", "compound_v_homelander=20", "viltrumite_blood_omni_man=20", "shazam_billy_batson=16", "martian_jonn_jonzz=14", "gamma_mutation_bruce_banner=12", "rock_hide_ben_grimm=12"]
+
+	[viltrumite.rogue]
+		# Default: 25.0
+		# Range: 0.0 ~ 10000.0
+		borrowedBaseDamage = 25.0
+		# Default: 35.0
+		# Range: 0.0 ~ 100.0
+		borrowedDamageReductionPercent = 35.0
+		# Default: 60.0
+		# Range: 0.0 ~ 10000.0
+		viltrumiteRushDamage = 60.0
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		viltrumiteRushCooldownSeconds = 6.0
+
+	#Keeps the Viltrumite mod from interfering with other mods.
+	[viltrumite.safeguards]
+		#Only takes away flight the Viltrumite mod gave. Without this, their mod removes flight from every player who isn't a Viltrumite, every tick, breaking flight from other mods. Grabbed players get their own flight back when released.
+		protectOtherFlight = true
+		#Stops the Viltrumite mod from cancelling teleports from commands and other mods during Super Speed and dashes, and limits its anti-cheat bypass to movement checks.
+		protectTeleports = true
+		#Damage tagged to bypass invulnerability or resistance ignores Viltrumite damage reduction and blocking.
+		respectBypassDamage = true
+		#Effects in the integrated_superheroes:viltrumite_bypass tag can still be given to Viltrumites, who otherwise reject every harmful effect.
+		allowBypassEffects = true
+		#Limits Viltrumite pose, hand, FOV and screen shader changes to Viltrumites and fliers so they don't override other mods' animations and effects.
+		limitVisuals = true
+		#Runs Viltrumite punch, chop and Thunderclap physics once per tick instead of once per player, skips their grab checks for entities nobody is holding, and sends grab hand positions once per tick instead of every frame.
+		performanceFixes = true
+		#Viltrumites can't grab, pull or launch bosses or anything in the integrated_superheroes:no_control tag. Their punches still do damage.
+		protectBosses = true
+
+[kryptonian]
+	# Default: 89.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 89.0
+	# Default: 9.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 9.0
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 125.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 125.0
+	# Default: 2
+	# Range: 0 ~ 255
+	strengthLevel = 2
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.8;ADD_VALUE", "minecraft:generic.safe_fall_distance;100.0;ADD_VALUE"]
+	# Default: 0.12
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.12
+	#Speed effect level while the Super Speed toggle is on.
+	# Default: 3
+	# Range: 1 ~ 10
+	superSpeedLevel = 3
+	# Default: 110.0
+	# Range: 0.0 ~ 10000.0
+	heatVisionDamage = 110.0
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	heatVisionRange = 32.0
+	# Default: 40
+	# Range: 1 ~ 400
+	heatVisionDurationTicks = 40
+	#Heat vision melts blocks in this radius. 0 turns it off. The superpower griefing game rule must also be on.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	heatVisionTerrainRadius = 1.0
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	heatVisionCooldownSeconds = 4.0
+	# Default: 50.0
+	# Range: 0.0 ~ 10000.0
+	superBreathDamage = 50.0
+	# Default: 12.0
+	# Range: 2.0 ~ 64.0
+	superBreathRange = 12.0
+	# Default: 100
+	# Range: 0 ~ 1200
+	superBreathFreezeTicks = 100
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	superBreathCooldownSeconds = 10.0
+	# Default: 2.6
+	# Range: 0.1 ~ 10.0
+	flyingPunchSpeed = 2.6
+	# Default: 200.0
+	# Range: 0.0 ~ 10000.0
+	flyingPunchDamage = 200.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	flyingPunchCooldownSeconds = 5.0
+	#Creatures in this radius glow through walls while the X-Ray Vision toggle is on.
+	# Default: 32.0
+	# Range: 0.0 ~ 128.0
+	xRayRadius = 32.0
+	#Damage multiplier in full daylight with open sky.
+	# Default: 1.3
+	# Range: 0.0 ~ 10.0
+	solarMaxMultiplier = 1.3
+	#Damage multiplier at night or deep underground.
+	# Default: 0.85
+	# Range: 0.0 ~ 10.0
+	solarMinMultiplier = 0.85
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	solarRegenPerSecond = 1.5
+	#Percent of incoming damage ignored in full daylight with open sky. None while weakened by kryptonite or drained.
+	# Default: 65.0
+	# Range: 0.0 ~ 100.0
+	sunDamageReductionPercent = 65.0
+	#Percent of incoming damage ignored at night or deep underground.
+	# Default: 45.0
+	# Range: 0.0 ~ 100.0
+	shadeDamageReductionPercent = 45.0
+	#How close someone holding kryptonite (the integrated_superheroes:kryptonite item tag) has to be to weaken a Kryptonian.
+	# Default: 8.0
+	# Range: 0.0 ~ 64.0
+	kryptoniteRadius = 8.0
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	kryptoniteDamageTakenMultiplier = 2.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	kryptoniteDamagePerSecond = 1.0
+	#Kryptonite blocks (the integrated_superheroes:kryptonite block tag) weaken a Kryptonian within this many blocks. 0 turns it off.
+	# Default: 4.0
+	# Range: 0.0 ~ 8.0
+	kryptoniteBlockRadius = 4.0
+	#Being inside the Toxic Caves weakens a Kryptonian.
+	kryptoniteInToxicCaves = true
+	#Seconds in full open daylight to fill the solar meter.
+	# Default: 90.0
+	# Range: 1.0 ~ 3600.0
+	solarFlareChargeSeconds = 90.0
+	# Default: 350.0
+	# Range: 0.0 ~ 10000.0
+	solarFlareDamage = 350.0
+	# Default: 10.0
+	# Range: 1.0 ~ 32.0
+	solarFlareRadius = 10.0
+	#After a Solar Flare you're mortal this long: no flight, no immunities, no other powers.
+	# Default: 600
+	# Range: 0 ~ 12000
+	solarFlareDrainedTicks = 600
+	#Water in the frost breath freezes over for this long. 0 turns it off.
+	# Default: 200
+	# Range: 0 ~ 2400
+	superBreathIceTicks = 200
+
+[martian]
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 42.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 5.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 40.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 40.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;40.0;ADD_VALUE"]
+	# Default: 0.09
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.09
+	# Default: 120
+	# Range: 20 ~ 2400
+	phaseTicks = 120
+	# Default: 16.0
+	# Range: 0.0 ~ 600.0
+	phaseCooldownSeconds = 16.0
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	vanishCooldownSeconds = 6.0
+	#How long Camouflage lasts before it drops on its own. Starting a phase also ends it.
+	# Default: 160
+	# Range: 20 ~ 12000
+	camouflageTicks = 160
+	#Fire damage taken is multiplied by this.
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	fireDamageMultiplier = 2.0
+	#How long crouch + Density Shift keeps you dense.
+	# Default: 200
+	# Range: 20 ~ 2400
+	denseTicks = 200
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	denseCooldownSeconds = 12.0
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	denseArmor = 5.0
+	#Melee damage multiplier while dense.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	denseAttackMultiplier = 1.5
+	#Damage of the shockwave when you land from a fall of 4+ blocks while dense.
+	# Default: 40.0
+	# Range: 0.0 ~ 10000.0
+	denseSlamDamage = 40.0
+	#Damage multiplier on the hit that breaks Camouflage.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	camouflageStrikeMultiplier = 1.5
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	martianVisionDamage = 60.0
+	# Default: 14.0
+	# Range: 2.0 ~ 64.0
+	martianVisionRange = 14.0
+	# Default: 24
+	# Range: 1 ~ 400
+	martianVisionDurationTicks = 24
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	martianVisionCooldownSeconds = 6.0
+	# Default: 16.0
+	# Range: 2.0 ~ 64.0
+	psychicGripRange = 16.0
+	#How long a gripped creature fights for you.
+	# Default: 200
+	# Range: 20 ~ 2400
+	psychicGripTicks = 200
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	psychicGripCooldownSeconds = 20.0
+	# Default: 24.0
+	# Range: 2.0 ~ 64.0
+	mindControlRange = 24.0
+	#How long you can drive a creature's body. Taking damage or catching fire ends it early.
+	# Default: 160
+	# Range: 20 ~ 2400
+	mindControlTicks = 160
+	# Default: 60.0
+	# Range: 0.0 ~ 600.0
+	mindControlCooldownSeconds = 60.0
+
+[shazam]
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.1
+	# Default: 2
+	# Range: 1 ~ 10
+	speedLevel = 2
+	#Damage the transformation bolt deals to anything right next to you.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	transformBoltDamage = 20.0
+	# Default: 15.0
+	# Range: 0.0 ~ 600.0
+	transformCooldownSeconds = 15.0
+	#Powering up fully heals you at most once per this many seconds. 0 turns the heal off.
+	# Default: 300.0
+	# Range: 0.0 ~ 86400.0
+	transformHealCooldownSeconds = 300.0
+	# Default: 70.0
+	# Range: 0.0 ~ 10000.0
+	lightningDamage = 70.0
+	# Default: 40.0
+	# Range: 4.0 ~ 128.0
+	lightningRange = 40.0
+	# Default: 2.5
+	# Range: 0.5 ~ 16.0
+	lightningRadius = 2.5
+	# Default: 2
+	# Range: 0 ~ 16
+	lightningChainTargets = 2
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	lightningCooldownSeconds = 5.0
+	# Default: 2.4
+	# Range: 0.1 ~ 10.0
+	thunderDashSpeed = 2.4
+	# Default: 90.0
+	# Range: 0.0 ~ 10000.0
+	thunderDashDamage = 90.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	thunderDashCooldownSeconds = 5.0
+	#Thunder Dash jumps between up to this many enemies. With none in front of you it's a straight dash.
+	# Default: 3
+	# Range: 1 ~ 10
+	thunderDashHops = 3
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	thunderDashHopRange = 10.0
+	#Getting struck by lightning while powered heals you and resets your cooldowns at most once per this many seconds.
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	catchLightningCooldownSeconds = 20.0
+
+	#Stats while powered up.
+	[shazam.powered]
+		# Default: 64.0
+		# Range: 0.0 ~ 10000.0
+		bonusHealth = 64.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		bonusArmor = 7.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		bonusAttackKnockback = 2.0
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		bonusStepHeight = 0.5
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		bonusMovementSpeed = 0.02
+		# Default: 80.0
+		# Range: 0.0 ~ 10000.0
+		bonusUnarmedDamage = 80.0
+		# Default: 1
+		# Range: 0 ~ 255
+		strengthLevel = 1
+		#Extra permanent attribute modifiers while this power is injected.
+		#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+		extraAttributes = ["minecraft:generic.knockback_resistance;0.6;ADD_VALUE", "minecraft:generic.safe_fall_distance;100.0;ADD_VALUE"]
+
+	#Stats while human. Normal player by default.
+	[shazam.human]
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		bonusHealth = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		bonusArmor = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		bonusAttackKnockback = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		bonusStepHeight = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		bonusMovementSpeed = 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 10000.0
+		bonusUnarmedDamage = 0.0
+		# Default: 0
+		# Range: 0 ~ 255
+		strengthLevel = 0
+		#Extra permanent attribute modifiers while this power is injected.
+		#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+		extraAttributes = []
+
+[atlantean]
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 42.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 45.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["neoforge:swim_speed;1.5;ADD_MULTIPLIED_BASE"]
+	#Damage multiplier while in water or rain.
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	waterDamageMultiplier = 1.5
+	#Seconds out of water before an Atlantean dries out and weakens. 0 turns it off.
+	# Default: 600
+	# Range: 0 ~ 72000
+	drySeconds = 600
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	dryDamageMultiplier = 0.6
+	# Default: 3
+	# Range: 1 ~ 10
+	seaLifeCount = 3
+	# Default: 30
+	# Range: 1 ~ 600
+	seaLifeSeconds = 30
+	# Default: 45.0
+	# Range: 0.0 ~ 600.0
+	seaLifeCooldownSeconds = 45.0
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	tridentDamage = 45.0
+	# Default: 3.0
+	# Range: 0.1 ~ 10.0
+	tridentSpeed = 3.0
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	tridentCooldownSeconds = 3.0
+	#Riptide Surge: press jump again in mid-air to launch where you're looking.
+	# Default: 2.2
+	# Range: 0.1 ~ 10.0
+	surgeSpeed = 2.2
+	# Default: 40.0
+	# Range: 0.0 ~ 10000.0
+	surgeDamage = 40.0
+	# Default: 2.0
+	# Range: 0.0 ~ 600.0
+	surgeCooldownSeconds = 2.0
+	#Ticks before the thrown trident flies back to you.
+	# Default: 40
+	# Range: 5 ~ 400
+	tridentLifeTicks = 40
+	#Extra lightning damage when the trident hits while you're in water or rain.
+	# Default: 25.0
+	# Range: 0.0 ~ 10000.0
+	tridentBoltDamage = 25.0
+	#Sea creatures in the integrated_superheroes:sea_kin tag won't pick a fight with an Atlantean until he attacks them.
+	seaRespectsKing = true
+	#Call of the Sea with no water nearby slams a ring of water around you instead.
+	# Default: 25.0
+	# Range: 0.0 ~ 10000.0
+	landSurgeDamage = 25.0
+	#Missile squids fired by Missile Squids.
+	# Default: 3
+	# Range: 1 ~ 12
+	missileSquidCount = 3
+	#Extra missile squids while you're in water or rain.
+	# Default: 2
+	# Range: 0 ~ 12
+	missileSquidWetBonus = 2
+	# Default: 1.6
+	# Range: 0.1 ~ 6.0
+	missileSquidSpeed = 1.6
+	#Damage per bite from a latched missile squid. They bite a little under once a second.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	missileSquidBiteDamage = 6.0
+	# Default: 10
+	# Range: 1 ~ 120
+	missileSquidSeconds = 10
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	missileSquidCooldownSeconds = 12.0
+	#Damage of the Octopus Bomb's blast at its center.
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	octopusBombDamage = 60.0
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	octopusBombRadius = 4.0
+	#Ticks the octopus holds and inks its target before it blows.
+	# Default: 40
+	# Range: 0 ~ 200
+	octopusBombHoldTicks = 40
+	# Default: 14.0
+	# Range: 0.0 ~ 600.0
+	octopusBombCooldownSeconds = 14.0
+	#Seconds a sea creature fights for you after Speak to the Sea.
+	# Default: 60
+	# Range: 1 ~ 600
+	commandSeconds = 60
+	# Default: 24.0
+	# Range: 2.0 ~ 64.0
+	commandRange = 24.0
+	# Default: 30.0
+	# Range: 0.0 ~ 600.0
+	commandCooldownSeconds = 30.0
+	#Underwater, sea creatures within this many blocks glow for you. 0 turns it off.
+	# Default: 32.0
+	# Range: 0.0 ~ 128.0
+	seaSenseRadius = 32.0
+
+[amazon]
+	# Default: 49.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 49.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 1.5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 55.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 55.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.5;ADD_VALUE", "minecraft:generic.safe_fall_distance;20.0;ADD_VALUE"]
+	# Default: 3
+	# Range: 1 ~ 10
+	leapJumpLevel = 3
+	#Melee damage taken while guarding with the bracelets. Projectiles from the front are deflected.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	guardMeleeDamageMultiplier = 0.5
+	#How long Bracelets Up stays raised.
+	# Default: 4.0
+	# Range: 0.5 ~ 60.0
+	guardSeconds = 4.0
+	#Cooldown of Bracelets Up, counted from when you raise them.
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	guardCooldownSeconds = 12.0
+	# Default: 20.0
+	# Range: 2.0 ~ 64.0
+	lassoRange = 20.0
+	# Default: 80
+	# Range: 0 ~ 1200
+	lassoPacifyTicks = 80
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	lassoCooldownSeconds = 6.0
+	# Default: 75.0
+	# Range: 0.0 ~ 10000.0
+	braceletClashDamage = 75.0
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	braceletClashRadius = 6.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	braceletClashCooldownSeconds = 10.0
+	#Lightning, or a beam or spell from the front, hitting raised bracelets is blocked and fires a free Bracelet Clash.
+	braceletsCatchBeams = true
+
+[sonic]
+	# Default: 26.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 26.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.02
+	# Default: 28.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 28.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;6.0;ADD_VALUE"]
+	#Range when the cry starts. It grows to canaryCryMaxRange.
+	# Default: 10.0
+	# Range: 2.0 ~ 64.0
+	canaryCryRange = 14.0
+	#Half-angle when the cry starts. It widens to canaryCryMaxHalfAngleDegrees.
+	# Default: 18.0
+	# Range: 5.0 ~ 90.0
+	canaryCryHalfAngleDegrees = 30.0
+	#Push per pulse.
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	canaryCryKnockback = 1.8
+	# Default: 40
+	# Range: 0 ~ 1200
+	canaryCryStunTicks = 40
+	#Cooldown after a full-length cry.
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	canaryCryCooldownSeconds = 6.0
+	#The Canary Cry breaks glass in its path. The superpower griefing game rule must also be on.
+	canaryCryShattersGlass = true
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	sonicBurstDamage = 60.0
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	sonicBurstRadius = 6.0
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	sonicBurstCooldownSeconds = 10.0
+	#Damage of each pulse of the Canary Cry. It pulses every 5 ticks while you keep screaming.
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	canaryCryPulseDamage = 14.0
+	# Default: 18.0
+	# Range: 2.0 ~ 64.0
+	canaryCryMaxRange = 18.0
+	# Default: 40.0
+	# Range: 5.0 ~ 90.0
+	canaryCryMaxHalfAngleDegrees = 40.0
+	#Longest the cry lasts. Press again to stop sooner; the cooldown scales with how long you screamed.
+	# Default: 60
+	# Range: 5 ~ 400
+	canaryCryMaxTicks = 60
+	#A cry that reaches a sculk sensor or shrieker makes it pulse with this much damage around it.
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	resonanceDamage = 24.0
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	resonanceRadius = 4.0
+	#Upward launch speed of Sonic Lift.
+	# Default: 1.5
+	# Range: 0.1 ~ 5.0
+	sonicLiftPower = 1.5
+	#Damage to creatures under you when you launch.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	sonicLiftDamage = 20.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	sonicLiftCooldownSeconds = 5.0
+
+[homelander]
+	# Default: 89.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 89.0
+	# Default: 9.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 9.0
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 120.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 120.0
+	# Default: 2
+	# Range: 0 ~ 255
+	strengthLevel = 2
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.8;ADD_VALUE", "minecraft:generic.safe_fall_distance;100.0;ADD_VALUE"]
+	# Default: 0.15
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.15
+	# Default: 120.0
+	# Range: 0.0 ~ 10000.0
+	laserSweepDamage = 120.0
+	# Default: 28.0
+	# Range: 4.0 ~ 128.0
+	laserSweepRange = 28.0
+	# Default: 30
+	# Range: 1 ~ 400
+	laserSweepDurationTicks = 30
+	#How many degrees the lasers sweep across, left to right.
+	# Default: 80.0
+	# Range: 0.0 ~ 360.0
+	laserSweepArcDegrees = 80.0
+	#The lasers cut blocks in this radius. 0 turns it off. The superpower griefing game rule must also be on.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	laserSweepTerrainRadius = 1.0
+	#Only blocks with blast resistance up to this get cut. 3 cuts dirt, sand, wood and glass but not stone.
+	# Default: 3.0
+	# Range: 0.0 ~ 3600000.0
+	laserSweepMaxBlastResistance = 3.0
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	laserSweepCooldownSeconds = 5.0
+	#Players and mobs in this radius glow through walls while the Super Hearing toggle is on.
+	# Default: 24.0
+	# Range: 0.0 ~ 128.0
+	superHearingRadius = 24.0
+	# Default: 12.0
+	# Range: 1.0 ~ 64.0
+	intimidateRadius = 12.0
+	#How long mobs run away and players stay weakened.
+	# Default: 100
+	# Range: 1 ~ 1200
+	intimidateTicks = 100
+	# Default: 2
+	# Range: 1 ~ 10
+	intimidateWeaknessLevel = 2
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	intimidateCooldownSeconds = 20.0
+	#Health restored by drinking milk. Milk never clears Homelander's effects.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	milkHeal = 10.0
+	# Default: 3
+	# Range: 1 ~ 10
+	milkStrengthLevel = 3
+	# Default: 200
+	# Range: 0 ~ 12000
+	milkStrengthTicks = 200
+	#Seconds before milk heals and strengthens again.
+	# Default: 15.0
+	# Range: 0.0 ~ 600.0
+	milkCooldownSeconds = 15.0
+	#Reach of Grab and Throw.
+	# Default: 5.0
+	# Range: 1.0 ~ 32.0
+	grabRange = 5.0
+	# Default: 2.4
+	# Range: 0.1 ~ 10.0
+	grabThrowSpeed = 2.4
+	#Damage to the thrown creature and whatever it hits.
+	# Default: 130.0
+	# Range: 0.0 ~ 10000.0
+	grabThrowDamage = 130.0
+	#Percent of incoming damage ignored, day or night. Sources that bypass resistance or invulnerability ignore it.
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	damageReductionPercent = 50.0
+	#How long you can carry a grabbed creature before you drop it.
+	# Default: 200
+	# Range: 20 ~ 2400
+	grabHoldTicks = 200
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	grabCooldownSeconds = 8.0
+
+[serumSkins]
+	#Lets serum skins change a hero's name, colours and small traits. When off, every serum uses its base look.
+	enabled = true
+	#Gaining a hero changes your look right away: serums draw their hero's costume on the player as soon as they're injected.
+	#When off, your look stays the same until you pick one with /heroskin. The costume is only a look:
+	#it doesn't take the chest slot and grants nothing.
+	automaticLooks = false
+
+[stacking]
+	#While a powered suit is worn, serum max health and toughness only count where they beat the suit's own bonus.
+	suitHighestBonusOnly = true
+	#Shared cooldown for every power that stops a death: Last Stand, the Ancestral Plane, Probability Dodge and healing factor revives.
+	#A healing factor's revive counts as one use.
+	# Default: 300.0
+	# Range: 0.0 ~ 86400.0
+	cheatDeathCooldownSeconds = 300.0
+
+[abilityDamage]
+	#Serum ability damage bonus armor gives for its armor points, as "armor=bonus" (0.2 is +20%), filled in between entries.
+	#Suit abilities, punches and weapons don't use it.
+	#The data map integrated_superheroes:ability_damage on items overrides this for single items.
+	helmet = ["3=0", "4=0.08", "5=0.22", "6=0.45", "7=0.5"]
+	chestplate = ["8=0", "9=0.07", "10=0.2", "12=0.3", "14=0.5"]
+	leggings = ["6=0", "7=0.08", "8=0.2", "10=0.35", "12=0.5"]
+	boots = ["3=0", "4=0.08", "5=0.22", "6=0.45", "7=0.5"]
+
+[juggernaut]
+	# Default: 74.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 74.0
+	# Default: 7.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 7.0
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 65.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 65.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.scale;0.25;ADD_MULTIPLIED_BASE", "minecraft:generic.armor_toughness;8.0;ADD_VALUE", "minecraft:generic.knockback_resistance;0.5;ADD_VALUE", "minecraft:generic.safe_fall_distance;10.0;ADD_VALUE"]
+	#Top speed of Unstoppable Charge in blocks per tick.
+	# Default: 1.0
+	# Range: 0.2 ~ 2.0
+	chargeMaxSpeed = 1.0
+	#Ticks to reach top speed.
+	# Default: 30
+	# Range: 1 ~ 200
+	chargeAccelerationTicks = 30
+	#Longest a charge can last.
+	# Default: 100
+	# Range: 10 ~ 600
+	chargeMaxTicks = 100
+	#Most the charge can turn per tick with no momentum.
+	# Default: 8.0
+	# Range: 0.0 ~ 90.0
+	chargeTurnDegrees = 8.0
+	#Most the charge can turn per tick at full momentum.
+	# Default: 3.0
+	# Range: 0.0 ~ 90.0
+	chargeFullMomentumTurnDegrees = 3.0
+	#Charge damage at zero momentum, as a multiple of Colossus' steelChargeDamage.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	chargeMinDamageMultiplier = 0.5
+	#Charge damage at full momentum, as a multiple of Colossus' steelChargeDamage.
+	# Default: 1.8
+	# Range: 0.0 ~ 10.0
+	chargeMaxDamageMultiplier = 1.8
+	# Default: 6
+	# Range: 1 ~ 64
+	chargeMaxTargetsPerTick = 6
+	#Total damage one charge can deal across every creature it hits.
+	# Default: 600.0
+	# Range: 0.0 ~ 100000.0
+	chargeMaxDamagePerCharge = 600.0
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	chargeKnockback = 1.6
+	#Cooldown after a charge ends.
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	chargeCooldownSeconds = 10.0
+	#Momentum gained per block of grounded travel while charging. Momentum runs 0 to 100.
+	# Default: 7.0
+	# Range: 0.0 ~ 100.0
+	momentumPerBlock = 7.0
+	#Momentum lost for each creature the charge runs through.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	momentumLostPerHit = 4.0
+	#Hitting a wall at this fraction of top speed or faster ends the charge with a shockwave.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	impactSpeedFraction = 0.6
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	impactShockwaveDamage = 20.0
+	#Pressing Unstoppable Charge again mid-charge brakes for this long, then digs in.
+	# Default: 8
+	# Range: 1 ~ 100
+	digInBrakeTicks = 8
+	#How long you stay dug in after braking.
+	# Default: 30
+	# Range: 1 ~ 400
+	digInTicks = 30
+	#Damage taken from the front while dug in. Attacks that ignore armor or invulnerability are not reduced.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	digInFrontDamageMultiplier = 0.5
+	#Half-angle of the front covered while dug in.
+	# Default: 70.0
+	# Range: 0.0 ~ 180.0
+	digInFrontHalfAngleDegrees = 70.0
+	#Momentum needed for Crimson Shock. It spends all of it.
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	crimsonShockMinMomentum = 50.0
+	#Crimson Shock damage at full momentum. Scales down with the momentum spent.
+	# Default: 45.0
+	# Range: 0.0 ~ 10000.0
+	crimsonShockDamage = 45.0
+	#How far the Crimson Shock wave travels at full momentum.
+	# Default: 10
+	# Range: 2 ~ 32
+	crimsonShockLength = 10
+	# Default: 1.6
+	# Range: 0.0 ~ 10.0
+	crimsonShockKnockback = 1.6
+	# Default: 18.0
+	# Range: 0.0 ~ 600.0
+	crimsonShockCooldownSeconds = 18.0
+	#Lets the Breach Terrain toggle break blocks in the charge's path. Only blocks in the
+	#integrated_superheroes:juggernaut_breachable tag break, they never drop, and the superpower griefing game rule must also be on.
+	breachTerrainAllowed = true
+	#Momentum needed before the charge can break through a block.
+	# Default: 50.0
+	# Range: 0.0 ~ 100.0
+	breachMinMomentum = 50.0
+	#Tagged blocks harder than this still stop the charge.
+	# Default: 3.0
+	# Range: 0.0 ~ 50.0
+	breachMaxHardness = 3.0
+	# Default: 8
+	# Range: 0 ~ 64
+	breachBlocksPerTick = 8
+	# Default: 64
+	# Range: 0 ~ 1024
+	breachBlocksPerCharge = 64
+
+[beast]
+	# Default: 27.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 27.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.03
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 24.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;8.0;ADD_VALUE"]
+	#Launch speed of Pounce. 1.3 carries you about 12 blocks on flat ground.
+	# Default: 1.3
+	# Range: 0.2 ~ 3.0
+	pounceSpeed = 1.3
+	#Pounce damage as a fraction of Black Panther's pounceDamage.
+	# Default: 0.8
+	# Range: 0.0 ~ 10.0
+	pounceDamageMultiplier = 0.8
+	#Cooldown of Pounce. A miss still costs the full cooldown.
+	# Default: 7.0
+	# Range: 0.0 ~ 600.0
+	pounceCooldownSeconds = 7.0
+	#After a Pounce lands on an enemy, pressing Pounce again within this many ticks does a Rebound Kick.
+	# Default: 24
+	# Range: 1 ~ 200
+	reboundWindowTicks = 24
+	#How far away the second enemy can be for a Rebound Kick.
+	# Default: 8.0
+	# Range: 1.0 ~ 32.0
+	reboundRange = 8.0
+	#Rebound Kick damage as a fraction of Black Panther's pounceDamage.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	reboundDamageMultiplier = 0.5
+	#Fraction of the Pounce cooldown refunded when the Rebound Kick hits an enemy.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	reboundCooldownRefund = 0.5
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	weightedSweepRange = 4.0
+	#Weighted Sweep damage as a fraction of Black Panther's clawSwipeDamage.
+	# Default: 0.55
+	# Range: 0.0 ~ 10.0
+	weightedSweepDamageMultiplier = 0.55
+	#How long ordinary mobs stumble after a Weighted Sweep. Bosses never stumble.
+	# Default: 16
+	# Range: 0 ~ 200
+	weightedSweepStumbleTicks = 16
+	#After a stumble ends, the same creature can't be made to stumble again for this long.
+	# Default: 80
+	# Range: 0 ~ 1200
+	weightedSweepStumbleImmunityTicks = 80
+	# Default: 9.0
+	# Range: 0.0 ~ 600.0
+	weightedSweepCooldownSeconds = 9.0
+	#Jump Boost level while the Super Leap toggle is on.
+	# Default: 2
+	# Range: 1 ~ 10
+	leapJumpLevel = 2
+	#Crouch-jumping multiplies your jump height by this while Super Leap is on.
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	crouchJumpMultiplier = 2.0
+	#Sprinting crouch-jumps also multiply your forward speed by this.
+	# Default: 1.8
+	# Range: 1.0 ~ 20.0
+	crouchJumpHorizontal = 1.8
+	#How much of your sideways speed you keep each tick while clinging to a wall. Lower is slower.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	wallClingLateral = 0.5
+
+[nightcrawler]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.01
+	# Default: 18.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 18.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.safe_fall_distance;6.0;ADD_VALUE"]
+	#Farthest a Bamf can take you, in blocks.
+	# Default: 12.0
+	# Range: 2.0 ~ 32.0
+	bamfRange = 12.0
+	#How many Bamf charges you can bank. Bamf Ballet needs all of them.
+	# Default: 3
+	# Range: 1 ~ 10
+	bamfCharges = 3
+	#Seconds for one charge to come back. Charges come back one at a time.
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	bamfRechargeSeconds = 6.0
+	#After a Bamf that leaves you in the air, a fall within this many ticks hurts less.
+	# Default: 30
+	# Range: 0 ~ 200
+	landingGraceTicks = 30
+	#How much fall damage that landing grace soaks up, once.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	landingGraceDamage = 4.0
+	#Bamf Ballet picks targets you can see within this many blocks.
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	balletRange = 10.0
+	# Default: 3
+	# Range: 1 ~ 6
+	balletTargets = 3
+	#Total Bamf Ballet damage is Panther Pounce damage times this, split evenly across the targets it picks.
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	balletPounceMultiplier = 1.5
+	#Ticks between each strike of Bamf Ballet.
+	# Default: 5
+	# Range: 1 ~ 40
+	balletStepTicks = 5
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	balletCooldownSeconds = 20.0
+	#Range of the single Bamf Rogue gets from absorbing Nightcrawler.
+	# Default: 6.0
+	# Range: 2.0 ~ 32.0
+	rogueBamfRange = 6.0
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	rogueBamfCooldownSeconds = 8.0
+	#Jump Boost level while the Super Leap toggle is on.
+	# Default: 2
+	# Range: 1 ~ 10
+	leapJumpLevel = 2
+	#How much sideways movement you keep while perched on a wall. 0 holds you still, 1 lets you move freely.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	perchShuffle = 0.5
+	#Dimensions where Bamf and Bamf Ballet don't work, like "minecraft:the_end".
+	blockedDimensions = []
+
+[angel]
+	# Default: 22.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 22.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 2.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 16.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 16.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	#Flying speed while Wingbeat is on. Sprinting doubles it like normal flight.
+	# Default: 0.07
+	# Range: 0.01 ~ 1.0
+	flySpeed = 0.07
+	# Default: 100.0
+	# Range: 1.0 ~ 10000.0
+	liftMax = 100.0
+	#Lift spent to take off. Touching the ground briefly does not refund it.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	takeoffCost = 10.0
+	#Lift per second while hovering or climbing.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	hoverDrainPerSecond = 5.0
+	#Lift per second while climbing and sprinting.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	sprintClimbDrainPerSecond = 9.0
+	#Lift per second while sprinting level or downhill.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	sprintDrainPerSecond = 3.0
+	#Lift per second while flying level or downhill.
+	# Default: 1.0
+	# Range: 0.0 ~ 10000.0
+	glideDrainPerSecond = 1.0
+	#Lift per second regained while standing on the ground.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	groundRegainPerSecond = 8.0
+	#Ticks you must stay on the ground before Lift starts coming back.
+	# Default: 10
+	# Range: 0 ~ 1200
+	groundSettleTicks = 10
+	#Lift costs are multiplied by this in rain or water.
+	# Default: 1.25
+	# Range: 1.0 ~ 10.0
+	wetDrainMultiplier = 1.25
+	#Forward speed of an unpowered glide, in blocks per tick.
+	# Default: 0.55
+	# Range: 0.05 ~ 3.0
+	glideSpeed = 0.55
+	#How fast an unpowered glide sinks, in blocks per tick.
+	# Default: 0.08
+	# Range: 0.04 ~ 1.0
+	glideSink = 0.08
+	#Glide Assist opens the wings once you fall faster than this, in blocks per tick.
+	# Default: 0.6
+	# Range: 0.1 ~ 5.0
+	glideAssistFallSpeed = 0.6
+	#Fall damage is multiplied by this while Landing Aid is on.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	landingAidMultiplier = 0.5
+	#Skyfall's top damage as a multiple of Panther Pounce damage.
+	# Default: 1.2
+	# Range: 0.0 ~ 100.0
+	skyfallPounceMultiplier = 1.2
+	#Share of top damage dealt at the slowest dive speed.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	skyfallMinDamageFraction = 0.25
+	# Default: 0.8
+	# Range: 0.1 ~ 10.0
+	skyfallStartSpeed = 0.8
+	#Top dive speed in blocks per tick. Damage stops growing here.
+	# Default: 2.4
+	# Range: 0.2 ~ 10.0
+	skyfallMaxSpeed = 2.4
+	# Default: 0.12
+	# Range: 0.0 ~ 5.0
+	skyfallAcceleration = 0.12
+	#The dive ends on its own after this many ticks.
+	# Default: 60
+	# Range: 5 ~ 600
+	skyfallMaxTicks = 60
+	#Ticks before pressing Skyfall again pulls out of the dive.
+	# Default: 10
+	# Range: 0 ~ 600
+	skyfallPullOutTicks = 10
+	#Blocks of the dive that do not count toward fall damage if you hit the ground.
+	# Default: 16.0
+	# Range: 0.0 ~ 1000.0
+	skyfallCushionBlocks = 16.0
+	#A ground impact hits the closest creature in this radius.
+	# Default: 2.5
+	# Range: 0.0 ~ 16.0
+	skyfallImpactRadius = 2.5
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	skyfallKnockback = 1.2
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	skyfallCooldownSeconds = 12.0
+	#Upward push of the Wing Leap memory Rogue can borrow.
+	# Default: 0.9
+	# Range: 0.0 ~ 5.0
+	rogueWingLeapUp = 0.9
+	# Default: 1.1
+	# Range: 0.0 ~ 5.0
+	rogueWingLeapForward = 1.1
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	rogueWingLeapCooldownSeconds = 8.0
+
+[ghostRider]
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 42.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 6.0
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 35.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 35.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	hellchainRange = 10.0
+	#Hellchain damage as a share of Black Panther's Claw Swipe damage.
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	hellchainDamageScale = 0.6
+	#How long an ordinary mob stays chained. Bosses, allies and players are never chained.
+	# Default: 40
+	# Range: 0 ~ 400
+	hellchainTetherTicks = 40
+	#The chain snaps past this distance or when anything solid gets in the way.
+	# Default: 14.0
+	# Range: 2.0 ~ 64.0
+	hellchainBreakDistance = 14.0
+	#Top speed of a chained mob when you press Hellchain again to yank it in.
+	# Default: 1.6
+	# Range: 0.1 ~ 5.0
+	hellchainYankSpeed = 1.6
+	#Cooldown once the chain is yanked, snaps or runs out.
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	hellchainCooldownSeconds = 8.0
+	# Default: 2.0
+	# Range: 0.0 ~ 600.0
+	hellchainMissCooldownSeconds = 2.0
+	# Default: 8.0
+	# Range: 2.0 ~ 32.0
+	penanceStareRange = 8.0
+	#How long you have to hold the stare on your target.
+	# Default: 20
+	# Range: 1 ~ 200
+	penanceStareChannelTicks = 20
+	#Penance Stare damage as a share of Black Panther's Pounce damage, before Judgment.
+	# Default: 0.4
+	# Range: 0.0 ~ 10.0
+	penanceStareBaseScale = 0.4
+	#Added share of Pounce damage for each Judgment stack consumed.
+	# Default: 0.15
+	# Range: 0.0 ~ 10.0
+	penanceStareStackScale = 0.15
+	# Default: 1.15
+	# Range: 0.0 ~ 10.0
+	penanceStareMaxScale = 1.15
+	#Taking a single hit at least this big breaks the stare.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	penanceStareCancelDamage = 8.0
+	#Ordinary mobs reel for this long after a Penance Stare. Players and bosses never do.
+	# Default: 12
+	# Range: 0 ~ 200
+	penanceStareRecoilTicks = 12
+	# Default: 25.0
+	# Range: 0.0 ~ 600.0
+	penanceStareCooldownSeconds = 25.0
+	#Cooldown when the stare is broken before it finishes.
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	penanceStareFailCooldownSeconds = 4.0
+	# Default: 5
+	# Range: 1 ~ 20
+	judgmentMaxStacks = 5
+	#An enemy that hurts you or a nearby ally earns at most one Judgment stack this often.
+	# Default: 40
+	# Range: 1 ~ 1200
+	judgmentAggressionTicks = 40
+	#Judgment on an enemy fades after this long without new stacks.
+	# Default: 240
+	# Range: 20 ~ 12000
+	judgmentExpireTicks = 240
+	#Allies inside this radius count for Judgment when an enemy hurts them.
+	# Default: 12.0
+	# Range: 0.0 ~ 64.0
+	judgmentAllyRadius = 12.0
+	#Damage of each hellfire pulse on something you punched.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	hellfireBurnDamage = 5.0
+	#How long a punch keeps hellfire burning on the target.
+	# Default: 60
+	# Range: 0 ~ 1200
+	hellfireBurnTicks = 60
+	#Each victim takes at most one hellfire hit from the same rider this often, however many flames overlap.
+	# Default: 10
+	# Range: 1 ~ 200
+	hellfireIntervalTicks = 10
+	#Hellfire damage against something with Fire Resistance.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	hellfireFireResistanceMultiplier = 0.5
+	#Hellfire damage against fire-immune creatures.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	hellfireFireImmuneMultiplier = 0.5
+	#Damage of the hellfire trail left while sprinting or riding.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	hellfireTrailDamage = 6.0
+	# Default: 60
+	# Range: 1 ~ 1200
+	hellfireTrailTicks = 60
+	# Default: 1.2
+	# Range: 0.2 ~ 8.0
+	hellfireTrailRadius = 1.2
+	# Default: 24
+	# Range: 1 ~ 256
+	hellfireTrailMaxPatches = 24
+	# Default: 40.0
+	# Range: 1.0 ~ 1024.0
+	hellrideHorseHealth = 40.0
+	#Movement speed of the Hellride horse. A fast vanilla horse is about 0.34.
+	# Default: 0.42
+	# Range: 0.05 ~ 2.0
+	hellrideHorseSpeed = 0.42
+	# Default: 0.9
+	# Range: 0.1 ~ 2.0
+	hellrideHorseJump = 0.9
+	#Cooldown when the horse is destroyed.
+	# Default: 45.0
+	# Range: 0.0 ~ 3600.0
+	hellrideLostCooldownSeconds = 45.0
+	#Cooldown when you dismount or dismiss the horse.
+	# Default: 10.0
+	# Range: 0.0 ~ 3600.0
+	hellrideDismissCooldownSeconds = 10.0
+
+[jeanGrey]
+	# Default: 42.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 32.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.2
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 3.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	#Flying speed while Levitation is on.
+	# Default: 0.045
+	# Range: 0.01 ~ 1.0
+	levitationFlySpeed = 0.045
+	#How far away Telekinetic Grab can reach a creature.
+	# Default: 16.0
+	# Range: 1.0 ~ 64.0
+	grabRange = 16.0
+	#How many creatures can be held at once.
+	# Default: 3
+	# Range: 1 ~ 3
+	maxHeld = 3
+	#Longest time one creature is held before it is set down on its own.
+	# Default: 100
+	# Range: 1 ~ 1200
+	hostileHoldTicks = 60
+	#Longest time a willing player or your own pet is carried before being set down.
+	# Default: 200
+	# Range: 1 ~ 2400
+	rescueHoldTicks = 200
+	#After a creature is let go, nobody's Telekinetic Grab can lift it again for this long.
+	# Default: 80
+	# Range: 0 ~ 1200
+	controlImmunityTicks = 80
+	#Anything set down or dropped is spared fall damage for this long.
+	# Default: 60
+	# Range: 0 ~ 600
+	fallGraceTicks = 60
+	#Short cooldown after each successful grab.
+	# Default: 0.5
+	# Range: 0.0 ~ 600.0
+	grabCooldownSeconds = 0.5
+	#Throw damage per creature as a fraction of Magneto's magneticGripThrowDamage.
+	# Default: 0.7
+	# Range: 0.0 ~ 10.0
+	throwDamageMultiplier = 0.7
+	#Total damage one Throw can deal across every creature, as a fraction of Magneto's magneticGripThrowDamage.
+	# Default: 1.5
+	# Range: 0.0 ~ 30.0
+	throwCastCapMultiplier = 1.5
+	#Throw speed as a fraction of Magneto's magneticGripThrowSpeed.
+	# Default: 0.8
+	# Range: 0.0 ~ 5.0
+	throwSpeedMultiplier = 0.8
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	throwCooldownSeconds = 4.0
+	#Cooldown after crouching to set everything down.
+	# Default: 1.0
+	# Range: 0.0 ~ 600.0
+	setDownCooldownSeconds = 1.0
+	#Damage each held hostile takes every second, as a fraction of Magneto's magneticGripThrowDamage. Doubled while the Phoenix burns.
+	# Default: 0.1
+	# Range: 0.0 ~ 10.0
+	crushDamageMultiplier = 0.1
+
+	[jeanGrey.rogue]
+		# Default: 40
+		# Range: 1 ~ 400
+		borrowedLiftTicks = 40
+		# Default: 12.0
+		# Range: 1.0 ~ 64.0
+		borrowedLiftRange = 12.0
+		#Damage when the borrowed lift ends, as a fraction of Magneto's magneticGripThrowDamage.
+		# Default: 0.35
+		# Range: 0.0 ~ 10.0
+		borrowedLiftDamageMultiplier = 0.35
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		borrowedLiftCooldownSeconds = 10.0
+
+	[jeanGrey.phoenix]
+		# Default: 89.0
+		# Range: 0.0 ~ 10000.0
+		bonusHealth = 89.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		bonusArmor = 9.0
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		bonusAttackKnockback = 1.0
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		bonusStepHeight = 0.5
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		bonusMovementSpeed = 0.02
+		# Default: 60.0
+		# Range: 0.0 ~ 10000.0
+		bonusUnarmedDamage = 60.0
+		# Default: 1
+		# Range: 0 ~ 255
+		strengthLevel = 1
+		#Extra permanent attribute modifiers while this power is injected.
+		#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+		extraAttributes = []
+		#Damage you deal for each 1% of the Phoenix meter.
+		# Default: 6.0
+		# Range: 0.01 ~ 10000.0
+		damageDealtPerPercent = 6.0
+		#Damage you take for each 1% of the Phoenix meter.
+		# Default: 0.6
+		# Range: 0.01 ~ 10000.0
+		damageTakenPerPercent = 0.6
+		#Ticks without dealing or taking damage before the meter starts to drain.
+		# Default: 300
+		# Range: 0 ~ 72000
+		meterDecayDelayTicks = 300
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		meterDecayPercentPerSecond = 2.0
+		#How long the Phoenix burns once ignited.
+		# Default: 600
+		# Range: 20 ~ 12000
+		phoenixTicks = 600
+		# Default: 0.09
+		# Range: 0.01 ~ 1.0
+		phoenixFlySpeed = 0.09
+		#Hostiles this close are set alight while the Phoenix burns. 0 turns it off.
+		# Default: 4.0
+		# Range: 0.0 ~ 16.0
+		auraRadius = 4.0
+		#Radius of the fire burst when something you threw lands while the Phoenix burns.
+		# Default: 3.0
+		# Range: 0.0 ~ 16.0
+		throwBurstRadius = 3.0
+		#Burst damage as a fraction of that throw's damage.
+		# Default: 0.6
+		# Range: 0.0 ~ 10.0
+		throwBurstMultiplier = 0.6
+		# Default: 10.0
+		# Range: 1.0 ~ 64.0
+		supernovaRadius = 10.0
+		# Default: 150.0
+		# Range: 0.0 ~ 10000.0
+		supernovaDamage = 150.0
+		#Cooldown on Phoenix after Supernova ends the form.
+		# Default: 60.0
+		# Range: 0.0 ~ 3600.0
+		supernovaCooldownSeconds = 60.0
+		#Cooldown on Phoenix after the fire runs out on its own.
+		# Default: 30.0
+		# Range: 0.0 ~ 3600.0
+		fadeCooldownSeconds = 30.0
+		#Dying with a full Phoenix meter brings you back already burning. Shares the cheat-death cooldown.
+		rebirth = true
+
+[professorX]
+	# Default: 26.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 26.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 2.8
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 2.8
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = []
+	#How far away a creature can be when you start a Link.
+	# Default: 12.0
+	# Range: 2.0 ~ 48.0
+	linkRange = 12.0
+	#How long you have to keep your eyes on a creature before the Link takes hold.
+	# Default: 20
+	# Range: 1 ~ 200
+	linkChannelTicks = 20
+	#How long a linked creature fights for you.
+	# Default: 200
+	# Range: 20 ~ 2400
+	linkTicks = 200
+	#How many creatures you can hold at once. Linking past this lets go of the one with the least time left.
+	# Default: 3
+	# Range: 1 ~ 4
+	maxLinks = 2
+	#Cooldown after a Link takes hold. Failed or cancelled Links cost nothing.
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	linkCooldownSeconds = 6.0
+	#A linked creature that ends up farther than this from you is let go.
+	# Default: 40.0
+	# Range: 8.0 ~ 128.0
+	linkLeash = 40.0
+	#Linked creatures only go after targets within this distance of you.
+	# Default: 20.0
+	# Range: 4.0 ~ 64.0
+	linkTargetRange = 20.0
+	#Linked creatures go after anything this close to you that is targeting you.
+	# Default: 10.0
+	# Range: 0.0 ~ 32.0
+	linkDefendRadius = 10.0
+	#How long linked creatures remember what you hit, or what hit you.
+	# Default: 200
+	# Range: 20 ~ 1200
+	linkMemoryTicks = 200
+	#A single hit at least this strong breaks your concentration on Link.
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	channelBreakDamage = 4.0
+	#Range of the Link that Rogue borrows. Rogue's Link is instant, holds one creature and can't be refreshed.
+	# Default: 10.0
+	# Range: 2.0 ~ 48.0
+	rogueLinkRange = 10.0
+	# Default: 120
+	# Range: 20 ~ 1200
+	rogueLinkTicks = 120
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	rogueLinkCooldownSeconds = 20.0
+	#Cerebro reveals every creature and player within this distance.
+	# Default: 64.0
+	# Range: 8.0 ~ 128.0
+	cerebroRadius = 64.0
+	# Default: 200
+	# Range: 20 ~ 1200
+	cerebroGlowTicks = 200
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	cerebroCooldownSeconds = 20.0
+	#Longest an Astral Projection lasts before you snap back to your body.
+	# Default: 400
+	# Range: 20 ~ 6000
+	astralProjectionTicks = 400
+	#Drifting farther than this from your body snaps you back.
+	# Default: 48.0
+	# Range: 4.0 ~ 256.0
+	astralProjectionRange = 48.0
+	# Default: 30.0
+	# Range: 0.0 ~ 3600.0
+	astralProjectionCooldownSeconds = 30.0
+
+[swampThing]
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 24.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 14.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.3;ADD_VALUE", "minecraft:generic.movement_speed;-0.05;ADD_MULTIPLIED_TOTAL"]
+	#How far away you can aim Entangle at the ground.
+	# Default: 16.0
+	# Range: 2.0 ~ 48.0
+	entangleRange = 16.0
+	#Radius of the patch of roots Entangle raises.
+	# Default: 3.5
+	# Range: 1.0 ~ 12.0
+	entangleRadius = 3.5
+	#Entangle damage per creature.
+	# Default: 55.0
+	# Range: 0.0 ~ 10000.0
+	entangleDamage = 55.0
+	#How long ordinary creatures are held in place by the roots.
+	# Default: 20
+	# Range: 0 ~ 200
+	entangleBindTicks = 20
+	#After being bound, no Swamp Thing roots can bind that creature again for this long. Slowness still applies.
+	# Default: 80
+	# Range: 0 ~ 1200
+	entangleBindImmunityTicks = 80
+	# Default: 60
+	# Range: 0 ~ 600
+	entangleSlowTicks = 60
+	#Slowness level on ordinary creatures. Bosses get one level less.
+	# Default: 2
+	# Range: 1 ~ 10
+	entangleSlowLevel = 2
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	entangleCooldownSeconds = 12.0
+	#Farthest Root Step can carry you, in blocks.
+	# Default: 16.0
+	# Range: 2.0 ~ 48.0
+	rootStepRange = 16.0
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	rootStepCooldownSeconds = 12.0
+	#Dimensions where Root Step doesn't work, like "minecraft:the_end".
+	rootStepBlockedDimensions = []
+	#Health restored each pulse while standing on natural ground with Rooted Mending on.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	mendingHeal = 1.0
+	# Default: 40
+	# Range: 1 ~ 1200
+	mendingIntervalTicks = 40
+	#Rooted Mending stops for this long after you take damage.
+	# Default: 100
+	# Range: 0 ~ 1200
+	mendingCombatPauseTicks = 100
+
+	[swampThing.rogue]
+		# Default: 3.0
+		# Range: 1.0 ~ 12.0
+		borrowedRootPulseRadius = 3.0
+		#Borrowed root pulse damage per creature, before Rogue's memory multiplier.
+		# Default: 40.0
+		# Range: 0.0 ~ 10000.0
+		borrowedRootPulseDamage = 40.0
+		# Default: 14.0
+		# Range: 0.0 ~ 600.0
+		borrowedRootPulseCooldownSeconds = 14.0
+
+[floraColossusGroot]
+	# Default: 24.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 24.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 3.0
+	# Default: 0.3
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 0.3
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.5
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 14.0
+	# Default: 0
+	# Range: 0 ~ 255
+	strengthLevel = 0
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.scale;0.2;ADD_MULTIPLIED_BASE", "minecraft:generic.armor_toughness;2.0;ADD_VALUE"]
+	#Base damage every Groot ability is a fraction of.
+	# Default: 50.0
+	# Range: 0.0 ~ 10000.0
+	abilityDamage = 50.0
+	#How far Branch Arm reaches.
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	branchArmRange = 10.0
+	#Branch Arm damage as a fraction of Groot's abilityDamage.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	branchArmDamageMultiplier = 0.5
+	#Cooldown of Branch Arm. Starts after the pull, or when the pull window runs out.
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	branchArmCooldownSeconds = 3.0
+	#After Branch Arm hits an ordinary mob, pressing it again within this many ticks pulls the mob in.
+	# Default: 30
+	# Range: 1 ~ 200
+	pullWindowTicks = 30
+	#Top speed of the pull. Mobs further away are pulled faster, up to this.
+	# Default: 1.6
+	# Range: 0.2 ~ 4.0
+	pullSpeed = 1.6
+	#How long a pulled mob is stunned once it lands near you.
+	# Default: 10
+	# Range: 0 ~ 100
+	pullStunTicks = 10
+	#How long Take Root keeps you rooted.
+	# Default: 120
+	# Range: 10 ~ 600
+	takeRootTicks = 120
+	#Fraction of incoming damage you still take while rooted.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	takeRootDamageTaken = 0.5
+	#Health restored when Take Root runs its full length. Ending it early gives nothing.
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	takeRootHeal = 6.0
+	#Cooldown of Take Root. Starts when it ends.
+	# Default: 25.0
+	# Range: 0.0 ~ 600.0
+	takeRootCooldownSeconds = 25.0
+	#While rooted, roots lash the nearest hostile mob within this many blocks.
+	# Default: 6.0
+	# Range: 1.0 ~ 24.0
+	takeRootLashRadius = 6.0
+	#Ticks between root lashes while rooted.
+	# Default: 20
+	# Range: 1 ~ 200
+	takeRootLashIntervalTicks = 20
+	#Root lash damage as a fraction of Groot's abilityDamage.
+	# Default: 0.3
+	# Range: 0.0 ~ 10.0
+	takeRootLashDamageMultiplier = 0.3
+	#Branch Arm range multiplier while rooted.
+	# Default: 1.5
+	# Range: 1.0 ~ 4.0
+	takeRootBranchRangeMultiplier = 1.5
+	#Radius of Thorn Burst.
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	thornBurstRadius = 4.0
+	#Radius of Thorn Burst while rooted.
+	# Default: 6.0
+	# Range: 1.0 ~ 16.0
+	thornBurstRootedRadius = 6.0
+	#Thorn Burst damage as a fraction of Groot's abilityDamage.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	thornBurstDamageMultiplier = 0.5
+	#Horizontal speed Thorn Burst throws ordinary mobs away at.
+	# Default: 1.2
+	# Range: 0.0 ~ 4.0
+	thornBurstKnockback = 1.2
+	#Cooldown of Thorn Burst.
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	thornBurstCooldownSeconds = 10.0
+	#How far Skewer reaches.
+	# Default: 12.0
+	# Range: 2.0 ~ 32.0
+	skewerRange = 12.0
+	#How many creatures one Skewer can pierce.
+	# Default: 5
+	# Range: 1 ~ 20
+	skewerMaxTargets = 5
+	#How long ordinary mobs stay pinned before Skewer drags them in.
+	# Default: 30
+	# Range: 1 ~ 200
+	skewerPinTicks = 30
+	#Skewer damage per creature as a fraction of Groot's abilityDamage.
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	skewerDamageMultiplier = 1.2
+	#Cooldown of Skewer after it hits something.
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	skewerCooldownSeconds = 12.0
+	#Cooldown of Skewer when it hits nothing.
+	# Default: 3.0
+	# Range: 0.0 ~ 600.0
+	skewerMissCooldownSeconds = 3.0
+	#How far Root Grapple reaches.
+	# Default: 24.0
+	# Range: 2.0 ~ 64.0
+	rootGrappleRange = 24.0
+	#Longest a Root Grapple pull lasts.
+	# Default: 30
+	# Range: 1 ~ 200
+	rootGrappleTicks = 30
+	#Speed Root Grapple pulls you at, in blocks per tick.
+	# Default: 1.2
+	# Range: 0.2 ~ 4.0
+	rootGrappleSpeed = 1.2
+	#Cooldown of Root Grapple.
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	rootGrappleCooldownSeconds = 6.0
+	#How far away Trunk Surge can grow a trunk.
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	trunkSurgeRange = 10.0
+	#Height of a Trunk Surge column in blocks.
+	# Default: 4
+	# Range: 1 ~ 12
+	trunkSurgeHeight = 4
+	#How long Trunk Surge logs stay before they revert.
+	# Default: 10
+	# Range: 1 ~ 120
+	trunkSurgeSeconds = 10
+	#Trunk Surge damage as a fraction of Groot's abilityDamage.
+	# Default: 0.4
+	# Range: 0.0 ~ 10.0
+	trunkSurgeDamageMultiplier = 0.4
+	#Upward speed Trunk Surge launches ordinary mobs with.
+	# Default: 1.1
+	# Range: 0.0 ~ 4.0
+	trunkSurgeLaunch = 1.1
+	#Cooldown of Trunk Surge.
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	trunkSurgeCooldownSeconds = 8.0
+	#How far ahead Branch Wall grows.
+	# Default: 3.0
+	# Range: 1.0 ~ 10.0
+	branchWallDistance = 3.0
+	#Width of Branch Wall in blocks.
+	# Default: 5
+	# Range: 1 ~ 15
+	branchWallWidth = 5
+	#Height of Branch Wall in blocks.
+	# Default: 3
+	# Range: 1 ~ 8
+	branchWallHeight = 3
+	#How long Branch Wall stays before it reverts.
+	# Default: 8
+	# Range: 1 ~ 120
+	branchWallSeconds = 8
+	#Cooldown of Branch Wall.
+	# Default: 15.0
+	# Range: 0.0 ~ 600.0
+	branchWallCooldownSeconds = 15.0
+	#Radius of the Shelter dome.
+	# Default: 3.0
+	# Range: 2.0 ~ 8.0
+	shelterRadius = 3.0
+	#How long Shelter stays before it reverts.
+	# Default: 6
+	# Range: 1 ~ 60
+	shelterSeconds = 6
+	#Cooldown of Shelter.
+	# Default: 45.0
+	# Range: 0.0 ~ 600.0
+	shelterCooldownSeconds = 45.0
+	#Radius of Spore Glow.
+	# Default: 12.0
+	# Range: 2.0 ~ 32.0
+	sporeGlowRadius = 12.0
+	#How long hostile mobs glow after Spore Glow.
+	# Default: 200
+	# Range: 1 ~ 1200
+	sporeGlowTicks = 200
+	#Most temporary light spots one Spore Glow leaves behind.
+	# Default: 12
+	# Range: 0 ~ 48
+	sporeGlowLights = 12
+	#Light level of the spots Spore Glow leaves.
+	# Default: 12
+	# Range: 1 ~ 15
+	sporeGlowLightLevel = 12
+	#How long Spore Glow's light spots last.
+	# Default: 30
+	# Range: 1 ~ 600
+	sporeGlowLightSeconds = 30
+	#Damage multiplier Groot's abilities deal to glowing targets.
+	# Default: 1.25
+	# Range: 1.0 ~ 4.0
+	sporeGlowMarkBonus = 1.25
+	#Cooldown of Spore Glow.
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	sporeGlowCooldownSeconds = 20.0
+	#Photosynthesis only heals after this many ticks without taking damage.
+	# Default: 100
+	# Range: 0 ~ 1200
+	photosynthesisCalmTicks = 100
+	#Health Photosynthesis restores every 2 seconds under open sky in daylight or rain.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	photosynthesisHeal = 1.0
+	#Multiplier on fire damage Groot takes. 1.0 turns the weakness off.
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	fireDamageMultiplier = 1.5
+	#Rogue's borrowed Skewer damage per creature as a fraction of Groot's abilityDamage, before her memory multiplier.
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	rogueSkewerDamageMultiplier = 0.6
+
+[silverSurfer]
+	# Default: 60.0
+	# Range: 0.0 ~ 10000.0
+	bonusHealth = 60.0
+	# Default: 14.0
+	# Range: 0.0 ~ 1000.0
+	bonusArmor = 14.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	bonusAttackKnockback = 1.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	bonusStepHeight = 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	bonusMovementSpeed = 0.0
+	# Default: 35.0
+	# Range: 0.0 ~ 10000.0
+	bonusUnarmedDamage = 35.0
+	# Default: 1
+	# Range: 0 ~ 255
+	strengthLevel = 1
+	#Extra permanent attribute modifiers while this power is injected.
+	#Format: "namespace:attribute;amount;OPERATION", OPERATION = ADD_VALUE, ADD_MULTIPLIED_BASE or ADD_MULTIPLIED_TOTAL.
+	extraAttributes = ["minecraft:generic.knockback_resistance;0.5;ADD_VALUE"]
+	#Top board speed of each throttle gear, slowest first, in blocks per tick. Change gear with the throttle keys or Shift + scroll.
+	gearSpeeds = [0.6, 1.0, 1.5, 2.1, 2.8]
+	#Gear a rider starts in before picking one.
+	# Default: 3
+	# Range: 1 ~ 10
+	defaultGear = 3
+	#Seconds of pushing forward to reach the current gear's top speed.
+	# Default: 1.5
+	# Range: 0.1 ~ 10.0
+	secondsToTopSpeed = 1.5
+	#How far the board's momentum can swing toward where you look each tick in Cruise handling.
+	# Default: 4.5
+	# Range: 0.5 ~ 90.0
+	cruiseTurnDegreesPerTick = 4.5
+	# Default: 11.0
+	# Range: 0.5 ~ 90.0
+	precisionTurnDegreesPerTick = 11.0
+	#Share of speed kept each tick while coasting in Cruise handling.
+	# Default: 0.975
+	# Range: 0.5 ~ 1.0
+	cruiseCoastDrag = 0.975
+	# Default: 0.88
+	# Range: 0.5 ~ 1.0
+	precisionCoastDrag = 0.88
+	#Share of speed kept each tick while holding back in Cruise handling.
+	# Default: 0.86
+	# Range: 0.3 ~ 1.0
+	cruiseBrake = 0.86
+	# Default: 0.7
+	# Range: 0.3 ~ 1.0
+	precisionBrake = 0.7
+	#Steepest climb or dive angle the board follows from where you look.
+	# Default: 60.0
+	# Range: 0.0 ~ 89.0
+	maxPitchDegrees = 60.0
+	#Fastest the board can rise or sink, as a share of the current gear's top speed.
+	# Default: 0.55
+	# Range: 0.05 ~ 1.0
+	verticalSpeedShare = 0.55
+	#Seconds before the board can be called again after stepping off.
+	# Default: 1.0
+	# Range: 0.0 ~ 600.0
+	boardCooldownSeconds = 1.0
+	#Seconds before the board can be called again after being knocked off it.
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	forcedDismountCooldownSeconds = 4.0
+	#After being knocked off the board, the first fall within this many ticks does no damage.
+	# Default: 40
+	# Range: 0 ~ 400
+	landingGraceTicks = 40
+	#Moving much faster than the selected gear allows for this many ticks in a row ends the ride.
+	# Default: 10
+	# Range: 1 ~ 200
+	overspeedTicks = 10
+	#Fire and lava can't hurt the Surfer while he rides.
+	ridingFireImmunity = true
+	#Chance that a projectile hitting the Surfer from the front while he rides glances off.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	glanceChance = 0.5
+	#Lowest gear at which flying into a creature hurts it.
+	# Default: 3
+	# Range: 1 ~ 10
+	ramMinGear = 3
+	#Board Ram damage at the lowest ram gear's speed, as a multiple of Binary's photonBlastDamagePerHit.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	ramMinPhotonMultiplier = 0.5
+	#Board Ram damage at top gear speed, as a multiple of Binary's photonBlastDamagePerHit.
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	ramMaxPhotonMultiplier = 1.2
+	# Default: 1.2
+	# Range: 0.0 ~ 5.0
+	ramKnockback = 1.2
+	#Ticks before the board can ram the same creature again.
+	# Default: 20
+	# Range: 0 ~ 400
+	ramTargetCooldownTicks = 20
+	#Cosmic Lance damage per target as a multiple of Binary's photonBlastDamagePerHit.
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	lancePhotonMultiplier = 1.2
+	# Default: 48.0
+	# Range: 4.0 ~ 128.0
+	lanceRange = 48.0
+	#Most creatures one Cosmic Lance can pierce.
+	# Default: 6
+	# Range: 1 ~ 16
+	lanceTargets = 6
+	# Default: 0.6
+	# Range: 0.0 ~ 5.0
+	lanceKnockback = 0.6
+	# Default: 5.0
+	# Range: 0.0 ~ 600.0
+	lanceCooldownSeconds = 5.0
+	#How long Cosmic Barrier lasts.
+	# Default: 4.0
+	# Range: 0.5 ~ 60.0
+	barrierSeconds = 4.0
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	barrierCooldownSeconds = 20.0
+	#Creatures that come this close while Cosmic Barrier is up get knocked back.
+	# Default: 2.5
+	# Range: 0.5 ~ 8.0
+	barrierRadius = 2.5
+	# Default: 0.9
+	# Range: 0.0 ~ 5.0
+	barrierKnockback = 0.9
+	#Melee damage taken while Cosmic Barrier is up is multiplied by this.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	barrierMeleeMultiplier = 0.7
+	#Damage of the Cosmic Lance Rogue borrows, as a share of the full Lance before her memory multiplier.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	rogueLanceMultiplier = 0.6
+	# Default: 10.0
+	# Range: 0.0 ~ 600.0
+	rogueLanceCooldownSeconds = 10.0
+	#Dimensions where the board can't be called, like "minecraft:the_end".
+	blockedDimensions = []

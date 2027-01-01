@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_fate"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_boots"
+  },
+  "ingredients": [
+    {
+      "item": "pastel:moonstone_core"
+    },
+    {
+      "item": "witchery:spirit_of_otherwhere"
+    },
+    {
+      "item": "witchery:golden_ritual_chalk"
+    },
+    {
+      "item": "marvellegacy:cloth_yellow"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:dr_fate"
+    }
+  }
+}

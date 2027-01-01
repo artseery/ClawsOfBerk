@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_atlantean.title",
+  "description": "task.integrated_boogaloo.super_serums_atlantean.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_atlantean_arthur_curry"
+  ],
+  "icon": "integrated_superheroes:syringe_atlantean_arthur_curry",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 83,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_atlantean"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_atlantean",
+      "description": "task.integrated_boogaloo.super_serums_atlantean.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ]
+}

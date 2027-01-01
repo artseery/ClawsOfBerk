@@ -1,0 +1,31 @@
+{
+    "forEntity": "antarchy:vortex",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true,
+            "velocityAdded": 0.55
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityAntarchyVortexGust",
+            "range": 14.0,
+            "radius": 3.0,
+            "damage": 20.0,
+            "launchStrength": 1.15,
+            "cooldown": 70,
+            "slot": 1
+        }
+    ]
+}

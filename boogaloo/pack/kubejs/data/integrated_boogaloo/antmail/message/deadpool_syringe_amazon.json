@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Truth hurts",
+  "body": "WONDER WOMAN. Her rope makes people tell the truth because the guy who created her also helped invent the lie detector, and he had some very specific opinions about rope I can't type on AntMail.\n\nThat lasso never touches me. I have way too many truths and at least six of them are still crimes in Saskatchewan.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_amazon",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

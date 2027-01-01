@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "marvel:adamantium_nugget"
+    },
+    "I": {
+      "item": "marvel:adamantium_nugget"
+    },
+    "S": {
+      "item": "oritech:small_tank_block"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "C": {
+      "item": "marvel:adamantium_nugget"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "I I I",
+    "I I I",
+    "SCSCS",
+    "PRPRP",
+    " PNP "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:armupgrades_claws"
+  }
+}

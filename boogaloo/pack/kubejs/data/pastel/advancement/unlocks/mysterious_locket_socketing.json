@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "reached_endgame": {
+      "trigger": "databank:has_advancement",
+      "conditions": {
+        "advancement": "pastel:endgame/pastel_endgame"
+      }
+    },
+    "has_locket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "pastel:mysterious_locket"
+          }
+        ]
+      }
+    },
+    "has_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "pastel:mysterious_compass"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "reached_endgame",
+      "has_locket",
+      "has_compass"
+    ]
+  ]
+}

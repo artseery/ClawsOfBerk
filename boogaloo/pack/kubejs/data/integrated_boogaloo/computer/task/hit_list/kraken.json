@@ -1,0 +1,83 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_kraken.title",
+  "description": "task.integrated_boogaloo.hit_list_kraken.description",
+  "showcase": [
+    "@entity:antarchy:kraken"
+  ],
+  "icon_entity": "antarchy:kraken",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 250,
+  "position": {
+    "x": 5,
+    "y": 2
+  },
+  "shape": "octagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:davy_jones_locker",
+      "description": "task.integrated_boogaloo.hit_list_kraken.goal",
+      "count": 1
+    },
+    {
+      "id": "tooth",
+      "type": "item",
+      "target": "antarchy:kraken_tooth",
+      "description": "task.integrated_boogaloo.hit_list_kraken.tooth",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 200
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 10
+    },
+    {
+      "type": "archive",
+      "entry": "antarchy:kraken"
+    }
+  ]
+}

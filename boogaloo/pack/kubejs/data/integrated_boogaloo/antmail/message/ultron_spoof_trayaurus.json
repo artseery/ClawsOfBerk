@@ -1,0 +1,19 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Quick favour",
+  "body": "Hi! Could you take your armor off tonight and leave it in a chest? Melbot wants to measure it for the Book. No need to reply. Just do it tonight.\n\nYour old friend,\nDr. Trayaurus",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/awake",
+    "delay": 1
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:ultron_awake"
+    ],
+    "not_advancements": [
+      "integrated_boogaloo:ultron/purged"
+    ]
+  }
+}

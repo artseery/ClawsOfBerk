@@ -1,0 +1,31 @@
+{
+  "type": "lucky:random",
+  "luck": 2,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard_red"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard_blue"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard_green"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard_purple"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:hoverboard_black"
+    }
+  ],
+  "chance": 1.05
+}

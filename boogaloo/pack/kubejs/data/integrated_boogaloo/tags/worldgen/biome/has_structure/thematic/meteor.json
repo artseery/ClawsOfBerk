@@ -1,0 +1,30 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#integrated_api:collections/plains",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/meadows",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/regular_forests",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/birch_forests",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/beaches",
+      "required": false
+    },
+    "minecraft:plains",
+    "minecraft:beach",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:meadow"
+  ]
+}

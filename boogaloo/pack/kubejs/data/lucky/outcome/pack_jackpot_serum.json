@@ -1,0 +1,188 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Side effects may include superpowers\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Experimental Serum\", \"color\": \"light_purple\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_absorption_anna_marie"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_acrobatics_hank_mccoy"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_amazon_diana_prince"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_atlantean_arthur_curry"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_avatar_of_the_green_alec_holland"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_binary_carol_danvers"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_chaos_magic_wanda_maximoff"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_compound_v_homelander"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_cryokinesis_bobby_drake"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_cyttorak_avatar_cain_marko"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_elasticity_reed_richards"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_flame_on_johnny_storm"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_flora_colossus_groot"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_gamma_mutation_bruce_banner"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_heart_shaped_herb_tchalla"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_invisibility_sue_storm"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_kinetic_charge_remy_lebeau"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_magnetism_erik_lehnsherr"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_martian_jonn_jonzz"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_optic_blasts_scott_summers"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_organic_steel_piotr_rasputin"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_phasing_kitty_pryde"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_power_cosmic_norrin_radd"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_pyrotechnics_jubilation_lee"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_radar_sense_matt_murdock"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_rock_hide_ben_grimm"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_shazam_billy_batson"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_sonic_dinah_lance"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_spirit_of_vengeance_johnny_blaze"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_squirrel_powers_doreen_green"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_super_soldier_steve_rogers"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_super_speed_pietro_maximoff"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_telekinesis_jean_grey"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_telepathy_charles_xavier"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_teleportation_kurt_wagner"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_viltrumite_blood_omni_man"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_weapon_x_wade_wilson"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_weather_manipulation_ororo_munroe"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_winged_mutation_warren_worthington"
+        },
+        {
+          "type": "lucky:item",
+          "item": "marvellegacy:syringe_spider_powers_peter_parker"
+        },
+        {
+          "type": "lucky:item",
+          "item": "marvellegacy:syringe_weapon_x_logan"
+        }
+      ]
+    }
+  ]
+}

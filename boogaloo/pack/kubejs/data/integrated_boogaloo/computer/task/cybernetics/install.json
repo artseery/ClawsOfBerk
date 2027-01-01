@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_install.title",
+  "description": "task.integrated_boogaloo.cybernetics_install.description",
+  "icon": "createcybernetics:surgery_table",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 4,
+  "position": {
+    "x": 2,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:cybernetics/chrome"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "createcybernetics:cyberware/first_ripperdoc_visit",
+      "description": "task.integrated_boogaloo.cybernetics_install.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    },
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 1
+    }
+  ],
+  "line_axis": "horizontal"
+}

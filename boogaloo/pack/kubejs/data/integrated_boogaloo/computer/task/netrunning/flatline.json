@@ -1,0 +1,39 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_flatline.title",
+  "description": "task.integrated_boogaloo.netrunning_flatline.description",
+  "icon_entity": "boogaloo_core:rival_netrunner",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 9,
+  "position": {
+    "x": 3,
+    "y": 3
+  },
+  "availability": "automatic",
+  "shape": "octagon",
+  "requires": [
+    "integrated_boogaloo:netrunning/jack_in"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "stat",
+      "target": "boogaloo_core:rival_netrunner",
+      "stat_type": "entity_killed",
+      "description": "task.integrated_boogaloo.netrunning_flatline.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 2
+    },
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ],
+  "line_axis": "horizontal"
+}

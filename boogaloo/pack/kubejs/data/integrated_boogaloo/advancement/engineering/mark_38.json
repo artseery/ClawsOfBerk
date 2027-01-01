@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "marvel:iron_man_mark_38",
+              "marvel:iron_man_mark_38_helmet",
+              "marvel:iron_man_mark_38_chestplate",
+              "marvel:iron_man_mark_38_leggings",
+              "marvel:iron_man_mark_38_boots",
+              "marvel:iron_man_mark_38_helmet_component",
+              "marvel:iron_man_mark_38_chestplate_component",
+              "marvel:iron_man_mark_38_leggings_component",
+              "marvel:iron_man_mark_38_boots_component"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

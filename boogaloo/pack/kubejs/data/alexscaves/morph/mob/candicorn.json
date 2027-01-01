@@ -1,0 +1,17 @@
+{
+    "forEntity": "alexscaves:candicorn",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "abilityDash",
+            "speed": 1.7,
+            "durationTicks": 12,
+            "damage": 20.0,
+            "knockback": 2.0,
+            "radius": 2.0,
+            "cooldown": 100,
+            "soundEventId": "alexscaves:candicorn_charge_start",
+            "slot": 1
+        }
+    ]
+}

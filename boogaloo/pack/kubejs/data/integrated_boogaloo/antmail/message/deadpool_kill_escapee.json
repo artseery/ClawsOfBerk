@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Kneel",
+  "body": "Oh good, you met one of the Phantom Zone guys. They all do the KNEEL BEFORE ZOD bit. Terence Stamp said it once in Superman II and every Kryptonian criminal since has been doing community theatre of it.\n\nI knelt for one once to be polite. He still threw me into Canada, which joke's on him, I'm from there.\n\nKeep the blood if he left any.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/kill_escapee",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

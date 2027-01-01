@@ -1,0 +1,22 @@
+{
+    "forEntity": "alexscaves:corrodent",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityBurrow",
+            "speed": 0.35,
+            "durationTicks": 80,
+            "maxBreakHardness": 3.0,
+            "emergeRadius": 2.5,
+            "emergeDamage": 20.0,
+            "emergeKnockback": 0.8,
+            "enterSoundEventId": "alexscaves:corrodent_dig_loop",
+            "emergeSoundEventId": "alexscaves:corrodent_attack",
+            "cooldown": 120,
+            "slot": 1
+        }
+    ]
+}

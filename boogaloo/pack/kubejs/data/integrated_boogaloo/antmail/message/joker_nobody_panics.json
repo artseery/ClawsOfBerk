@@ -1,0 +1,12 @@
+{
+  "sender": "joker@antmail.com",
+  "sender_display": "J",
+  "sender_avatar_item": "thematic:joker_cards",
+  "subject": "Nobody panics",
+  "body": "You know what I noticed? Nobody panics when things go according to plan. A crew raids a village, the boss walks in, somebody knocks him down, and everyone goes back to bed. That's the plan. People like plans.\n\nBut you took out the bird and the coin, and now there's nobody left holding this town together. That's not a plan. That's an opening.\n\nLet's put a smile on that face.\n\nJ",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:heroes/gotham_bosses",
+    "delay_minutes": 20
+  }
+}

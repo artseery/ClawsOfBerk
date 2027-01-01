@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Somebody left the door open",
+  "body": "SOMEBODY LEFT THE DOOR OPEN. The one between Marvel and DC. I was the last one out and my hands were full of chimichangas. Now theres Kryptonians falling out of the sky, a guy in the desert who thinks hes a god and a crashed spaceship full of angry robots, and you get to deal with all of it because I'm three seasons into a Gilmore Girls rewatch and I'm not leaving this couch until Rory makes one good decision.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/has_assembler",
+    "delay_minutes": 90
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

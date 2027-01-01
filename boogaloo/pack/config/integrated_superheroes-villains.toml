@@ -1,0 +1,265 @@
+[villains]
+	#Fight logic for Baron Zemo, the Winter Soldier, Red Skull and Hydra agents.
+	enabled = true
+	#Extra boss health per additional player nearby when the fight starts (0.6 = +60%).
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	healthPerExtraPlayer = 0.6
+	#Bosses stay within this many blocks of where their fight started.
+	# Default: 18.0
+	# Range: 6.0 ~ 128.0
+	leashRadius = 18.0
+
+[zemo]
+	enabled = true
+	# Default: 400.0
+	# Range: 1.0 ~ 100000.0
+	health = 400.0
+	# Default: 12.0
+	# Range: 0.0 ~ 30.0
+	armor = 12.0
+	#Most damage one hit can deal.
+	# Default: 30.0
+	# Range: 1.0 ~ 100000.0
+	perHitCap = 30.0
+	#Damage per second allowed over a rolling 5 seconds before further damage is cut to 10%.
+	# Default: 8.0
+	# Range: 0.5 ~ 100000.0
+	dpsCap = 8.0
+
+[winter_soldier]
+	enabled = true
+	# Default: 500.0
+	# Range: 1.0 ~ 100000.0
+	health = 500.0
+	# Default: 12.0
+	# Range: 0.0 ~ 30.0
+	armor = 12.0
+	#Most damage one hit can deal.
+	# Default: 35.0
+	# Range: 1.0 ~ 100000.0
+	perHitCap = 35.0
+	#Damage per second allowed over a rolling 5 seconds before further damage is cut to 10%.
+	# Default: 9.0
+	# Range: 0.5 ~ 100000.0
+	dpsCap = 9.0
+	#How long the Winter Soldier fights for the Red Book's reader before he breaks free.
+	# Default: 300
+	# Range: 10 ~ 3600
+	redBookAllySeconds = 300
+
+[red_skull]
+	enabled = true
+	# Default: 600.0
+	# Range: 1.0 ~ 100000.0
+	health = 600.0
+	# Default: 14.0
+	# Range: 0.0 ~ 30.0
+	armor = 14.0
+	#Most damage one hit can deal.
+	# Default: 40.0
+	# Range: 1.0 ~ 100000.0
+	perHitCap = 40.0
+	#Damage per second allowed over a rolling 5 seconds before further damage is cut to 10%.
+	# Default: 9.0
+	# Range: 0.5 ~ 100000.0
+	dpsCap = 9.0
+	#Damage multiplier for Red Skull's Tesseract charges (Marvel's base is 4).
+	# Default: 3.5
+	# Range: 0.0 ~ 100.0
+	tesseractChargeMultiplier = 3.5
+	#Damage multiplier for Tesseract charges fired by Hydra agents.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	agentTesseractChargeMultiplier = 2.0
+
+[hydra]
+	#Hydra agents get a squad role and a matching weapon (guns when Scorched Guns is installed).
+	armWithGuns = true
+	#Agents within this range join in when one is hurt or spots a player.
+	# Default: 24.0
+	# Range: 4.0 ~ 128.0
+	alertRadius = 24.0
+	#Radius of an alarm: every agent and boss inside it converges on the intruder.
+	# Default: 48.0
+	# Range: 8.0 ~ 256.0
+	alarmRadius = 48.0
+	#Most agents officers can call in during one alarm.
+	# Default: 6
+	# Range: 0 ~ 64
+	reinforcementsPerAlarm = 6
+	#Chance an armed agent drops its weapon.
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	gunDropChance = 0.03
+	#Saying "Hail Hydra" in chat makes Hydra agents ignore you for a while. Bosses aren't fooled.
+	hailHydra = true
+	#How long Hydra agents ignore you after you say it. Attacking a Hydra fighter ends it early.
+	# Default: 300
+	# Range: 1 ~ 86400
+	hailHydraSeconds = 300
+	#Seconds after saying it before it works again.
+	# Default: 900
+	# Range: 0 ~ 86400
+	hailHydraCooldownSeconds = 900
+	#Rocketeers hold fire while another agent stands this close to their target.
+	# Default: 7.0
+	# Range: 0.0 ~ 32.0
+	rocketeerSafetyRadius = 7.0
+	#Snipers hold their position instead of backing away while their target is far off.
+	snipersHoldPosition = true
+
+#Living villains built on Thematic's mobs. Only used when Thematic is installed.
+[thematic_villains]
+	#Boss bars, damage caps, leashes, title cards, spawns and drops for Ultron, Black Adam, Reverse Flash,
+	#the Phantom Zone Escapee, the Manhunter and the village crews of the Penguin and Two-Face.
+	enabled = true
+	#Living villains are pulled back if they get this far from where they appeared.
+	# Default: 40.0
+	# Range: 8.0 ~ 256.0
+	leashRadius = 40.0
+	#Most damage one hit can deal to a living villain.
+	# Default: 40.0
+	# Range: 1.0 ~ 100000.0
+	perHitCap = 40.0
+	#Damage per second allowed over a rolling 5 seconds before further damage is cut to 10%.
+	# Default: 10.0
+	# Range: 0.5 ~ 100000.0
+	dpsCap = 10.0
+	#Using the Mind Stone on an Ultron Regeneration Cradle wakes Ultron. He keeps the stone until he dies.
+	ultronFromCradle = true
+	#Using Shazam's Throne on the Engraved Lodestone in the Rock of Eternity gives a Shazam serum instead of the Book of Champions.
+	#Each player can be chosen once per lodestone.
+	shazamFromThrone = true
+	#A Warden killed by a player drops 2 to 4 Fear Shards, and Arkillo drops 3 to 5 alongside his arena reward.
+	fearShardDrops = true
+	#Chance Ultron also turns up when a player kills Sentinel Prime. 0 turns it off.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	ultronAfterPrimeChance = 0.0
+	#Chance per check (every 30 seconds, per player on the surface of an Overworld desert) that Black Adam appears.
+	# Default: 0.004
+	# Range: 0.0 ~ 1.0
+	blackAdamChance = 0.004
+	#Chance per check (every 30 seconds, per player outdoors in an Overworld thunderstorm) that Reverse Flash appears.
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	reverseFlashChance = 0.02
+	#Real minutes before the same player can meet Reverse Flash or the Joker again.
+	# Default: 120
+	# Range: 0 ~ 100000
+	livingVillainCooldownMinutes = 120
+	#Real minutes before the same player can meet Black Adam again. Separate from the other living villains.
+	# Default: 30
+	# Range: 0 ~ 100000
+	blackAdamCooldownMinutes = 30
+	#Real minutes before the same player can meet another Phantom Zone Escapee. Separate from the other living villains.
+	# Default: 30
+	# Range: 0 ~ 100000
+	escapeeCooldownMinutes = 30
+	#Chance per check (every 30 seconds, per player in an Overworld village at night) that the Penguin's or Two-Face's crew
+	#starts a raid. Each player can only run each raid once every two hours.
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	villageCrewChance = 0.0
+	#Chance per check (every 30 seconds, per player inside an Abandoned Street at night) that the Penguin's or Two-Face's crew
+	#starts a raid there. Shares the per-raid two hour limit with village raids.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	streetCrewChance = 0.05
+	#A Phantom Zone Escapee can crash down near players outdoors on clear Overworld nights, or in the escapeeCaveDimensions.
+	escapeeSpawns = true
+	#Chance per check (every 30 seconds, per player outdoors on a clear Overworld night) that a Phantom Zone Escapee appears.
+	#Uses the Escapee cooldown.
+	# Default: 0.015
+	# Range: 0.0 ~ 1.0
+	escapeeChance = 0.015
+	#Armor plus armor toughness a player must have worn at least once before Phantom Zone Escapees come for them, in any dimension.
+	#A full diamond set is 28. Once reached it stays unlocked for that player. 0 turns the requirement off.
+	# Default: 26.0
+	# Range: 0.0 ~ 4096.0
+	escapeeArmorScore = 26.0
+	#Dimensions without open sky where a Phantom Zone Escapee can break through at any time, as dimension=chance per check
+	#(every 30 seconds, per player). They land on solid ground near the player. Uses the Escapee cooldown.
+	escapeeCaveDimensions = ["antarchy:thoraxis=0.04"]
+	#Chance a Phantom Zone Escapee killed by a player drops Kryptonian Blood.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	kryptonianBloodChance = 1.0
+	#Chance a Manhunter killed by a player drops Martian Blood.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	martianBloodChance = 0.5
+	#dpsCap for Ultron and Black Adam.
+	# Default: 25.0
+	# Range: 0.5 ~ 100000.0
+	headlinerDpsCap = 25.0
+	#Each extra player within 32 blocks raises the damage per second cap by this fraction.
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	capPerExtraPlayer = 0.35
+	#Chance per check (every 30 seconds, per player inside an Abandoned Street at night) that the Joker shows up.
+	#Only for players who have beaten both the Penguin and Two-Face. Shares the living villain cooldown.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	jokerChance = 0.2
+	#Gigeresque aliens that can drop Alien Blood when killed by a player.
+	alienBloodMobs = ["gigeresque:alien", "gigeresque:runner_alien", "gigeresque:aquatic_alien", "gigeresque:hellmorph_runner", "gigeresque:spitter"]
+	#Chance one of the alienBloodMobs drops Alien Blood.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	alienBloodChance = 0.25
+	#Gigeresque aliens that always drop 1 or 2 Alien Blood when killed by a player.
+	alienBloodSureMobs = ["gigeresque:draconictemplebeast", "gigeresque:moonlighthorrortemplebeast", "gigeresque:ravenoustemplebeast", "gigeresque:baphomorph"]
+
+	#Doctor Doom. He comes to a player outdoors at night after one of the arrivalTriggers. The first time it's a Doombot
+	#in his armor, then the real one comes the next night. Using Doombot Circuitry outdoors at night calls the real one back.
+	[thematic_villains.doom]
+		enabled = true
+		#Most damage one hit can deal to Doom.
+		# Default: 50.0
+		# Range: 1.0 ~ 100000.0
+		perHitCap = 50.0
+		#Damage per second allowed over a rolling 5 seconds. Damage above it is lost. Hits while he's staggered ignore it.
+		# Default: 15.0
+		# Range: 0.5 ~ 100000.0
+		dpsCap = 15.0
+		#Each extra player within 32 blocks when he arrives adds this fraction of his health.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		healthPerExtraPlayer = 0.5
+		#Multiplier for every attack Doom and his Doombots make.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		damageMultiplier = 1.0
+		#Advancement IDs that send Doom to the player who earns them. gauntlet_complete means finishing an Infinity Gauntlet.
+		arrivalTriggers = ["integrated_boogaloo:doom/answered"]
+		#advancement=line pairs. A player with the advancement hears Doom's line 'line' at half health
+		#(integrated_superheroes.villains.doom.line.choice.<line>).
+		choiceAdvancements = ["integrated_boogaloo:doom/refused=refused", "integrated_boogaloo:doom/insulted=insulted", "integrated_boogaloo:doom/bargained=bargained"]
+
+	#Darth Vader. He comes to a player outdoors after one of the arrivalTriggers, with Stormtroopers.
+	#Using a Bleeding Kyber Crystal after beating him calls him back.
+	[thematic_villains.vader]
+		enabled = true
+		#Most damage one hit can deal to Vader.
+		# Default: 50.0
+		# Range: 1.0 ~ 100000.0
+		perHitCap = 50.0
+		#Damage per second allowed over a rolling 5 seconds. Damage above it is lost. Hits while he's open ignore it.
+		# Default: 18.0
+		# Range: 0.5 ~ 100000.0
+		dpsCap = 18.0
+		#Each extra player within 32 blocks when he arrives adds this fraction of his health.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		healthPerExtraPlayer = 0.5
+		#Multiplier for every attack Vader and his Stormtroopers make.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		damageMultiplier = 1.0
+		#Advancement IDs that send Vader to the player who earns them.
+		arrivalTriggers = ["integrated_boogaloo:vader/answered"]
+		#advancement=line pairs. A player with the advancement hears Vader's line 'line' at half health
+		#(integrated_superheroes.villains.vader.line.choice.<line>).
+		choiceAdvancements = ["integrated_boogaloo:vader/refused=refused", "integrated_boogaloo:vader/pretended=pretended", "integrated_boogaloo:vader/laughed=laughed"]

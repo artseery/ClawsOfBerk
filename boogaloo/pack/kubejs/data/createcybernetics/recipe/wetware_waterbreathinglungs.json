@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:grafting_table",
+  "wetware": [
+    {
+      "item": "createcybernetics:bodypart_lungs"
+    },
+    {
+      "tag": "iceandfire:scales/sea_serpent"
+    }
+  ],
+  "result": {
+    "id": "createcybernetics:wetware_waterbreathinglungs",
+    "count": 1
+  }
+}

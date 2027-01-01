@@ -1,0 +1,23 @@
+{
+    "forEntity": "scguns:finforcer",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 20.0,
+            "arcDegrees": 90.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.player.attack.strong",
+            "slot": 1
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.25,
+            "heldItemNamespace": "scguns"
+        }
+    ]
+}

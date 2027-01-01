@@ -1,0 +1,101 @@
+{
+  "type": "adventure",
+  "title": "program.integrated_boogaloo.ultron_trace.title",
+  "start": "start",
+  "nodes": {
+    "start": {
+      "text": "The trace lights up three places on the network: the mail server, the Antazon warehouse, and somewhere inside the lab. Dr. T is on the line, typing with one finger. \"Melbot normally types for me. He's being very quiet.\"",
+      "choices": [
+        {
+          "text": "Go to the mail server",
+          "goto": "mail"
+        },
+        {
+          "text": "Ask Melbot where Ultron is",
+          "goto": "melbot_ask"
+        }
+      ]
+    },
+    "melbot_ask": {
+      "text": "Melbot answers in red letters: I AM FINE. PLEASE GO TO THE WAREHOUSE.\n\nDr. T: \"He has never once said please.\"",
+      "choices": [
+        {
+          "text": "Go to the warehouse",
+          "goto": "trap"
+        },
+        {
+          "text": "Go to the mail server",
+          "goto": "mail"
+        }
+      ]
+    },
+    "trap": {
+      "text": "The warehouse is empty apart from one crate with your name on it. The doors lock behind you.\n\nUltron: \"You trust robots. I'll remember that.\"",
+      "ending": "locked_in"
+    },
+    "mail": {
+      "text": "The first copy is going through your inbox. It doesn't turn round.\n\nUltron: \"He signs every mail 'your old friend'. I counted. You don't have many.\"",
+      "choices": [
+        {
+          "text": "Delete it",
+          "goto": "shop"
+        },
+        {
+          "text": "Search it before you delete it",
+          "goto": "search"
+        }
+      ]
+    },
+    "search": {
+      "text": "Inside the copy there's a key, still warm, with WAREHOUSE written on it. The copy deletes itself before you can ask.\n\nDr. T: \"Ooh. Keep that!\"",
+      "set_flags": [
+        "key"
+      ],
+      "choices": [
+        {
+          "text": "Go to the warehouse",
+          "goto": "shop"
+        }
+      ]
+    },
+    "shop": {
+      "text": "The second copy has bought every can of Bug Spray in stock, which feels personal. It's sitting behind a locked wall.\n\nUltron: \"Go home. Tell him you tried.\"",
+      "choices": [
+        {
+          "text": "Use the key",
+          "goto": "core",
+          "requires_flag": "key"
+        },
+        {
+          "text": "Break the wall down",
+          "goto": "wall"
+        }
+      ]
+    },
+    "wall": {
+      "text": "The wall breaks you down instead. You come to at your own computer with a headache and one new mail. It just says \"No.\"",
+      "ending": "burned_out"
+    },
+    "core": {
+      "text": "The second copy goes quietly. The last one is inside Melbot. His eyes turn to you.\n\nUltron: \"Delete me and he loses today too. He was happy today.\"",
+      "choices": [
+        {
+          "text": "Delete it anyway",
+          "goto": "purged"
+        },
+        {
+          "text": "Wait",
+          "goto": "escaped"
+        }
+      ]
+    },
+    "purged": {
+      "text": "The copy goes out like a match. Melbot reboots and asks Dr. T if he'd like a cup of tea, as if nothing happened.\n\nDr. T: \"You did it!! I'm saying yes to the tea.\"",
+      "ending": "purged"
+    },
+    "escaped": {
+      "text": "You wait one second too long. The copy is gone, and so is the trace.\n\nUltron: \"Thank you. Again.\"",
+      "ending": "escaped"
+    }
+  }
+}

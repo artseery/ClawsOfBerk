@@ -1,0 +1,44 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_primordial.title",
+  "description": "task.integrated_boogaloo.elythia_primordial.description",
+  "showcase": [
+    "@item:alexscaves:tremorsaurus_egg"
+  ],
+  "icon": "alexscaves:tremorsaurus_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 16,
+  "position": {
+    "x": 1,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "alexscaves:primordial_caves",
+      "description": "task.integrated_boogaloo.elythia_primordial.goal",
+      "count": 1
+    },
+    {
+      "id": "bone",
+      "type": "item",
+      "target": "alexscaves:heavy_bone",
+      "description": "task.integrated_boogaloo.elythia_primordial.bone",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 25
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cave_primordial_caves"
+    }
+  ]
+}

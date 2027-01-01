@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_maul"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " Q ",
+    "LBR"
+  ],
+  "key": {
+    "Q": {
+      "item": "antarchy:queen_scale"
+    },
+    "L": {
+      "item": "createcybernetics:basecyberware_leftleg"
+    },
+    "B": {
+      "item": "pastel:bedrock_leggings"
+    },
+    "R": {
+      "item": "createcybernetics:basecyberware_rightleg"
+    }
+  },
+  "result": {
+    "id": "integrated_superheroes:suit_leggings",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darth_maul"
+    },
+    "count": 1
+  }
+}

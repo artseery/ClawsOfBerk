@@ -1,0 +1,159 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#integrated_boogaloo:superhero_start"
+          }
+        ]
+      }
+    },
+    "human_torch_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_human_torch": true
+            }
+          }
+        }
+      }
+    },
+    "invisible_woman_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_invisible_woman": true
+            }
+          }
+        }
+      }
+    },
+    "mr_fantastic_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_mr_fantastic": true
+            }
+          }
+        }
+      }
+    },
+    "the_thing_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_the_thing": true
+            }
+          }
+        }
+      }
+    },
+    "jubilee_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_jubilee": true
+            }
+          }
+        }
+      }
+    },
+    "gambit_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_gambit": true
+            }
+          }
+        }
+      }
+    },
+    "rogue_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_rogue": true
+            }
+          }
+        }
+      }
+    },
+    "viltrumite_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_viltrumite": true
+            }
+          }
+        }
+      }
+    },
+    "professor_x_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_professor_x": true
+            }
+          }
+        }
+      }
+    },
+    "juggernaut_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "integrated_boogaloo:deadpool/syringe_juggernaut": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has",
+      "human_torch_before",
+      "invisible_woman_before",
+      "mr_fantastic_before",
+      "the_thing_before",
+      "jubilee_before",
+      "gambit_before",
+      "rogue_before",
+      "viltrumite_before",
+      "professor_x_before",
+      "juggernaut_before"
+    ]
+  ]
+}

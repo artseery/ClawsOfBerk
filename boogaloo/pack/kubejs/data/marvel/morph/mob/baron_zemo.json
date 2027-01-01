@@ -1,0 +1,41 @@
+{
+    "forEntity": "marvel:baron_zemo",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.attack_damage": 9.0,
+        "minecraft:generic.knockback_resistance": 0.5
+    },
+    "traits": [
+        {
+            "type": "abilityMeleeSweep",
+            "slot": 1,
+            "range": 3.5,
+            "damage": 50.0,
+            "arcDegrees": 100.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.player.attack.sweep"
+        },
+        {
+            "type": "abilityDash",
+            "slot": 2,
+            "speed": 1.6,
+            "durationTicks": 8,
+            "damage": 50.0,
+            "knockback": 1.0,
+            "radius": 1.5,
+            "breakBlocks": false,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.player.attack.knockback"
+        },
+        {
+            "type": "abilitySelfBuff",
+            "slot": 3,
+            "effectId": "minecraft:resistance",
+            "amplifier": 0,
+            "durationTicks": 160,
+            "cooldown": 500,
+            "soundEventId": "minecraft:item.armor.equip_netherite"
+        }
+    ]
+}

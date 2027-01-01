@@ -1,0 +1,22 @@
+{
+  "command": "jackin",
+  "arguments": [
+    "3"
+  ],
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ],
+    "commands": [
+      "integrated_boogaloo:netrunner/ssh_mina"
+    ]
+  },
+  "action": "boogaloo_core:jackin",
+  "once": false,
+  "locked_output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.jackin.locked",
+      "style": "error"
+    }
+  ]
+}

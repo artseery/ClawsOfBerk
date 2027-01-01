@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "boogaloo_core:boogaloo_core"
+          }
+        ]
+      }
+    },
+    "in_gauntlet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "integrated_superheroes:infinity_gauntlet",
+              "integrated_superheroes:nano_gauntlet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has",
+      "in_gauntlet"
+    ]
+  ]
+}

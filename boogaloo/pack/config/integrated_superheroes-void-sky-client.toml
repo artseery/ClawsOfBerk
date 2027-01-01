@@ -1,0 +1,37 @@
+[timeline]
+	#Draw the glowing timeline ring around the Void sky.
+	strands = true
+	#Brightness of the timeline strands.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	strandBrightness = 1.0
+	#A strand flashes and snaps in the sky where a pruned structure is about to fall.
+	pruneSnaps = true
+
+[lightning]
+	#Silent sheet lightning flickering far behind the Void fog.
+	sheetLightning = true
+	#Brightness of the sheet lightning flashes.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	lightningBrightness = 1.0
+
+[clouds]
+	#Draw the storm clouds around the Void horizon. Follows the vanilla Clouds setting: Fast draws one layer, Fancy draws three.
+	clouds = true
+	#Opacity of the Void clouds.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	cloudOpacity = 0.85
+	#Lightning lights the clouds from inside, with forked bolts between the layers.
+	cloudLightning = true
+	#Cloud tops under the timeline ring pick up its glow.
+	cloudRingGlow = true
+
+[stars]
+	#Dim stars in the open sky inside the timeline ring. They vanish when a Witherstorm closes the clouds over it.
+	stars = false
+	#Brightness of the Void stars.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	starBrightness = 1.0

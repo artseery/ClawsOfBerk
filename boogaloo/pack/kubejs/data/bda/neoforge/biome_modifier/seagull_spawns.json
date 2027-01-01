@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#bda:spawns/seagull",
+  "spawners": {
+    "type": "bda:seagull",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

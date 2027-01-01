@@ -1,0 +1,75 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_red_skull.title",
+  "description": "task.integrated_boogaloo.hit_list_red_skull.description",
+  "showcase": [
+    "@entity:marvel:red_skull"
+  ],
+  "icon_entity": "marvel:red_skull",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 30,
+  "position": {
+    "x": 3,
+    "y": 0
+  },
+  "shape": "octagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/winter_soldier"
+  ],
+  "objectives": [
+    {
+      "id": "defeat_skull",
+      "type": "advancement",
+      "target": "integrated_superheroes:villains/red_skull",
+      "description": "task.integrated_boogaloo.hit_list_red_skull.defeat_skull",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 20
+    }
+  ],
+  "line_axis": "horizontal"
+}

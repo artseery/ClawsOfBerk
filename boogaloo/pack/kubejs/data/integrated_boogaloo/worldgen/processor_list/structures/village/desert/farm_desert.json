@@ -1,0 +1,201 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "block": "minecraft:wheat",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beetroots",
+            "Properties": {
+              "age": "0"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "block": "minecraft:wheat",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.1
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:melon_stem",
+            "Properties": {
+              "age": "0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lectern",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:composter",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:smithing_table",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:loom",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:blast_furnace",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:smoker",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cartography_table",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:fletching_table",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:grindstone",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stonecutter",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:brewing_stand",
+      "probability": 0.1,
+      "output_blocks": [
+        "antarchy:ant_trap",
+        "antos:computer"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.3,
+      "output_block": "supplementaries:urn"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.35,
+      "output_block": "supplementaries:urn"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.045,
+      "output_block": "lucky:lucky_block"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:flower_pot",
+      "probability": 0.12,
+      "output_blocks": [
+        "supplementaries:urn",
+        "supplementaries:jar"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:hay_block",
+      "probability": 0.04,
+      "output_blocks": [
+        "refurbished_furniture:red_trampoline",
+        "refurbished_furniture:yellow_trampoline",
+        "refurbished_furniture:lime_trampoline"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stone",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate",
+      "probability": 0.003,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cobbled_deepslate",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:candle",
+      "probability": 0.25,
+      "output_block": "supplementaries:candle_holder"
+    }
+  ]
+}

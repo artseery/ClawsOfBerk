@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:apocalypse"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "marvel:x_genes"
+    },
+    {
+      "item": "marvel:x_genes"
+    },
+    {
+      "item": "antarchy:king_scale"
+    },
+    {
+      "item": "antarchy:queen_scale"
+    },
+    {
+      "item": "alexscaves:immortal_embryo"
+    },
+    {
+      "item": "infinity:black_matter"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    },
+    {
+      "item": "minecraft:chiseled_sandstone"
+    }
+  ],
+  "results": {
+    "id": "thematic:apocalypse"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "bonded": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "bonded",
+        "dragon_type": "skrill"
+      }
+    }
+  }
+}

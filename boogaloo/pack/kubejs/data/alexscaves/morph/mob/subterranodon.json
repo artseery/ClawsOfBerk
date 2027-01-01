@@ -1,0 +1,59 @@
+{
+    "forEntity": "alexscaves:subterranodon",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityAlexsCavesSubterranodonDive",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.SubterranodonEntity",
+            "trueBooleanMethods": [
+                "setFlying"
+            ],
+            "lineAttack": true,
+            "range": 8.0,
+            "radius": 1.4,
+            "damage": 20.0,
+            "knockback": 0.8,
+            "selfMotion": true,
+            "selfMotionForward": 1.4,
+            "selfMotionUp": 0.15,
+            "cooldown": 60,
+            "soundEventId": "alexscaves:subterranodon_attack",
+            "slot": 1
+        }
+    ],
+    "animationProfile": {
+        "controllerName": "main_controller",
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "fly": "fly",
+        "swim": "swim",
+        "fall": "fly",
+        "triggerOnStateChange": false,
+        "stateBooleanSetters": {
+            "default": {
+                "setFlying": false,
+                "setHovering": false
+            },
+            "fly": {
+                "setFlying": true,
+                "setHovering": false
+            },
+            "fall": {
+                "setFlying": true,
+                "setHovering": false
+            }
+        }
+    }
+}

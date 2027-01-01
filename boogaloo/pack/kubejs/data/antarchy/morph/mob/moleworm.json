@@ -1,0 +1,27 @@
+{
+    "forEntity": "antarchy:moleworm",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityAntarchyMolewormSummon",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.MolewormEntity",
+            "intMethods": {
+                "setAnimationState": 2
+            },
+            "triggerControllerName": "main_controller",
+            "triggerAnimName": "dig",
+            "summonEntityId": "antarchy:moleworm",
+            "summonCount": 2,
+            "summonRadius": 3.0,
+            "radius": 2.0,
+            "damage": 20.0,
+            "knockback": 0.4,
+            "cooldown": 600,
+            "soundEventId": "antarchy:moleworm_dig",
+            "slot": 1
+        }
+    ]
+}

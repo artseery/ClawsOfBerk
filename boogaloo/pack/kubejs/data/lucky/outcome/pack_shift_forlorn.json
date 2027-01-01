@@ -1,0 +1,294 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Something is watching\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Forlorn Dusk\", \"color\": \"dark_gray\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.beacon.activate"
+      }
+    },
+    {
+      "type": "lucky:particle",
+      "particle": {
+        "type": "minecraft:portal"
+      },
+      "count": 120
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fillbiome ~-15 ~-8 ~-15 ~15 ~22 ~15 alexscaves:forlorn_hollows",
+      "delay": 20
+    },
+    {
+      "type": "lucky:feature",
+      "feature": "alexscaves:forlorn_posts",
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              10,
+              1,
+              10
+            ]
+          }
+        }
+      },
+      "delay": 30
+    },
+    {
+      "type": "lucky:feature",
+      "feature": "alexscaves:forlorn_posts",
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              10,
+              1,
+              10
+            ]
+          }
+        }
+      },
+      "delay": 30
+    },
+    {
+      "type": "lucky:feature",
+      "feature": "alexscaves:forlorn_ruins",
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              10,
+              1,
+              10
+            ]
+          }
+        }
+      },
+      "delay": 30
+    },
+    {
+      "type": "lucky:feature",
+      "feature": "alexscaves:forlorn_hollows_brown_mushroom",
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              10,
+              1,
+              10
+            ]
+          }
+        }
+      },
+      "delay": 30
+    },
+    {
+      "type": "lucky:feature",
+      "feature": "alexscaves:forlorn_hollows_brown_mushroom",
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              10,
+              1,
+              10
+            ]
+          }
+        }
+      },
+      "delay": 30
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:watcher",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:heightmap",
+            "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+            "center": {
+              "type": "lucky:random_in_shape",
+              "center": [
+                "{blockPosX}",
+                "{blockPosY}",
+                "{blockPosZ}"
+              ],
+              "shape": {
+                "type": "lucky:sphere",
+                "size": [
+                  8,
+                  1,
+                  8
+                ]
+              }
+            }
+          },
+          "delay": 80,
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "alexscaves:forsaken",
+              "reinit": true,
+              "pos": {
+                "type": "lucky:heightmap",
+                "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+                "center": {
+                  "type": "lucky:random_in_shape",
+                  "center": [
+                    "{blockPosX}",
+                    "{blockPosY}",
+                    "{blockPosZ}"
+                  ],
+                  "shape": {
+                    "type": "lucky:sphere",
+                    "size": [
+                      10,
+                      1,
+                      10
+                    ]
+                  }
+                }
+              },
+              "delay": 100
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "alexscaves:gloomoth",
+              "reinit": true,
+              "count": 3,
+              "pos": {
+                "type": "lucky:heightmap",
+                "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+                "center": {
+                  "type": "lucky:random_in_shape",
+                  "center": [
+                    "{blockPosX}",
+                    "{blockPosY}",
+                    "{blockPosZ}"
+                  ],
+                  "shape": {
+                    "type": "lucky:sphere",
+                    "size": [
+                      6,
+                      1,
+                      6
+                    ]
+                  }
+                }
+              },
+              "delay": 60
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:gloomoth",
+          "reinit": true,
+          "count": 5,
+          "pos": {
+            "type": "lucky:heightmap",
+            "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+            "center": {
+              "type": "lucky:random_in_shape",
+              "center": [
+                "{blockPosX}",
+                "{blockPosY}",
+                "{blockPosZ}"
+              ],
+              "shape": {
+                "type": "lucky:sphere",
+                "size": [
+                  6,
+                  1,
+                  6
+                ]
+              }
+            }
+          },
+          "delay": 60,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "command": "/time set 18000",
+      "delay": 20
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:darkness",
+        "amplifier": 0,
+        "duration": 240
+      }
+    }
+  ]
+}

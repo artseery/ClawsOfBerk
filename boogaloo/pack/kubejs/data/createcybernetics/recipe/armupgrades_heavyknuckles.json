@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "X": {
+      "item": "minecraft:heavy_core"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "A": {
+      "item": "oritech:motor"
+    },
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    }
+  },
+  "pattern": [
+    "    T",
+    "TATPA",
+    "TATXW",
+    "TATPP",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:armupgrades_heavyknuckles"
+  }
+}

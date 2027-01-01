@@ -1,0 +1,27 @@
+{
+    "forEntity": "minecraft:mooshroom",
+    "traits": [
+        {
+            "type": "abilityConvertItem",
+            "conversions": [
+                {
+                    "input": "minecraft:bucket",
+                    "outputs": [
+                        "minecraft:milk_bucket"
+                    ],
+                    "hunger": 2
+                },
+                {
+                    "input": "minecraft:bowl",
+                    "outputs": [
+                        "minecraft:mushroom_stew"
+                    ],
+                    "hunger": 4
+                }
+            ],
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.mooshroom.milk",
+            "slot": 1
+        }
+    ]
+}

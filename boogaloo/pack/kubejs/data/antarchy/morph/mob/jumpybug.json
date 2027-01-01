@@ -1,0 +1,23 @@
+{
+    "forEntity": "antarchy:springbug",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "abilityAntarchySpringbugPounce",
+            "range": 12.0,
+            "damage": 20.0,
+            "jumpStrength": 0.9,
+            "cooldown": 80,
+            "slot": 1
+        }
+    ]
+}

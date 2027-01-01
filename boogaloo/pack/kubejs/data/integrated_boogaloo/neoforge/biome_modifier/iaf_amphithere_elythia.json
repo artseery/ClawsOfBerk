@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:ouranwood_forest",
+    "antarchy:peach_forest",
+    "antarchy:primordial_massif",
+    "antarchy:shelfback_highlands",
+    "antarchy:fungal_reserve"
+  ],
+  "spawners": {
+    "type": "iceandfire:amphithere",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

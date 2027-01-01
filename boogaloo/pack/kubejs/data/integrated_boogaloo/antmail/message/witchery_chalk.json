@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Chalk",
+  "body": "Ritual Chalk! Now the real witchcraft starts.\n\nDraw your circles carefully. Stomping around carelessly will ruin them. Here's one drawn properly so you know what you're aiming for. @archive:integrated_boogaloo:witchery_rituals @display:integrated_boogaloo:guide/rite_summon_imp\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "witchery:chalk"
+  }
+}

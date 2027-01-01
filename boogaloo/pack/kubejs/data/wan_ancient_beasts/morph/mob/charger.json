@@ -1,0 +1,36 @@
+{
+    "forEntity": "wan_ancient_beasts:charger",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.attack_knockback": 2.0,
+        "minecraft:generic.knockback_resistance": 0.5
+    },
+    "traits": [
+        {
+            "type": "abilityWanAncientBeastsMelee",
+            "slot": 1,
+            "move": "charger_ram",
+            "cooldown": 20,
+            "knockback": 2.0
+        },
+        {
+            "type": "abilityWanAncientBeastsCharge",
+            "slot": 2,
+            "cooldown": 300,
+            "chargeTicks": 100,
+            "speed": 0.42,
+            "damageMultiplier": 3.57,
+            "knockback": 2.0
+        },
+        {
+            "type": "abilityWanAncientBeastsRage",
+            "slot": 3,
+            "cooldown": 1200,
+            "durationTicks": 600,
+            "strengthAmplifier": 1,
+            "speedAmplifier": 0
+        }
+    ]
+}

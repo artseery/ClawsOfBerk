@@ -1,0 +1,115 @@
+{
+    "forEntity": "bookofdragons:whispering_death",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.3,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 11.0,
+        "minecraft:generic.attack_knockback": 1.1
+    },
+    "variantNbtStrip": [
+        "Owner",
+        "Sitting",
+        "InLove",
+        "LoveCause",
+        "Leash",
+        "BondLedger",
+        "CommandStance",
+        "CommandModifier",
+        "CommandHome",
+        "CarriedItem",
+        "CarriedFrom",
+        "RoostX",
+        "RoostY",
+        "RoostZ",
+        "FaunaGrip",
+        "FaunaGripPullX",
+        "FaunaGripPullY",
+        "FaunaGripPullZ",
+        "FaunaNeeds",
+        "FaunaStamina",
+        "Standings",
+        "Social",
+        "SocialAged",
+        "Marks",
+        "Seen",
+        "Score",
+        "Boredom",
+        "Comply",
+        "ComplyPostX",
+        "ComplyPostY",
+        "ComplyPostZ",
+        "Chests",
+        "Sleep",
+        "Bed",
+        "Climb",
+        "LastTicked",
+        "AwaitingTamingRitual",
+        "TamingRitualTimer",
+        "TamingRitualCompleted",
+        "IsFromTamedParents",
+        "TamedLineageOwner",
+        "Inventory",
+        "ShearingCooldown",
+        "EatingTicks",
+        "WoundDamage",
+        "WoundGroundedTicks",
+        "GronckleIronRecipe",
+        "IronCreationTimer",
+        "OAH_CurrentFuel",
+        "OAH_BreathCooldown",
+        "OAH_FullRechargeCooldown",
+        "MeleeCooldown",
+        "MeleePhase",
+        "MeleeSlot",
+        "SecondaryAbility",
+        "TransportMode",
+        "IsGoingDown",
+        "IsFreeLooking",
+        "ThrottleLevel",
+        "Incap_Count",
+        "Incap_CrippledFeatures",
+        "Incap_CurrentStage",
+        "Incap_IsIncapacitated",
+        "Incap_OriginalStageCount",
+        "Incap_StageTimerTicks"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true,
+            "velocityAdded": 0.55
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "flySpeed": 0.12,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityBodFireBreath",
+            "slot": 1,
+            "holdToUse": true,
+            "cooldown": 40,
+            "attackId": "bookofdragons:whispering_fire",
+            "muzzleDistance": 1.2
+        },
+        {
+            "type": "abilityBodFireRings",
+            "slot": 2,
+            "holdToUse": true,
+            "cooldown": 60,
+            "attackId": "bookofdragons:wd_rings",
+            "muzzleDistance": 1.2
+        }
+    ]
+}

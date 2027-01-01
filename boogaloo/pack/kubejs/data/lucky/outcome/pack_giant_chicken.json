@@ -1,0 +1,31 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "MAXIMUM CHICKEN",
+        "bold": true,
+        "color": "gold"
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "minecraft:chicken",
+      "nbt": {
+        "CustomName": "{\"text\":\"Maximum Chicken\",\"color\":\"gold\"}",
+        "Tags": [
+          "lucky_big_chicken"
+        ]
+      },
+      "reinit": true
+    },
+    {
+      "type": "lucky:command",
+      "command": "/effect give @e[type=minecraft:chicken,tag=lucky_big_chicken,sort=nearest,limit=1,distance=..8] antarchy:growth 1200 8 true"
+    }
+  ],
+  "chance": 1.75
+}

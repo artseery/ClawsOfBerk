@@ -1,0 +1,12 @@
+{
+  "sender": "boogaloo@antmail.com",
+  "sender_display": "Electric Boogaloo",
+  "sender_avatar_entity": "electric_boogaloo:electric_boogaloo",
+  "subject": "I see yor glove",
+  "body": "My Core looks verry nise in there. If yoo snap pleez do not snap me. Haf of me fell off alredy.\n\nSinseerly,\nElectric Boogaloo",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/complete",
+    "delay_minutes": 6
+  }
+}

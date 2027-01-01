@@ -1,0 +1,222 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Snack attack!",
+        "color": "yellow",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "antarchy:cooked_corndog",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:popcorn",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 6
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:root_beer",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:peach_pie",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:cornbread",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:broodfruit_cobbler",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:cooked_bug_meat",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 6
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:mud_pie",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "antarchy:stratoshark_fin_soup"
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:star_candy",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:honey_pastry",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:fishcake",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:myceylon_cookie",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 6
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:peach_jam",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "pastel:azalea_tea",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:caramel_apple",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:hot_chocolate_bottle",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:lollipop_bunch"
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:gelatin_red",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:gelatin_blue",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "alexscaves:gummy_ring_pink",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "supplementaries:candy",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 6
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "supplementaries:pancake",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "iceandfire:pixie_dust_milky_tea"
+        }
+      ]
+    }
+  ]
+}

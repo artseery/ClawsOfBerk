@@ -1,0 +1,86 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_we_have_dragons.title",
+  "description": "task.integrated_boogaloo.dragon_academy_we_have_dragons.description",
+  "showcase": [
+    "@item:bookofdragons:nightfury_scales"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 440,
+  "position": {
+    "x": 10,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/tame_night_fury",
+    "integrated_boogaloo:dragon_academy/tame_skrill",
+    "integrated_boogaloo:dragon_academy/tame_deadly_nadder",
+    "integrated_boogaloo:dragon_academy/tame_gronckle",
+    "integrated_boogaloo:dragon_academy/tame_whispering_death",
+    "integrated_boogaloo:dragon_academy/tame_monstrous_nightmare",
+    "integrated_boogaloo:dragon_academy/tame_terrible_terror",
+    "integrated_boogaloo:dragon_academy/tame_hideous_zippleback",
+    "integrated_boogaloo:dragon_academy/tame_speed_stinger",
+    "integrated_boogaloo:dragon_academy/tame_hobgobbler"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:soul_of_a_dragon",
+      "description": "task.integrated_boogaloo.dragon_academy_we_have_dragons.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 800
+    },
+    {
+      "type": "item",
+      "item": "bookofdragons:rattlestaff",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "bookofdragons:dragon_whistle",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:salmon",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cod",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:mutton",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:beef",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:chicken",
+      "count": 16
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:dragon_eggs",
+      "mode": "choice"
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "bookofdragons:nightfury_scales",
+  "shape": "octagon"
+}

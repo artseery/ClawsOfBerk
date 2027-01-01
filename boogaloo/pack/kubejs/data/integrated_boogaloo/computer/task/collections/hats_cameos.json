@@ -1,0 +1,347 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.hats_cameos.title",
+  "description": "task.integrated_boogaloo.collection.hats_cameos.description",
+  "icon": "hats:magikarp",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 507,
+  "position": {
+    "x": 7,
+    "y": 5
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "artsy",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/artsy",
+      "description": "item.hats.artsy",
+      "count": 1
+    },
+    {
+      "id": "artsy_doll",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/artsy_doll",
+      "description": "item.hats.artsy_doll",
+      "count": 1
+    },
+    {
+      "id": "azumanga_hat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/azumanga_hat",
+      "description": "item.hats.azumanga_hat",
+      "count": 1
+    },
+    {
+      "id": "baby_crewmate",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/baby_crewmate",
+      "description": "item.hats.baby_crewmate",
+      "count": 1
+    },
+    {
+      "id": "bigstevehead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/bigstevehead",
+      "description": "item.hats.bigstevehead",
+      "count": 1
+    },
+    {
+      "id": "burning_m_bison",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/burning_m_bison",
+      "description": "item.hats.burning_m_bison",
+      "count": 1
+    },
+    {
+      "id": "chi_ears",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/chi_ears",
+      "description": "item.hats.chi_ears",
+      "count": 1
+    },
+    {
+      "id": "cuphead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/cuphead",
+      "description": "item.hats.cuphead",
+      "count": 1
+    },
+    {
+      "id": "dangereqsue",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dangereqsue",
+      "description": "item.hats.dangereqsue",
+      "count": 1
+    },
+    {
+      "id": "dejiko",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dejiko",
+      "description": "item.hats.dejiko",
+      "count": 1
+    },
+    {
+      "id": "dimmahat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dimmahat",
+      "description": "item.hats.dimmahat",
+      "count": 1
+    },
+    {
+      "id": "dipper",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dipper",
+      "description": "item.hats.dipper",
+      "count": 1
+    },
+    {
+      "id": "eevee_ears",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/eevee_ears",
+      "description": "item.hats.eevee_ears",
+      "count": 1
+    },
+    {
+      "id": "finnhood",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/finnhood",
+      "description": "item.hats.finnhood",
+      "count": 1
+    },
+    {
+      "id": "kirbymouthful",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/kirbymouthful",
+      "description": "item.hats.kirbymouthful",
+      "count": 1
+    },
+    {
+      "id": "lil_termagant",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/lil_termagant",
+      "description": "item.hats.lil_termagant",
+      "count": 1
+    },
+    {
+      "id": "magikarp",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/magikarp",
+      "description": "item.hats.magikarp",
+      "count": 1
+    },
+    {
+      "id": "megamanhat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/megamanhat",
+      "description": "item.hats.megamanhat",
+      "count": 1
+    },
+    {
+      "id": "milady_doll",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/milady_doll",
+      "description": "item.hats.milady_doll",
+      "count": 1
+    },
+    {
+      "id": "monkeyking",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/monkeyking",
+      "description": "item.hats.monkeyking",
+      "count": 1
+    },
+    {
+      "id": "nyan_doll",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/nyan_doll",
+      "description": "item.hats.nyan_doll",
+      "count": 1
+    },
+    {
+      "id": "octodad",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/octodad",
+      "description": "item.hats.octodad",
+      "count": 1
+    },
+    {
+      "id": "peepo",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/peepo",
+      "description": "item.hats.peepo",
+      "count": 1
+    },
+    {
+      "id": "peppino",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/peppino",
+      "description": "item.hats.peppino",
+      "count": 1
+    },
+    {
+      "id": "pika_ears",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/pika_ears",
+      "description": "item.hats.pika_ears",
+      "count": 1
+    },
+    {
+      "id": "pog",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/pog",
+      "description": "item.hats.pog",
+      "count": 1
+    },
+    {
+      "id": "puchiko",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/puchiko",
+      "description": "item.hats.puchiko",
+      "count": 1
+    },
+    {
+      "id": "rabi_en_rose",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/rabi_en_rose",
+      "description": "item.hats.rabi_en_rose",
+      "count": 1
+    },
+    {
+      "id": "rabi_en_rose_wig",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/rabi_en_rose_wig",
+      "description": "item.hats.rabi_en_rose_wig",
+      "count": 1
+    },
+    {
+      "id": "scouter",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/scouter",
+      "description": "item.hats.scouter",
+      "count": 1
+    },
+    {
+      "id": "shinymagikarp",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/shinymagikarp",
+      "description": "item.hats.shinymagikarp",
+      "count": 1
+    },
+    {
+      "id": "shrekears",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/shrekears",
+      "description": "item.hats.shrekears",
+      "count": 1
+    },
+    {
+      "id": "simsgem",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/simsgem",
+      "description": "item.hats.simsgem",
+      "count": 1
+    },
+    {
+      "id": "sonichood",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/sonichood",
+      "description": "item.hats.sonichood",
+      "count": 1
+    },
+    {
+      "id": "spadesoldier",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/spadesoldier",
+      "description": "item.hats.spadesoldier",
+      "count": 1
+    },
+    {
+      "id": "stinkycheeseman",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/stinkycheeseman",
+      "description": "item.hats.stinkycheeseman",
+      "count": 1
+    },
+    {
+      "id": "tanuki_leaf",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/tanuki_leaf",
+      "description": "item.hats.tanuki_leaf",
+      "count": 1
+    },
+    {
+      "id": "the_noise",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/the_noise",
+      "description": "item.hats.the_noise",
+      "count": 1
+    },
+    {
+      "id": "the_noisier",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/the_noisier",
+      "description": "item.hats.the_noisier",
+      "count": 1
+    },
+    {
+      "id": "toy_story_alien",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/toy_story_alien",
+      "description": "item.hats.toy_story_alien",
+      "count": 1
+    },
+    {
+      "id": "twilight_doll",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/twilight_doll",
+      "description": "item.hats.twilight_doll",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 2500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

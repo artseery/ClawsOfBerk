@@ -1,0 +1,36 @@
+{
+    "forEntity": "antarchy:molevore",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityAntarchyMolevoreBurrowStrike",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.MolevoreEntity",
+            "intMethods": {
+                "setActionState": 3
+            },
+            "triggerControllerName": "main_controller",
+            "triggerAnimName": "spin_charge",
+            "lineAttack": true,
+            "range": 10.0,
+            "radius": 1.8,
+            "damage": 35.0,
+            "knockback": 1.0,
+            "selfMotion": true,
+            "selfMotionForward": 1.4,
+            "selfMotionUp": 0.08,
+            "cooldown": 60,
+            "soundEventId": "antarchy:molevore_attack",
+            "slot": 1
+        }
+    ],
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0
+    }
+}

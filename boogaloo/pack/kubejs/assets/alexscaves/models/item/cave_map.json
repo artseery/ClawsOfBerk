@@ -1,0 +1,48 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "builtin/entity",
+    "gui_light": "front",
+    "textures": {
+      "particle": "alexscaves:item/cave_map"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "translation": [0, 0, 0]
+      },
+      "thirdperson_lefthand": {
+        "translation": [0, 0, 0]
+      },
+      "firstperson_righthand": {
+        "translation": [0, 0, 0]
+      },
+      "firstperson_lefthand": {
+        "translation": [0, 0, 0]
+      },
+      "head": {
+        "translation": [0, 0, 0]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "alexscaves:item/cave_map"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "alexscaves:item/cave_map"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "alexscaves:item/cave_map"
+      }
+    }
+  }
+}

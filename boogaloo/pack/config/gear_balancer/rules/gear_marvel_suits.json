@@ -1,0 +1,4668 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "marvel_iron_man_mark_1_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_1_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.125
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_1_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_1_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.125
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_1_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_1_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.125
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_1_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_1_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.125
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_2_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_2_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "sinew:air_speed",
+        "op": "add",
+        "value": 0.005
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_2_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_2_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "sinew:air_speed",
+        "op": "add",
+        "value": 0.005
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_2_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_2_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "sinew:air_speed",
+        "op": "add",
+        "value": 0.005
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_2_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_2_boots"
+        ]
+      },
+      "change": {
+        "attribute": "sinew:air_speed",
+        "op": "add",
+        "value": 0.005
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_3_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_3_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_3_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_3_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_3_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_3_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_3_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_3_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_5_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_5_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_5_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_5_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_5_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_5_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_5_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_5_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_6_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_6_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 2.5
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_6_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_6_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_pierce",
+        "op": "add",
+        "value": 2.5
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_6_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_6_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_pierce",
+        "op": "add",
+        "value": 2.5
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_6_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_6_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_pierce",
+        "op": "add",
+        "value": 2.5
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_7_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_7_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_7_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_7_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_7_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_7_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_7_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_7_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_11_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_11_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.0625
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 1.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_11_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_11_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.0625
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_11_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_11_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.0625
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_11_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_11_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.0625
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_15_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_15_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_15_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_15_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.125
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_15_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_15_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.125
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_15_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_15_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.125
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_17_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_17_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_17_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_17_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.0375
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_17_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_17_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.0375
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_17_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_17_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.0375
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_19_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_19_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.0075
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.025
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_19_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_19_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.0075
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_19_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_19_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.0075
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_19_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_19_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.0075
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_20_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_20_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_20_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_20_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:projectile_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_20_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_20_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:projectile_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_20_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_20_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:projectile_damage",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_21_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_21_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.0625
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_21_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_21_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.0625
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_21_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_21_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.0625
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_21_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_21_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.0625
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_22_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_22_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.02
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_22_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_22_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.02
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_22_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_22_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.02
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_22_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_22_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.02
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_23_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_23_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 5.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_23_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_23_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_23_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_23_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_23_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_23_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_24_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_24_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_24_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_24_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_24_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_24_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_24_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_24_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_25_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_25_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_25_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_25_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_28_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_28_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_28_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_28_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:healing_received",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_28_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_28_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:healing_received",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_28_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_28_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:healing_received",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "marvel_iron_man_mark_30_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_30_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_30_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_30_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_30_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_30_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_30_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_30_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.0125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_33_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_33_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_33_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_33_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_33_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_33_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_33_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_33_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_35_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_35_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_35_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_35_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_35_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_35_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_35_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_35_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_37_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_37_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_37_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_37_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_38_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_38_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.75
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_38_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_38_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.75
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_38_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_38_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.75
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_38_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_38_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.75
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_39_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.0625
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_39_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.0625
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_39_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.0625
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_39_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.0625
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_42_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_42_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_42_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_42_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_43_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_43_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_43_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_43_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_43_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_43_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_man_mark_43_boots",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_43_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_assailant_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_assailant_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.35
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 11.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.06
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_assailant_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_assailant_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.35
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 11.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_assailant_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_assailant_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.35
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 11.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.07
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_assailant_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_assailant_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.35
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 11.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_guardian_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_guardian_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 8.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_guardian_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_guardian_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 8.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_guardian_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_guardian_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 8.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_royal_guardian_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:royal_guardian_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 8.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_antzilla_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:antzilla_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.09
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.4
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_antzilla_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:antzilla_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.09
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.4
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_antzilla_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:antzilla_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.09
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.4
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_antzilla_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:antzilla_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 6.0
+        },
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.09
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.4
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_nightmare_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:nightmare_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_nightmare_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:nightmare_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.06
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_nightmare_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:nightmare_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_nightmare_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:nightmare_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.375
+        },
+        {
+          "attribute": "minecraft:generic.movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "pastel:mental_presence",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "antarchy:double_damage_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_blood_crystal_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:blood_crystal_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_blood_crystal_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:blood_crystal_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_blood_crystal_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:blood_crystal_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_blood_crystal_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:blood_crystal_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.02
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_poisonous_potato_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:poisonous_potato_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.15
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_poisonous_potato_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:poisonous_potato_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_poisonous_potato_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:poisonous_potato_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_poisonous_potato_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:poisonous_potato_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.04
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.15
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_primordial_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:primordial_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_primordial_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:primordial_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_primordial_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:primordial_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_primordial_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:primordial_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 3.0
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_tigers_eye_iron_man_helmet",
+      "select": {
+        "items": [
+          "integrated_superheroes:tigers_eye_iron_man_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_tigers_eye_iron_man_chestplate",
+      "select": {
+        "items": [
+          "integrated_superheroes:tigers_eye_iron_man_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_tigers_eye_iron_man_leggings",
+      "select": {
+        "items": [
+          "integrated_superheroes:tigers_eye_iron_man_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "integrated_superheroes_tigers_eye_iron_man_boots",
+      "select": {
+        "items": [
+          "integrated_superheroes:tigers_eye_iron_man_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_1_helmet",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_1_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_1_chestplate",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_1_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_1_leggings",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_1_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_1_boots",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_1_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.025
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_2_helmet",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_2_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_2_chestplate",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_2_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_2_leggings",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_2_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_war_machine_mark_2_boots",
+      "select": {
+        "items": [
+          "marvel:war_machine_mark_2_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_patriot_helmet",
+      "select": {
+        "items": [
+          "marvel:iron_patriot_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_patriot_chestplate",
+      "select": {
+        "items": [
+          "marvel:iron_patriot_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_patriot_leggings",
+      "select": {
+        "items": [
+          "marvel:iron_patriot_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_iron_patriot_boots",
+      "select": {
+        "items": [
+          "marvel:iron_patriot_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.0375
+        },
+        {
+          "attribute": "apothic_attributes:projectile_damage",
+          "op": "add",
+          "value": 0.025
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.125
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "marvel_ant_man_helmet",
+      "select": {
+        "items": [
+          "marvel:ant_man_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_chestplate",
+      "select": {
+        "items": [
+          "marvel:ant_man_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_leggings",
+      "select": {
+        "items": [
+          "marvel:ant_man_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_boots",
+      "select": {
+        "items": [
+          "marvel:ant_man_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_upgraded_helmet",
+      "select": {
+        "items": [
+          "marvel:ant_man_upgraded_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_upgraded_chestplate",
+      "select": {
+        "items": [
+          "marvel:ant_man_upgraded_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_upgraded_leggings",
+      "select": {
+        "items": [
+          "marvel:ant_man_upgraded_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_ant_man_upgraded_boots",
+      "select": {
+        "items": [
+          "marvel:ant_man_upgraded_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_wasp_helmet",
+      "select": {
+        "items": [
+          "marvel:wasp_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_wasp_chestplate",
+      "select": {
+        "items": [
+          "marvel:wasp_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_wasp_leggings",
+      "select": {
+        "items": [
+          "marvel:wasp_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_wasp_boots",
+      "select": {
+        "items": [
+          "marvel:wasp_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:dodge_chance",
+        "op": "add",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "marvel_thor_helmet",
+      "select": {
+        "items": [
+          "marvel:thor_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_thor_chestplate",
+      "select": {
+        "items": [
+          "marvel:thor_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_thor_leggings",
+      "select": {
+        "items": [
+          "marvel:thor_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_thor_boots",
+      "select": {
+        "items": [
+          "marvel:thor_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_helmet",
+      "select": {
+        "items": [
+          "marvel:black_panther_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_chestplate",
+      "select": {
+        "items": [
+          "marvel:black_panther_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_leggings",
+      "select": {
+        "items": [
+          "marvel:black_panther_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_boots",
+      "select": {
+        "items": [
+          "marvel:black_panther_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_shuri_helmet",
+      "select": {
+        "items": [
+          "marvel:black_panther_shuri_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_shuri_chestplate",
+      "select": {
+        "items": [
+          "marvel:black_panther_shuri_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_shuri_leggings",
+      "select": {
+        "items": [
+          "marvel:black_panther_shuri_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_black_panther_shuri_boots",
+      "select": {
+        "items": [
+          "marvel:black_panther_shuri_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_kinetic_black_panther_helmet",
+      "select": {
+        "items": [
+          "marvel:kinetic_black_panther_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_kinetic_black_panther_chestplate",
+      "select": {
+        "items": [
+          "marvel:kinetic_black_panther_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_kinetic_black_panther_leggings",
+      "select": {
+        "items": [
+          "marvel:kinetic_black_panther_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_kinetic_black_panther_boots",
+      "select": {
+        "items": [
+          "marvel:kinetic_black_panther_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_killmonger_helmet",
+      "select": {
+        "items": [
+          "marvel:killmonger_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_killmonger_chestplate",
+      "select": {
+        "items": [
+          "marvel:killmonger_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_killmonger_leggings",
+      "select": {
+        "items": [
+          "marvel:killmonger_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_killmonger_boots",
+      "select": {
+        "items": [
+          "marvel:killmonger_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "marvel_winter_soldier_chestplate",
+      "select": {
+        "items": [
+          "marvel:winter_soldier_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_winter_soldier_leggings",
+      "select": {
+        "items": [
+          "marvel:winter_soldier_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_winter_soldier_boots",
+      "select": {
+        "items": [
+          "marvel:winter_soldier_boots"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_red_guardian_helmet",
+      "select": {
+        "items": [
+          "marvel:red_guardian_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_red_guardian_chestplate",
+      "select": {
+        "items": [
+          "marvel:red_guardian_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_red_guardian_leggings",
+      "select": {
+        "items": [
+          "marvel:red_guardian_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "marvel_red_guardian_boots",
+      "select": {
+        "items": [
+          "marvel:red_guardian_boots"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    }
+  ]
+}

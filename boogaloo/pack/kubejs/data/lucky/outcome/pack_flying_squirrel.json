@@ -1,0 +1,16 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "outcomes": [
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:flying_squirrel"
+    },
+    {
+      "type": "lucky:item",
+      "item": "antarchy:ouranwood_acorn",
+      "count": 8
+    }
+  ],
+  "chance": 1.05
+}

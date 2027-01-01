@@ -1,0 +1,13 @@
+{
+  "sender": "freightgeist@antmail.com",
+  "sender_display": "Freightgeist",
+  "sender_avatar_item": "hats:halo",
+  "subject": "Greetings.",
+  "body": "Artist. That is what we call those who study color. It has come to my attention that you recently began to research the properties of color.\n\nIt will be nice to keep track of your progress. Check Antazon. I will open its restricted stock to you as your research progresses.",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:pastel_welcome",
+    "delay": 1
+  },
+  "once": true
+}

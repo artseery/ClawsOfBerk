@@ -1,0 +1,5 @@
+[recipe_viewers]
+	#Show Pastel's "You have not discovered this recipe yet" screen in EMI and JEI
+	#until the recipe's advancement is earned, with Pastel's recipe unlock toasts.
+	#Off shows every Pastel recipe and skips those toasts.
+	hide_undiscovered_recipes = false

@@ -1,0 +1,12 @@
+{
+  "item": "thematic:fear_shard",
+  "value": 80,
+  "limit": 16,
+  "limit_reset": "minecraft_day",
+  "green_tint": false,
+  "unlock_tasks": [
+    "integrated_boogaloo:hit_list/arkillo",
+    "integrated_boogaloo:hit_list/warden"
+  ],
+  "unlock_mode": "any"
+}

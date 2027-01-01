@@ -1,0 +1,71 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_mutant_enderman.title",
+  "description": "task.integrated_boogaloo.hit_list_mutant_enderman.description",
+  "showcase": [
+    "@entity:mutantmonsters:mutant_enderman"
+  ],
+  "icon_entity": "mutantmonsters:mutant_enderman",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 230,
+  "position": {
+    "x": 3,
+    "y": 2
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "kill_mutant_enderman",
+      "type": "stat",
+      "stat_type": "entity_killed",
+      "target": "mutantmonsters:mutant_enderman",
+      "description": "task.integrated_boogaloo.hit_list_mutant_enderman.kill_mutant_enderman",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 200
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 10
+    }
+  ]
+}

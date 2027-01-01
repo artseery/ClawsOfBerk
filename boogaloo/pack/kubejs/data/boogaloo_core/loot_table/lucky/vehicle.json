@@ -1,0 +1,390 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_black",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_lime",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_orange",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_yellow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.camaro_extravagant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.luxorama_taxi",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.luxorama_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.luxorama_royal",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.luxorama_desertglow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.luxorama_pink",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.escargot_mascar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.escargot_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.escargot_mint",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.highwayman_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.highwayman_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.highwayman_purple",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.stationmerc_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.stationmerc_silver",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.stationmerc_olive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.cagouille_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.cagouille_pink",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.cagouille_skyblue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.fordmustang69_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.fordmustang69_black",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.fordmustang69_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.fordmustang69_extravagant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.fordmustang69_bluestripe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.merc230_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.merc230_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.merc230_extravagant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.merc230_silver",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.e500_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.e500_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.e500_extravagant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.scout_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.scout_gold",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.scout_olive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.quad_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.quad_orange",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.quad_olive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.gmcbrig_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.gmcbrig_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.gmcbrig_cream",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.ft17_olive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.ft17_tan",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.mc172_oak",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.mc172_birch",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.mc172_cherry",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.mc172_warped",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.skyhawk_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.skyhawk_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.skyhawk_butter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.vulcanair_cow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.vulcanair_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.vulcanair_redsnail",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.trimotor_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.trimotor_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.pzlp11_green",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.pzlp11_tan",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.bell206_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.bell206_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.bell206_festive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.bell47g_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.bell47g_olive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.comanche_red",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.comanche_blue",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.crocodile_green",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.crocodile_police",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.crocodile_cherryred",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.vwbus_orange",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.vwbus_mintgreen",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.vwbus_butter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:oamp.highwayman_yellowstripe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mts:mtsofficialpack.scout_netherite",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

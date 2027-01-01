@@ -1,0 +1,148 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.pets_faraway.title",
+  "description": "task.integrated_boogaloo.collection.pets_faraway.description",
+  "icon": "inventorypets:pet_biome",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 602,
+  "position": {
+    "x": 2,
+    "y": 6
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "pet_biome",
+      "type": "item",
+      "target": "inventorypets:pet_biome",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_biome",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_cloud",
+      "type": "item",
+      "target": "inventorypets:pet_cloud",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_cloud",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_moon",
+      "type": "item",
+      "target": "inventorypets:pet_moon",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_moon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_nether_portal",
+      "type": "item",
+      "target": "inventorypets:pet_nether_portal",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_nether_portal",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_pixie",
+      "type": "item",
+      "target": "inventorypets:pet_pixie",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_pixie",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_sun",
+      "type": "item",
+      "target": "inventorypets:pet_sun",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_sun",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_black_hole",
+      "type": "item",
+      "target": "inventorypets:pet_black_hole",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_black_hole",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_heart",
+      "type": "item",
+      "target": "inventorypets:pet_heart",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_heart",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_loot",
+      "type": "item",
+      "target": "inventorypets:pet_loot",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_loot",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_pacman",
+      "type": "item",
+      "target": "inventorypets:pet_pacman",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_pacman",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pet_juggernaut",
+      "type": "item",
+      "target": "inventorypets:pet_juggernaut",
+      "description": "task.integrated_boogaloo.collection.pets_faraway.pet_juggernaut",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

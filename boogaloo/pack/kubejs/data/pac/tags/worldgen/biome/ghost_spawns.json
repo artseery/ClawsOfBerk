@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:is_end",
+    {
+      "id": "#integrated_superheroes:is_the_void",
+      "required": false
+    }
+  ]
+}

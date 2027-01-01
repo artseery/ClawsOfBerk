@@ -1,0 +1,26 @@
+{
+  "type": "celestisynth:starlit_factory",
+  "core_material": {
+    "item": "marvel:uru_ingot"
+  },
+  "extra_core_material": {
+    "item": "boogaloo_core:boogaloo_core"
+  },
+  "supporting_core_material": {
+    "item": "marvel:uru_ingot"
+  },
+  "supporting_material_top": {
+    "item": "marvel:uru_ingot"
+  },
+  "supporting_material_middle": {
+    "item": "pastel:downstone_fragments"
+  },
+  "supporting_material_bottom": {
+    "item": "marvel:uru_ingot"
+  },
+  "forging_time": 2400,
+  "result": {
+    "count": 1,
+    "id": "integrated_superheroes:infinity_gauntlet"
+  }
+}

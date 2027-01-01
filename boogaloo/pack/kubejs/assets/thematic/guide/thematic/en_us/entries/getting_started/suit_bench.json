@@ -1,0 +1,56 @@
+{
+  "name": "Making Suits",
+  "category": "thematic:getting_started",
+  "icon": "thematic:suit_bench",
+  "sort": 6,
+  "priority": 10,
+  "pages": [
+    "Suits are made in two places.\n\n- The **Suit Table** makes most suits, turns one suit into another, and swaps a suit's looks.\n- A normal **crafting table** makes the suits you craft directly, with one recipe per piece.\n\nLook a suit up in your recipe viewer to see which one it uses.",
+    {
+      "type": "spotlight",
+      "item": "marvel:suit_table",
+      "link_recipe": true,
+      "text": "Put the base item in its slot, add the parts, and take the suit.\n\nFor a new suit the base is a plain chestplate of the suit's tier: leather, chainmail, iron, diamond or netherite."
+    },
+    {
+      "type": "text",
+      "title": "The Other Pieces",
+      "text": "The helmet, leggings and boots are made at the Suit Table too. Each one starts from the plain armor piece of the same tier, plus a few of the suit's materials."
+    },
+    {
+      "type": "text",
+      "title": "Crafting Table Suits",
+      "text": "Some suits are made on a crafting table instead. Every Batman suit is four shaped recipes, one each for the helmet, chestplate, leggings and boots, laid out like the matching vanilla armor.\n\nCostumes work the same way, made from cloth in the hero's colors."
+    },
+    {
+      "type": "text",
+      "title": "Upgrades and Looks",
+      "text": "Some suits are made from another suit. That suit goes in the base slot and is used up.\n\nThe Suit Table's **Variants** tab swaps a finished suit or piece into any other look of it for free. A look never changes what the suit can do."
+    },
+    {
+      "type": "text",
+      "title": "Armor",
+      "text": "Each piece carries part of the suit's armor and toughness: helmet 15%, chestplate 40%, leggings 30% and boots 15%. Bonus health is on the chestplate. A suit without a helmet puts that share on the chestplate.\n\nThe abilities need the whole set. Costumes give no armor and no powers."
+    },
+    {
+      "type": "text",
+      "title": "Keys",
+      "text": "A suit's abilities sit on the hero keys in this order:\n\n- **R, G, V, C, X**: abilities 1 to 5\n- **Alt+F**: ability 6\n- **Alt+G**: ultimate\n- **Alt+V**: utility\n- **Alt+C**: equip item\n- **Alt+X**: cosmetic. Tap it, or hold it for the wheel\n\nA suit with nothing in a slot leaves that key empty."
+    },
+    {
+      "type": "text",
+      "title": "Keys With a Serum",
+      "text": "If a serum already gives you powers, they keep the first keys and the suit starts on the next free one. The same order carries on into **Mouse 4** and **Mouse 5**.\n\nSuits with acrobatics dodge with **Left Shift**."
+    },
+    {
+      "type": "text",
+      "title": "The Ability List",
+      "text": "The list in the bottom right shows every ability you have. Suit abilities have a small teal square in front.\n\nRed numbers are seconds of cooldown. Yellow means the ability is active or held. A lock means something is blocking it."
+    },
+    {
+      "type": "text",
+      "title": "What You Get",
+      "text": "A new suit always comes out at **Rare**. Two identical suits combine in an anvil to go up a [rarity](getting_started/suit_rarities)."
+    }
+  ]
+}

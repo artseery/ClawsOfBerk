@@ -1,0 +1,131 @@
+{
+  "name": "Fabrics",
+  "category": "thematic:getting_started",
+  "icon": "thematic:fabric",
+  "sort": 3,
+  "pages": [
+    "Fabric is required for various characters and materials in Thematic.\n\nIt can be crafted in all 16 colors with wool, or dyed to its different colors.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:fabric",
+      "recipe2": "thematic:light_gray_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gray_fabric",
+      "recipe2": "thematic:black_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:brown_fabric",
+      "recipe2": "thematic:red_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:orange_fabric",
+      "recipe2": "thematic:yellow_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:lime_fabric",
+      "recipe2": "thematic:green_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:cyan_fabric",
+      "recipe2": "thematic:light_blue_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:blue_fabric",
+      "recipe2": "thematic:purple_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:magenta_fabric",
+      "recipe2": "thematic:pink_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:white_velocity_resistant_fabric",
+      "recipe2": "thematic:light_gray_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gray_velocity_resistant_fabric",
+      "recipe2": "thematic:black_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:brown_velocity_resistant_fabric",
+      "recipe2": "thematic:velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:orange_velocity_resistant_fabric",
+      "recipe2": "thematic:yellow_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:lime_velocity_resistant_fabric",
+      "recipe2": "thematic:green_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:cyan_velocity_resistant_fabric",
+      "recipe2": "thematic:light_blue_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:blue_velocity_resistant_fabric",
+      "recipe2": "thematic:purple_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:magenta_velocity_resistant_fabric",
+      "recipe2": "thematic:pink_velocity_resistant_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:white_elastic_fabric",
+      "recipe2": "thematic:light_gray_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gray_elastic_fabric",
+      "recipe2": "thematic:black_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:brown_elastic_fabric",
+      "recipe2": "thematic:red_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:orange_elastic_fabric",
+      "recipe2": "thematic:yellow_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:lime_elastic_fabric",
+      "recipe2": "thematic:green_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:cyan_elastic_fabric",
+      "recipe2": "thematic:light_blue_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:elastic_fabric",
+      "recipe2": "thematic:purple_elastic_fabric"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:magenta_elastic_fabric",
+      "recipe2": "thematic:pink_elastic_fabric"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

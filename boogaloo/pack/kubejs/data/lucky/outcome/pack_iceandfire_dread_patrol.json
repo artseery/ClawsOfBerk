@@ -1,0 +1,111 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"A taste of Thoraxis\", \"color\": \"aqua\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"The Dread Patrol\", \"color\": \"dark_aqua\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "iceandfire:dread_horse",
+      "reinit": true,
+      "nbt": {
+        "Passengers": [
+          {
+            "id": "iceandfire:dread_knight"
+          }
+        ]
+      },
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}",
+        "{blockPosZ}+5"
+      ]
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "iceandfire:dread_thrall",
+      "reinit": true,
+      "count": 4,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            5,
+            1,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "iceandfire:dread_ghoul",
+      "reinit": true,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            5,
+            1,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "iceandfire:dread_scuttler",
+      "reinit": true,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            5,
+            1,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "iceandfire:dread_lich",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}",
+        "{blockPosZ}-5"
+      ],
+      "delay": 80
+    }
+  ]
+}

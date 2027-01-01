@@ -1,0 +1,17 @@
+{
+    "forEntity": "minecraft:creeper",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilitySelfDetonate",
+            "radius": 3.0,
+            "damage": 20.0,
+            "knockback": 1.2,
+            "cooldown": 200,
+            "soundEventId": "minecraft:entity.generic.explode",
+            "slot": 1
+        }
+    ]
+}

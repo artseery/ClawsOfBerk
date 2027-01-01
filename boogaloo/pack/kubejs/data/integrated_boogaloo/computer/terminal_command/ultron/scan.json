@@ -1,0 +1,39 @@
+{
+  "command": "scan",
+  "hidden": true,
+  "requires": {
+    "tasks": [
+      "integrated_boogaloo:hit_list/ultron_read_the_stone"
+    ]
+  },
+  "action": "boogaloo_core:ultron_scan",
+  "once": true,
+  "typing": true,
+  "typing_speed": 40,
+  "output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.ultron_scan.1",
+      "style": "system"
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.ultron_scan.2",
+      "delay": 900
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.ultron_scan.3",
+      "style": "error",
+      "delay": 700
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.ultron_scan.4",
+      "style": "system",
+      "delay": 1200
+    }
+  ],
+  "files": [
+    {
+      "path": "Notes/hello.txt",
+      "source": "integrated_boogaloo:ultron/hello.txt"
+    }
+  ]
+}

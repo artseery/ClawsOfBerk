@@ -1,0 +1,25 @@
+{
+  "name": "Ooze Pools & Trucks",
+  "category": "thematic:structures",
+  "icon": "thematic:ooze_canister",
+  "pages": [
+    {
+      "type": "structure",
+      "structure": "thematic:ooze_truck",
+      "title": "Layout"
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:filled_ooze_canister",
+      "link_recipe": true,
+      "text": "The Ooze Pool is an Overworld structure that spawns anywhere between Y levels 60 and 200. A toxic liquid known as Ooze fills these small craters, which can be used in the crafting of various characters."
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:ooze_canister",
+      "text": "You can pick Ooze up with a special canister."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

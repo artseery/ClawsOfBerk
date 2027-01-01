@@ -1,0 +1,412 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.pack_it_all.title",
+  "description": "task.integrated_boogaloo.collection.pack_it_all.description",
+  "icon": "travelersbackpack:standard",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 901,
+  "position": {
+    "x": 1,
+    "y": 9
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "bat",
+      "type": "item",
+      "target": "travelersbackpack:bat",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.bat",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bee",
+      "type": "item",
+      "target": "travelersbackpack:bee",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.bee",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "blaze",
+      "type": "item",
+      "target": "travelersbackpack:blaze",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.blaze",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bookshelf",
+      "type": "item",
+      "target": "travelersbackpack:bookshelf",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.bookshelf",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cactus",
+      "type": "item",
+      "target": "travelersbackpack:cactus",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.cactus",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cake",
+      "type": "item",
+      "target": "travelersbackpack:cake",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.cake",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chicken",
+      "type": "item",
+      "target": "travelersbackpack:chicken",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.chicken",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "coal",
+      "type": "item",
+      "target": "travelersbackpack:coal",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.coal",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cow",
+      "type": "item",
+      "target": "travelersbackpack:cow",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.cow",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "creeper",
+      "type": "item",
+      "target": "travelersbackpack:creeper",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.creeper",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "diamond",
+      "type": "item",
+      "target": "travelersbackpack:diamond",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.diamond",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "dragon",
+      "type": "item",
+      "target": "travelersbackpack:dragon",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.dragon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "emerald",
+      "type": "item",
+      "target": "travelersbackpack:emerald",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.emerald",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "end",
+      "type": "item",
+      "target": "travelersbackpack:end",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.end",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "enderman",
+      "type": "item",
+      "target": "travelersbackpack:enderman",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.enderman",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "fox",
+      "type": "item",
+      "target": "travelersbackpack:fox",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.fox",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ghast",
+      "type": "item",
+      "target": "travelersbackpack:ghast",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.ghast",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "gold",
+      "type": "item",
+      "target": "travelersbackpack:gold",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.gold",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hay",
+      "type": "item",
+      "target": "travelersbackpack:hay",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.hay",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "horse",
+      "type": "item",
+      "target": "travelersbackpack:horse",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.horse",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron",
+      "type": "item",
+      "target": "travelersbackpack:iron",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.iron",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_golem",
+      "type": "item",
+      "target": "travelersbackpack:iron_golem",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.iron_golem",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "lapis",
+      "type": "item",
+      "target": "travelersbackpack:lapis",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.lapis",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "magma_cube",
+      "type": "item",
+      "target": "travelersbackpack:magma_cube",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.magma_cube",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "melon",
+      "type": "item",
+      "target": "travelersbackpack:melon",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.melon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "nether",
+      "type": "item",
+      "target": "travelersbackpack:nether",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.nether",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "netherite",
+      "type": "item",
+      "target": "travelersbackpack:netherite",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.netherite",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ocelot",
+      "type": "item",
+      "target": "travelersbackpack:ocelot",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.ocelot",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pig",
+      "type": "item",
+      "target": "travelersbackpack:pig",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.pig",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pumpkin",
+      "type": "item",
+      "target": "travelersbackpack:pumpkin",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.pumpkin",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "quartz",
+      "type": "item",
+      "target": "travelersbackpack:quartz",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.quartz",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "redstone",
+      "type": "item",
+      "target": "travelersbackpack:redstone",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.redstone",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sandstone",
+      "type": "item",
+      "target": "travelersbackpack:sandstone",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.sandstone",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sheep",
+      "type": "item",
+      "target": "travelersbackpack:sheep",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.sheep",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "skeleton",
+      "type": "item",
+      "target": "travelersbackpack:skeleton",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.skeleton",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "snow",
+      "type": "item",
+      "target": "travelersbackpack:snow",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.snow",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spider",
+      "type": "item",
+      "target": "travelersbackpack:spider",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.spider",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sponge",
+      "type": "item",
+      "target": "travelersbackpack:sponge",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.sponge",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "squid",
+      "type": "item",
+      "target": "travelersbackpack:squid",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.squid",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "standard",
+      "type": "item",
+      "target": "travelersbackpack:standard",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.standard",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "villager",
+      "type": "item",
+      "target": "travelersbackpack:villager",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.villager",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "warden",
+      "type": "item",
+      "target": "travelersbackpack:warden",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.warden",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "wither",
+      "type": "item",
+      "target": "travelersbackpack:wither",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.wither",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "wolf",
+      "type": "item",
+      "target": "travelersbackpack:wolf",
+      "description": "task.integrated_boogaloo.collection.pack_it_all.wolf",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 4000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

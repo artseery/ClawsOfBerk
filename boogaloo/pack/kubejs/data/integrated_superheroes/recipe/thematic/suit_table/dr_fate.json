@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_fate"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "witchery:soul_of_the_world"
+    },
+    {
+      "item": "witchery:seer_stone"
+    },
+    {
+      "item": "pastel:moonstone_core"
+    },
+    {
+      "item": "pastel:pure_gold"
+    },
+    {
+      "item": "pastel:pure_gold"
+    },
+    {
+      "item": "witchery:golden_ritual_chalk"
+    },
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "marvellegacy:cloth_blue"
+    },
+    {
+      "item": "marvellegacy:cloth_yellow"
+    }
+  ],
+  "results": {
+    "id": "thematic:dr_fate"
+  }
+}

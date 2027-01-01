@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_polytra.title",
+  "description": "task.integrated_boogaloo.potato_polytra.description",
+  "showcase": [
+    "@recipe:reimaginingpotatoes:poisonous_polytra"
+  ],
+  "icon": "reimaginingpotatoes:poisonous_polytra",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 9,
+  "position": {
+    "x": 4,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "reimaginingpotatoes:poisonous_polytra",
+      "description": "task.integrated_boogaloo.potato_polytra.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

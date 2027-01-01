@@ -1,0 +1,372 @@
+{
+  "habit": {
+    "active": "DAY"
+  },
+  "senses": {
+    "sightRadius": 20.0,
+    "viewCone": [
+      40.0,
+      140.0
+    ],
+    "nightVision": false,
+    "hearingSkill": 1.3
+  },
+  "movement": {
+    "GROUND": 1.0,
+    "AIR": 1.1,
+    "WATER": 20.0,
+    "CLIMB": null,
+    "styles": {
+      "close": 0.8,
+      "arc": 1.0,
+      "flank": 0.6,
+      "withdraw": 1.4,
+      "cover": 1.2,
+      "creep": 0.8,
+      "freeze": 1.3,
+      "hold": 0.5
+    }
+  },
+  "social": {
+    "trackerCapacity": 16,
+    "forgetTicks": 900,
+    "territoryRadius": 6.0,
+    "territorial": false
+  },
+  "traits": {
+    "aggression": [
+      0.05,
+      0.3
+    ],
+    "bravery": [
+      0.05,
+      0.3
+    ],
+    "dominance": [
+      0.02,
+      0.2
+    ],
+    "energy": [
+      0.75,
+      1.0
+    ],
+    "nervousness": [
+      0.6,
+      0.95
+    ],
+    "sympathy": [
+      0.5,
+      0.9
+    ]
+  },
+  "drives": {
+    "weights": {
+      "wander": 1.1,
+      "prey": 0.5,
+      "threat": 1.5,
+      "rival": 0.2,
+      "enmity": 0.3,
+      "space": 0.5,
+      "pack": 1.6,
+      "friend": 1.2,
+      "play": 1.1,
+      "forage": 1.8,
+      "beg": 1.7,
+      "loaf": 1.5,
+      "explore": 1.2,
+      "rest": 0.7,
+      "noise": 1.2
+    },
+    "smoothing": {
+      "threat": {
+        "rise": 0.95,
+        "decay": 0.004
+      },
+      "forage": {
+        "rise": 0.5,
+        "decay": 0.003
+      },
+      "beg": {
+        "rise": 0.5,
+        "decay": 0.003
+      }
+    }
+  },
+  "relations": [
+    {
+      "targets": "#fauna:same_species",
+      "type": "PACK",
+      "intensity": 0.95
+    },
+    {
+      "targets": "minecraft:player",
+      "type": "UNCOMFORTABLE",
+      "intensity": 0.12
+    },
+    {
+      "targets": "#minecraft:skeletons",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:zombie",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:zombie_villager",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:husk",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:drowned",
+      "type": "AFRAID",
+      "intensity": 0.55
+    },
+    {
+      "targets": "minecraft:creeper",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:spider",
+      "type": "AFRAID",
+      "intensity": 0.5
+    },
+    {
+      "targets": "minecraft:cave_spider",
+      "type": "AFRAID",
+      "intensity": 0.45
+    },
+    {
+      "targets": "minecraft:enderman",
+      "type": "AFRAID",
+      "intensity": 0.5
+    },
+    {
+      "targets": "#minecraft:raiders",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:phantom",
+      "type": "AFRAID",
+      "intensity": 0.55
+    },
+    {
+      "targets": "minecraft:iron_golem",
+      "type": "AFRAID",
+      "intensity": 0.4
+    },
+    {
+      "targets": "minecraft:warden",
+      "type": "AFRAID",
+      "intensity": 0.9
+    },
+    {
+      "targets": "minecraft:slime",
+      "type": "AFRAID",
+      "intensity": 0.3
+    },
+    {
+      "targets": "minecraft:chicken",
+      "type": "EATS",
+      "intensity": 0.8
+    },
+    {
+      "targets": "minecraft:rabbit",
+      "type": "EATS",
+      "intensity": 0.7
+    },
+    {
+      "targets": "minecraft:sheep",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "minecraft:pig",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "minecraft:silverfish",
+      "type": "EATS",
+      "intensity": 0.4
+    },
+    {
+      "targets": "minecraft:frog",
+      "type": "EATS",
+      "intensity": 0.35
+    },
+    {
+      "targets": "minecraft:cow",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "#bookofdragons:dragon_prey",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "minecraft:wolf",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "minecraft:polar_bear",
+      "type": "AFRAID",
+      "intensity": 0.65
+    },
+    {
+      "targets": "minecraft:cat",
+      "type": "AFRAID",
+      "intensity": 0.45
+    },
+    {
+      "targets": "minecraft:ocelot",
+      "type": "AFRAID",
+      "intensity": 0.45
+    },
+    {
+      "targets": "minecraft:fox",
+      "type": "AFRAID",
+      "intensity": 0.45
+    },
+    {
+      "targets": "minecraft:villager",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "minecraft:bee",
+      "type": "UNCOMFORTABLE",
+      "intensity": 0.25
+    },
+    {
+      "targets": "minecraft:parrot",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "bookofdragons:nightfury",
+      "type": "AFRAID",
+      "intensity": 0.5
+    },
+    {
+      "targets": "bookofdragons:deadlynadder",
+      "type": "UNCOMFORTABLE",
+      "intensity": 0.3
+    },
+    {
+      "targets": "bookofdragons:gronckle",
+      "type": "PLAYS_WITH",
+      "intensity": 0.25
+    },
+    {
+      "targets": "bookofdragons:hideous_zippleback",
+      "type": "UNCOMFORTABLE",
+      "intensity": 0.35
+    },
+    {
+      "targets": "bookofdragons:monstrousnightmare",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "bookofdragons:skrill",
+      "type": "AFRAID",
+      "intensity": 0.6
+    },
+    {
+      "targets": "bookofdragons:whispering_death",
+      "type": "AFRAID",
+      "intensity": 0.65
+    },
+    {
+      "targets": "bookofdragons:terrible_terror",
+      "type": "PLAYS_WITH",
+      "intensity": 0.35
+    },
+    {
+      "targets": "bookofdragons:speed_stinger",
+      "type": "AFRAID",
+      "intensity": 0.55
+    },
+    {
+      "targets": "#bookofdragons:aquatic",
+      "type": "IGNORES",
+      "intensity": 0.0
+    },
+    {
+      "targets": "#bookofdragons:toys",
+      "type": "PLAYS_WITH",
+      "intensity": 0.35
+    },
+    {
+      "targets": "#integrated_boogaloo:hoard_dragons",
+      "type": "AFRAID",
+      "intensity": 0.9
+    }
+  ],
+  "taming": {
+    "matrix": {
+      "act:groom": "LIKES",
+      "act:live_prey": "LIKES"
+    },
+    "stages": [
+      {
+        "check": "TOUCH"
+      },
+      {
+        "check": "FOLLOW"
+      },
+      {
+        "check": "MEAL"
+      },
+      {
+        "check": "HUNT"
+      },
+      {
+        "check": "REST"
+      },
+      {
+        "check": "WALK"
+      },
+      {
+        "check": "HUNT_TOGETHER"
+      }
+    ]
+  },
+  "identity": {
+    "class": "MYSTERY",
+    "attack_id": "bookofdragons:flaming_drool",
+    "melee": [
+      "bookofdragons:hobgobbler_bite"
+    ],
+    "meal_health": 10,
+    "favorite_food": [
+      "minecraft:cooked_chicken"
+    ],
+    "special_food": [
+      "minecraft:cod"
+    ],
+    "disliked_food": [
+      "minecraft:pufferfish"
+    ]
+  },
+  "body": {
+    "weight": "FEATHER",
+    "plan": "HUMMINGBIRD",
+    "immune": {
+      "fire": true,
+      "lava": false,
+      "spikes": true
+    }
+  }
+}

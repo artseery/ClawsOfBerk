@@ -1,0 +1,29 @@
+{
+    "forEntity": "wan_ancient_beasts:raider",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.knockback_resistance": 0.4
+    },
+    "traits": [
+        {
+            "type": "abilityWanAncientBeastsMelee",
+            "slot": 1,
+            "move": "raider_bite",
+            "cooldown": 20
+        },
+        {
+            "type": "abilityWanAncientBeastsMelee",
+            "slot": 2,
+            "move": "raider_headbutt",
+            "cooldown": 30
+        },
+        {
+            "type": "abilityWanAncientBeastsRaiderRoar",
+            "slot": 3,
+            "cooldown": 200,
+            "horn": "fearsome"
+        }
+    ]
+}

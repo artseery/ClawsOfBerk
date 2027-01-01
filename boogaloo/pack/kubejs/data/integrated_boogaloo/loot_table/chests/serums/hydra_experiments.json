@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "integrated_superheroes:syringe_super_soldier_steve_rogers",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_superheroes:syringe_chaos_magic_wanda_maximoff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_superheroes:syringe_super_speed_pietro_maximoff",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

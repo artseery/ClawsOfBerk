@@ -1,0 +1,37 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.1,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Chrome Delivery\", \"color\": \"aqua\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:boneupgrades_sandevistan"
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:brainupgrades_berserk"
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:armupgrades_mantisblade_titanium"
+        }
+      ]
+    },
+    {
+      "type": "lucky:item",
+      "item": "createcybernetics:neuropozyne_autoinjector",
+      "count": 3
+    }
+  ]
+}

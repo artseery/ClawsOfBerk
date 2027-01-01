@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "X": {
+      "tag": "createcybernetics:data_shards"
+    }
+  },
+  "pattern": [
+    "     ",
+    "  X  ",
+    " SCS ",
+    "  T  ",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:data_shard_shared_navigation"
+  }
+}

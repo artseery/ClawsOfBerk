@@ -1,0 +1,70 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:data_center",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:data_center"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:lab",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:lab"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:netrunner_hideout_surface",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:netrunner_hideout_surface"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:netrunner_hideout_underground",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "bury",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:netrunner_hideout_underground"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:ripper_clinic",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:ripper_clinic"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "createcybernetics:tattooist_hut",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "createcybernetics:tattooist_hut"
+			}
+		}
+	]
+}

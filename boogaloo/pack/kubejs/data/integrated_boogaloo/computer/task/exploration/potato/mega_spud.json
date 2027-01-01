@@ -1,0 +1,76 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_mega_spud.title",
+  "description": "task.integrated_boogaloo.potato_mega_spud.description",
+  "showcase": [
+    "@entity:reimaginingpotatoes:mega_spud"
+  ],
+  "icon_entity": "reimaginingpotatoes:mega_spud",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 11,
+  "position": {
+    "x": 1,
+    "y": 2
+  },
+  "shape": "octagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "stat",
+      "target": "reimaginingpotatoes:mega_spud",
+      "stat_type": "entity_killed",
+      "description": "task.integrated_boogaloo.potato_mega_spud.goal",
+      "count": 1
+    },
+    {
+      "id": "staff",
+      "type": "item",
+      "target": "reimaginingpotatoes:potato_staff",
+      "description": "task.integrated_boogaloo.potato_mega_spud.staff",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

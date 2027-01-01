@@ -1,0 +1,24 @@
+{
+  "parent": "pastel:midgame/collect_azurite",
+  "display": {
+    "icon": {
+      "id": "pastel:azure_dike_ring"
+    },
+    "title": {
+      "translate": "advancements.pastel.get_azure_dike_charge.title"
+    },
+    "description": {
+      "translate": "advancements.pastel.get_azure_dike_charge.description"
+    }
+  },
+  "criteria": {
+    "max_azure_dike_charge": {
+      "trigger": "pastel:azure_dike_charge_change",
+      "conditions": {
+        "charges": {
+          "min": 1
+        }
+      }
+    }
+  }
+}

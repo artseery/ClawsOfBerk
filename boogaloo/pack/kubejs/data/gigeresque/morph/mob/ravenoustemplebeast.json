@@ -1,0 +1,62 @@
+{
+    "forEntity": "gigeresque:ravenoustemplebeast",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.attack_damage": 9.0
+    },
+    "variantNbtStrip": [
+        "listener",
+        "growth",
+        "wakingup",
+        "isHissing",
+        "isExecuting",
+        "isHeadBite",
+        "is_birthed",
+        "carry_damage",
+        "crawling",
+        "searching",
+        "isStasis",
+        "statisTicks"
+    ],
+    "traits": [
+        {
+            "type": "traitXenomorph",
+            "acidDiameter": 3
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "traitDamageTypeImmunity",
+            "damageTypes": [
+                "gigeresque:acid"
+            ]
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "gigeresque:acid"
+            ]
+        },
+        {
+            "type": "abilityGigeresqueCharge",
+            "slot": 1,
+            "cooldown": 160,
+            "windupTicks": 20,
+            "dashTicks": 20,
+            "speedMultiplier": 2.0,
+            "knockbackMultiplier": 3.0,
+            "stunTicks": 40
+        },
+        {
+            "type": "abilityGigeresqueStrike",
+            "slot": 2,
+            "cooldown": 40,
+            "reach": 3.5,
+            "anim": "select",
+            "damageMultiplier": 4.44,
+            "knockback": 1.0
+        }
+    ]
+}

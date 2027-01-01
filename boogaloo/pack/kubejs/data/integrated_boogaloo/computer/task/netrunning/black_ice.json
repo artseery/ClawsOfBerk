@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_black_ice.title",
+  "description": "task.integrated_boogaloo.netrunning_black_ice.description",
+  "icon": "createcybernetics:macroprogram_banhammer",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 8,
+  "position": {
+    "x": 5,
+    "y": 1
+  },
+  "availability": "automatic",
+  "shape": "pentagon",
+  "requires": [
+    "integrated_boogaloo:netrunning/core"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:netrunning/black_ice",
+      "description": "task.integrated_boogaloo.netrunning_black_ice.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 4
+    },
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,30 @@
+{
+    "forEntity": "antarchy:wasp",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "resetVerticalVelocity": true,
+            "velocityAdded": 0.4,
+            "flapLimit": 6,
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityMobEffectAttack",
+            "effectId": "minecraft:poison",
+            "duration": 100,
+            "amplifier": 0
+        }
+    ]
+}

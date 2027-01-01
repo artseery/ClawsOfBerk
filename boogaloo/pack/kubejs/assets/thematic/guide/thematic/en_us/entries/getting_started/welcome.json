@@ -1,0 +1,40 @@
+{
+  "name": "Welcome",
+  "category": "thematic:getting_started",
+  "icon": "thematic:steve",
+  "sort": 0,
+  "priority": 10,
+  "pages": [
+    "This guide is about **suits**. Wear one and it gives you a hero's stats and abilities.\n\nEvery suit has a page here with its abilities and stats.",
+    {
+      "type": "text",
+      "title": "Getting a Suit",
+      "text": "Most suits are made at the **Suit Table** from a plain armor piece and the suit's parts.\n\nSome, like every Batman suit, are crafted piece by piece on a normal crafting table.\n\n[Making Suits](getting_started/suit_bench) covers both.",
+      "icon": "marvel:suit_table"
+    },
+    {
+      "type": "text",
+      "title": "Wearing a Suit",
+      "text": "A suit is four pieces: helmet, chestplate, leggings and boots. Its abilities only work with the whole set on.\n\nCostumes are made from cloth. They give the look and nothing else.",
+      "figure": "thematic:batman"
+    },
+    {
+      "type": "text",
+      "title": "Pick a Suit",
+      "text": "Not sure what to aim for? Open the [Suits](thematic:suit) index. Each suit's page shows it in 3D, with its abilities and stats.\n\n[Browsing Suits](getting_started/browsing_suits) explains everything on those pages.",
+      "figure": "thematic:superman"
+    },
+    {
+      "type": "text",
+      "title": "Your Powers",
+      "text": "Suit abilities use the same keys as every other hero power: **R, G, V, C, X**, then **Alt+F, Alt+G, Alt+V, Alt+C, Alt+X**, then **Mouse 4** and **Mouse 5**.\n\nThe ability list in the bottom right shows what is on each key. [Making Suits](getting_started/suit_bench) has the full layout.",
+      "icon": "minecraft:blaze_powder"
+    },
+    {
+      "type": "text",
+      "title": "Using This Guide",
+      "text": "[{#AA00AA}Purple text](tip:Like this.){/} explains more when you hover it.\n\n{#5555FF}Blue text{/} and item icons are links.\n\nStart typing anywhere (or press **/**) to search the whole book.\n\nThe **star** in the top corner bookmarks a page; right-click a bookmark to remove it.\n\n**Backspace** goes back a page.",
+      "icon": "thematic:guide_book"
+    }
+  ]
+}

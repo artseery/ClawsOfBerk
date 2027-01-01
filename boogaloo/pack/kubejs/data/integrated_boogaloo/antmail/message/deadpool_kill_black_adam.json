@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Contractually undefeated",
+  "body": "You BEAT Black Adam?? You know Dwayne Johnson reportedly has it in his contracts that he can't lose fights, right? They count the punches on set. Legally speaking that fight didn't happen, and his lawyers are on the way to your base right now with a stopwatch and a highlight reel.\n\nKeep the bug thing he dropped. It hums. Stuff that hums always leads somewhere spooky, I learned that from Scooby Doo and also from a bad night in Tijuana",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/kill_black_adam",
+    "delay_minutes": 6
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Permission to come aboard",
+  "body": "For about forty years Aquaman was the official punchline of superheroes, his power was \"talks to fish\" and the Super Friends cartoon made sure every kid in America knew it. Then they cast Jason Momoa, he took his shirt off ONE time, and the entire planet went oh, okay, we were wrong about the fish guy.\n\nCongrats, you can ask dolphins for favors now. I'm on a dolphin no contact list. There was an incident at SeaWorld and if you check the footage the dolphin started it",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_atlantean",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

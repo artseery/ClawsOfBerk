@@ -1,0 +1,33 @@
+{
+  "forEntity": "opposing_force:motif",
+  "tickMode": "client_strict",
+  "traits": [
+    {
+      "type": "traitHostile"
+    },
+    {
+      "type": "traitStepHeight",
+      "amount": 1.0
+    },
+    {
+      "type": "abilityShootProjectile",
+      "projectileEntityId": "opposing_force:mudball",
+      "velocity": 1.1,
+      "inaccuracy": 1.5,
+      "soundEventId": "minecraft:block.mud.place",
+      "cooldown": 30,
+      "slot": 1,
+      "nativeAnimationState": 1,
+      "nativeAnimationTicks": 30
+    },
+    {
+      "type": "abilityMeleeSweep",
+      "range": 3.0,
+      "damage": 20.0,
+      "arcDegrees": 110.0,
+      "cooldown": 40,
+      "soundEventId": "minecraft:block.mud.break",
+      "slot": 2
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "morph_ability_damage_from_ability_damage",
+      "note": "Morph Ability Damage matches the piece's Serum Ability Damage",
+      "select": { "kind": "armor" },
+      "change": { "attribute": "morph:ability_damage", "op": "depends_on", "from": "integrated_superheroes:ability_damage", "value": 1 }
+    }
+  ]
+}

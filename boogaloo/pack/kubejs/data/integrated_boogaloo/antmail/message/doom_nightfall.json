@@ -1,0 +1,17 @@
+{
+  "sender": "doom@antmail.com",
+  "sender_display": "Victor von Doom",
+  "sender_avatar_entity": "thematic:villain_doom",
+  "subject": "Nightfall",
+  "body": "Doom has your answer. It changes nothing.\n\nDoom arrives at nightfall. Stand somewhere with a view.",
+  "wallpaper": {
+    "id": "integrated_boogaloo:doom",
+    "force": true
+  },
+  "takeover": "integrated_boogaloo:doom_annexed",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:doom/answered",
+    "delay_seconds": 10
+  }
+}

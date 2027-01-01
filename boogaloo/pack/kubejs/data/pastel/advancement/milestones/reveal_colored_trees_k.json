@@ -1,0 +1,39 @@
+{
+    "criteria":  {
+                     "crafted_colored_sapling":  {
+                                                     "trigger":  "databank:has_advancement",
+                                                     "conditions":  {
+                                                                        "advancement":  "pastel:craft_colored_sapling"
+                                                                    }
+                                                 },
+                     "built_advanced_pedestal_structure":  {
+                                                               "trigger":  "databank:has_advancement",
+                                                               "conditions":  {
+                                                                                  "advancement":  "pastel:midgame/build_advanced_pedestal_structure"
+                                                                              }
+                                                           },
+                     "has_black":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "pastel:black_pigment",
+                                                                                          "pastel:black_sapling"
+                                                                                      ]
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "requirements":  [
+                         [
+                             "crafted_colored_sapling",
+                             "has_black"
+                         ],
+                         [
+                             "built_advanced_pedestal_structure",
+                             "has_black"
+                         ]
+                     ]
+}

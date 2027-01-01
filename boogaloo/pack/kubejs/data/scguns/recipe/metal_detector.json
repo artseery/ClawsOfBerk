@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "scguns:copper_disc"
+    },
+    "Q": {
+      "item": "scguns:anthralite_ingot"
+    },
+    "R": {
+      "item": "scguns:lightning_battery"
+    },
+    "X": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "QR ",
+    "XQ ",
+    "  #"
+  ],
+  "result": {
+    "id": "scguns:metal_detector"
+  }
+}

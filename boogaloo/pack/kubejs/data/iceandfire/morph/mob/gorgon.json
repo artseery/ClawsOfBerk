@@ -1,0 +1,26 @@
+{
+    "forEntity": "iceandfire:gorgon",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "abilityIceAndFireGorgonPetrify",
+            "nativeClassName": "com.iafenvoy.iceandfire.entity.GorgonEntity",
+            "animationFieldName": "ANIMATION_SCARE",
+            "lineAttack": true,
+            "range": 10.0,
+            "radius": 1.6,
+            "damage": 20.0,
+            "effectId": "minecraft:slowness",
+            "effectDuration": 160,
+            "effectAmplifier": 3,
+            "cooldown": 200,
+            "soundEventId": "iceandfire:gorgon_petrify",
+            "slot": 1
+        }
+    ]
+}

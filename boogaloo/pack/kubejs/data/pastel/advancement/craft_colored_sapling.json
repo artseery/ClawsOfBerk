@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "pastel:orange_sapling"
+    },
+    "title": {
+      "translate": "advancements.pastel.craft_colored_sapling.title"
+    },
+    "description": {
+      "translate": "advancements.pastel.craft_colored_sapling.description"
+    }
+  },
+  "parent": "pastel:collect_vegetal",
+  "criteria": {
+    "craft": {
+      "trigger": "pastel:crafted_with_pedestal",
+      "conditions": {
+        "item": {
+          "items": "#pastel:colored_saplings"
+        }
+      }
+    },
+    "has_pigment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#pastel:pigments"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "craft",
+      "has_pigment"
+    ]
+  ]
+}

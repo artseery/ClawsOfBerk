@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "pastel_bedrock_shield",
+      "select": {
+        "items": [
+          "pastel:bedrock_shield"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5,
+          "slot": "offhand"
+        },
+        {
+          "attribute": "minecraft:generic.max_absorption",
+          "op": "add",
+          "value": 4,
+          "slot": "offhand"
+        }
+      ]
+    },
+    {
+      "id": "marvel_vibranium_shield",
+      "select": {
+        "items": [
+          "marvel:vibranium_shield"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.25,
+          "slot": "offhand"
+        },
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.5,
+          "slot": "offhand"
+        }
+      ]
+    },
+    {
+      "id": "marvel_proto_adamantium_shield",
+      "select": {
+        "items": [
+          "marvel:proto_adamantium_shield"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.max_absorption",
+        "op": "add",
+        "value": 6,
+        "slot": "offhand"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "An empty chair",
+  "body": "That scarab hums whenever I hold it near the map table. Always the same spot, deep under some lush caves. Craig went and had a look and says there's a huge stone hall down there with statues all round and a big empty chair in the middle.\n\nI don't know who it's waiting for. Maybe you! @archive:integrated_boogaloo:survey_rock_of_eternity\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "integrated_boogaloo:heroes/black_adam_scarab"
+  },
+  "conditions": {
+    "dimension": "minecraft:overworld"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "explorer_map": "thematic:rock",
+        "dimension": "minecraft:overworld",
+        "name": "item.integrated_boogaloo.rock_of_eternity_map"
+      }
+    ]
+  }
+}

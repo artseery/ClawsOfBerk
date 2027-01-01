@@ -1,0 +1,73 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Congratulations! Please don't lick it.\", \"color\": \"yellow\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Uranium Jackpot!\", \"color\": \"green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "antarchy:uranium_block"
+            },
+            "Time": 1,
+            "DropItem": true
+          },
+          "pos": [
+            "{blockX}",
+            "{blockY}+18",
+            "{blockZ}"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "alexscaves:block_of_uranium"
+            },
+            "Time": 1,
+            "DropItem": true
+          },
+          "pos": [
+            "{blockX}",
+            "{blockY}+18",
+            "{blockZ}"
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "alexscaves:irradiated",
+        "amplifier": 0,
+        "duration": 400
+      }
+    },
+    {
+      "type": "lucky:particle",
+      "particle": {
+        "type": "minecraft:happy_villager"
+      },
+      "count": 60
+    }
+  ]
+}

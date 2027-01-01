@@ -1,0 +1,46 @@
+{
+    "forEntity": "opposing_force:tarantula",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 0.8,
+        "minecraft:player.entity_interaction_range": 5.0,
+        "minecraft:player.block_interaction_range": 5.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 5.0,
+            "damage": 50.0,
+            "arcDegrees": 160.0,
+            "cooldown": 50,
+            "soundEventId": "minecraft:entity.spider.ambient",
+            "slot": 1,
+            "nativeAnimationState": 1,
+            "nativeAnimationTicks": 20
+        },
+        {
+            "type": "abilityJumpSlam",
+            "jumpVelocityUp": 0.9,
+            "jumpVelocityForward": 0.5,
+            "slamRadius": 4.0,
+            "slamDamage": 38.0,
+            "slamKnockback": 1.2,
+            "landSoundEventId": "minecraft:entity.ravager.stunned",
+            "cooldown": 120,
+            "slot": 2,
+            "nativeAnimationState": 2,
+            "nativeAnimationTicks": 40
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "forEntity": "scguns:trauma_unit",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityGrapple",
+            "range": 10.0,
+            "damage": 20.0,
+            "pullDurationTicks": 15,
+            "cooldown": 120,
+            "soundEventId": "minecraft:entity.fishing_bobber.throw",
+            "slot": 1
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 16.0,
+            "arcDegrees": 90.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.iron_golem.attack",
+            "slot": 2
+        }
+    ]
+}

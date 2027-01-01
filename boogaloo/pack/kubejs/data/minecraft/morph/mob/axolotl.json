@@ -1,0 +1,23 @@
+{
+    "forEntity": "minecraft:axolotl",
+    "traits": [
+        {
+            "type": "traitMoistSkin"
+        },
+        {
+            "swimMultiplier": 4.0,
+            "landMultiplier": 0.1,
+            "type": "traitSwimmer"
+        },
+        {
+            "type": "traitWaterBreather"
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.5,
+            "targets": [
+                "#minecraft:aquatic"
+            ]
+        }
+    ]
+}

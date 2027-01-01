@@ -1,0 +1,81 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "createcybernetics:neuropozyne_autoinjector",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:basecyberware_cybereyes",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:basecyberware_rightarm",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:basecyberware_leftarm",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:basecyberware_rightleg",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:basecyberware_leftleg",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:heartupgrades_cyberheart",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:armupgrades_claws",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:armupgrades_mantisblade_titanium",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:legupgrades_jumpboost",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:skinupgrades_subdermalarmor",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:boneupgrades_bonelacing",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "createcybernetics:boneupgrades_sandevistan",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

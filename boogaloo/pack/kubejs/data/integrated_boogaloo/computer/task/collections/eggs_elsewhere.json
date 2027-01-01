@@ -1,0 +1,133 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.eggs_elsewhere.title",
+  "description": "task.integrated_boogaloo.collection.eggs_elsewhere.description",
+  "icon": "infinity:chaos_creeper_spawn_egg",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 406,
+  "position": {
+    "x": 6,
+    "y": 4
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "ant_spawn_egg",
+      "type": "item",
+      "target": "infinity:ant_spawn_egg",
+      "description": "item.infinity.ant_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bishop_spawn_egg",
+      "type": "item",
+      "target": "infinity:bishop_spawn_egg",
+      "description": "item.infinity.bishop_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chaos_creeper_spawn_egg",
+      "type": "item",
+      "target": "infinity:chaos_creeper_spawn_egg",
+      "description": "item.infinity.chaos_creeper_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chaos_pawn_spawn_egg",
+      "type": "item",
+      "target": "infinity:chaos_pawn_spawn_egg",
+      "description": "item.infinity.chaos_pawn_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chaos_skeleton_spawn_egg",
+      "type": "item",
+      "target": "infinity:chaos_skeleton_spawn_egg",
+      "description": "item.infinity.chaos_skeleton_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chaos_slime_spawn_egg",
+      "type": "item",
+      "target": "infinity:chaos_slime_spawn_egg",
+      "description": "item.infinity.chaos_slime_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "eraser_spawn_egg",
+      "type": "item",
+      "target": "pastel:eraser_spawn_egg",
+      "description": "item.pastel.eraser_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "lizard_spawn_egg",
+      "type": "item",
+      "target": "pastel:lizard_spawn_egg",
+      "description": "item.pastel.lizard_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "preservation_turret_spawn_egg",
+      "type": "item",
+      "target": "pastel:preservation_turret_spawn_egg",
+      "description": "item.pastel.preservation_turret_spawn_egg",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 2500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "render_mob_from_spawn_egg": false
+}

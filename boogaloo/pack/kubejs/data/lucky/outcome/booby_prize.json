@@ -1,0 +1,47 @@
+{
+  "type": "lucky:random",
+  "luck": -1,
+  "chance": 1.4,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "minecraft:stick",
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poppy",
+      "components": {
+        "minecraft:custom_name": "{'text':'Romantic Rose','color':'dark_red','italic':false}"
+      },
+      "weight": 1
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:clock",
+          "components": {
+            "minecraft:custom_name": "{'text':'You're wasting your time'}"
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:tropical_fish",
+          "components": {
+            "minecraft:custom_name": "{'text':'I'm funny'}"
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:pufferfish",
+          "components": {
+            "minecraft:custom_name": "{'text':'Oooooh!'}"
+          }
+        }
+      ],
+      "weight": 1
+    }
+  ]
+}

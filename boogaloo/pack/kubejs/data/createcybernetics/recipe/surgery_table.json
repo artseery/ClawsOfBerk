@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "B": {
+      "item": "minecraft:white_bed"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "T": {
+      "item": "minecraft:iron_ingot"
+    },
+    "I": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "G": {
+      "item": "oritech:silicon_wafer"
+    }
+  },
+  "pattern": [
+    "     ",
+    "II   ",
+    "IGBSI",
+    "TIRIT",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:surgery_table"
+  }
+}

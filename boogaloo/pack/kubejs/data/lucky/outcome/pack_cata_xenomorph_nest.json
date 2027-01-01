@@ -1,0 +1,122 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"You hear something skittering in the walls\", \"color\": \"green\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Xenomorph Nest\", \"color\": \"dark_green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fill ~-4 ~-1 ~-4 ~4 ~-1 ~4 gigeresque:nest_resin_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fill ~-4 ~ ~-4 ~4 ~3 ~4 gigeresque:resinous_alien_block outline"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fill ~-3 ~ ~-3 ~3 ~2 ~3 minecraft:air"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/fill ~4 ~ ~-1 ~4 ~1 ~1 minecraft:air"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/setblock ~-2 ~2 ~-2 gigeresque:nest_resin_web"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/setblock ~2 ~2 ~2 gigeresque:nest_resin_web"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "gigeresque:egg",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}-2",
+        "{blockPosY}",
+        "{blockPosZ}-2"
+      ]
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "gigeresque:egg",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}+2",
+        "{blockPosY}",
+        "{blockPosZ}-2"
+      ]
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "gigeresque:egg",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}-2",
+        "{blockPosY}",
+        "{blockPosZ}+2"
+      ]
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:darkness",
+        "amplifier": 0,
+        "duration": 160
+      }
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "gigeresque:alien",
+          "reinit": true,
+          "pos": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}-3"
+          ],
+          "delay": 200,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "gigeresque:stalker",
+          "reinit": true,
+          "pos": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}-3"
+          ],
+          "delay": 200,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "gigeresque:neomorph",
+          "reinit": true,
+          "pos": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}-3"
+          ],
+          "delay": 200,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

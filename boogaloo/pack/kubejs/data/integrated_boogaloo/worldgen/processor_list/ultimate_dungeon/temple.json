@@ -1,0 +1,130 @@
+{
+  "processors": [
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:nyxite_bricks",
+      "output_block": "gigeresque:rough_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_nyxite",
+      "output_block": "gigeresque:organic_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:nyxite",
+      "output_block": "gigeresque:sinous_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:pale_nyxite",
+      "output_block": "gigeresque:ribbed_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:nyxite_pillar",
+      "output_block": "gigeresque:smooth_alien_pillar",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:chiseled_nyxite",
+      "output_block": "gigeresque:ribbed_alien_pillar",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:potent_nyxite",
+      "output_block": "gigeresque:sinous_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_nyxite_stairs",
+      "output_block": "gigeresque:organic_alien_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_nyxite_slab",
+      "output_block": "gigeresque:organic_alien_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_nyxite_wall",
+      "output_block": "gigeresque:organic_alien_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:nyxite_brick_stairs",
+      "output_block": "gigeresque:rough_alien_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:nyxite_brick_wall",
+      "output_block": "gigeresque:rough_alien_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:typhonite_bricks",
+      "output_block": "gigeresque:resinous_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_typhonite",
+      "output_block": "gigeresque:resinous_alien_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:typhonite_brick_slab",
+      "output_block": "gigeresque:resinous_alien_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:typhonite_brick_wall",
+      "output_block": "gigeresque:resinous_alien_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:polished_typhonite_stairs",
+      "output_block": "gigeresque:resinous_alien_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:typhonite_pillar",
+      "output_block": "gigeresque:resinous_alien_pillar",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "antarchy:chiseled_typhonite",
+      "output_block": "gigeresque:resinous_alien_pillar",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:purple_glazed_terracotta",
+      "output_block": "minecraft:black_glazed_terracotta",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:purple_candle",
+      "output_block": "minecraft:black_candle",
+      "probability": 1.0
+    }
+  ]
+}

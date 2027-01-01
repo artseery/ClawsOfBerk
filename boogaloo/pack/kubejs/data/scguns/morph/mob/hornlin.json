@@ -1,0 +1,32 @@
+{
+    "forEntity": "scguns:hornlin",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "scguns:brass_bolt",
+            "velocity": 1.7,
+            "inaccuracy": 1.0,
+            "cooldown": 10,
+            "soundEventId": "scguns:item.greaser_smg.fire",
+            "slot": 1
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 20.0,
+            "arcDegrees": 90.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.piglin_brute.angry",
+            "slot": 2
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.25,
+            "heldItemNamespace": "scguns"
+        }
+    ]
+}

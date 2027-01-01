@@ -1,0 +1,35 @@
+{
+  "name": "computer.integrated_boogaloo.product.gear.biofuel_buckets.name",
+  "description": "computer.integrated_boogaloo.product.gear.biofuel_buckets.description",
+  "category": "gear",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 120
+    }
+  ],
+  "thumbnail": {
+    "item": "oritech:still_biofuel_bucket"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:engineering/fuel_up",
+    "integrated_boogaloo:engineering/refinery"
+  ],
+  "unlock_mode": "any",
+  "hidden_until_unlocked": false,
+  "notify_on_unlock": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 4,
+    "player_limit_reset": "minecraft_day"
+  },
+  "rewards": [
+    {
+      "item": "oritech:still_biofuel_bucket",
+      "count": 4
+    }
+  ]
+}

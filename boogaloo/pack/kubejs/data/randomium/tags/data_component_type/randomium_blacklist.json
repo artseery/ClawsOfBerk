@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "refinedstorage:storage_reference", "required": false},
+    {"id": "refinedstorage:storage_reference_to_be_transferred", "required": false},
+    {"id": "pastel:item_storage", "required": false},
+    {"id": "pastel:extended_bundle", "required": false},
+    {"id": "pastel:stored_experience", "required": false},
+    {"id": "pastel:ink_storage", "required": false},
+    {"id": "tempad:wallet_contents", "required": false},
+    {"id": "tempad:chronon_content", "required": false},
+    {"id": "tempad:chronon_content_tempad", "required": false},
+    {"id": "tempad:chronon_content_time_twister", "required": false},
+    {"id": "createcybernetics:potion_autoinjector_contents", "required": false},
+    {"id": "witchery:cage_entity_data", "required": false},
+    {"id": "witchery:captured_entity", "required": false},
+    {"id": "marvel:item_stack", "required": false},
+    {"id": "inventorypets:chest_uuid", "required": false}
+  ]
+}

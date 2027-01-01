@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "DOOM???",
+  "body": "He got into MY inbox too!! He fixed my spelling and left a note saying \"Doom is disappointed\".\n\nDon't give him the Gauntlet. Actually he's going to come and get it either way, isn't he. Be careful mate!\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:doom_proposal",
+    "delay_minutes": 2
+  }
+}

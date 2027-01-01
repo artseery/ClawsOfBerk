@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:magnetic_caves"
+  ],
+  "spawners": {
+    "type": "opposing_force:dicer",
+    "weight": 60,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Before you go under",
+  "body": "You built a Cyberware Bench!! Brilliant. Quick thing before anyone cuts you open. Cyberarms, cyberlegs and cybereyes need power, and your body doesn't make any. Put the Metabolic Converter in the same surgery as the new part, or nobody will do the operation. It makes you hungry, so pack some corndogs.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 1,
+    "type": "task_complete",
+    "value": "integrated_boogaloo:cybernetics/bench"
+  },
+  "once": true
+}

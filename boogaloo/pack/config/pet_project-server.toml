@@ -1,0 +1,81 @@
+[power]
+	#Highest owner pet power that pets use
+	# Default: 10.0
+	# Range: 1.0 ~ 1024.0
+	cap = 10.0
+	#Pet power per armor point on armor with no rule
+	# Default: 0.02
+	# Range: 0.0 ~ 10.0
+	armorFactor = 0.0
+	#Pet power per toughness point on armor with no rule
+	# Default: 0.01
+	# Range: 0.0 ~ 10.0
+	toughnessFactor = 0.0
+
+[knockout]
+	#Pets are knocked out instead of dying
+	enabled = true
+	#How long a pet stays down, in ticks
+	# Default: 1200
+	# Range: 20 ~ 72000
+	durationTicks = 1200
+	#Health fraction a pet has when it goes down
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	startHealth = 0.1
+	#Health fraction a pet regenerates to while down
+	# Default: 0.5
+	# Range: 0.01 ~ 1.0
+	endHealth = 0.5
+	#Turn knockout off when Save Your Pets is loaded
+	disableWithSaveYourPets = true
+	#Turn knockout off when Redomesticate is loaded
+	disableWithRedomesticate = false
+	#Let owners damage their own pets
+	ownerFriendlyFire = false
+	#Walking into your own pet moves it behind you
+	swapPlaces = true
+	#Pets don't trample farmland
+	noFarmlandTrample = true
+	#Following pets near you come along when you change dimension
+	followThroughPortals = true
+	#Teleport-to-owner skips dangerous spots
+	safeTeleport = true
+
+[roster]
+	#Seconds before the same pet can be recalled again.
+	# Default: 60
+	# Range: 0 ~ 3600
+	recallCooldownSeconds = 60
+	#In-game days a dead pet stays on the roster.
+	# Default: 7
+	# Range: 0 ~ 3650
+	deadRecordDays = 7
+	#Tell the owner where and how a pet died.
+	deathNotes = true
+
+[modes]
+	#Sneak-use with an empty hand cycles movement mode, with a stick cycles combat mode.
+	sneakControls = true
+	#Blocks around the player the whistle reaches.
+	# Default: 32
+	# Range: 1 ~ 128
+	whistleRadius = 32
+	#Blocks around an Aggressive pet it looks for hostile mobs.
+	# Default: 16
+	# Range: 1 ~ 64
+	aggressiveRadius = 16
+	#Pets run from creepers that are about to explode.
+	avoidCreepers = true
+	#Extra goal class names that count as follow-owner goals, so Wander and Guard can pause them.
+	followGoalClasses = []
+	#Pets never target their owner's other pets.
+	protectOwnPets = true
+	#Pets never target other players' pets.
+	protectOtherPets = true
+	#Pets never target players on their owner's team.
+	protectTeammates = true
+	#Pets never target villagers.
+	protectVillagers = true
+	#Pets never target iron golems.
+	protectIronGolems = true

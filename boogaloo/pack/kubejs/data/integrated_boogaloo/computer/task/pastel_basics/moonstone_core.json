@@ -1,0 +1,45 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_moonstone_core.title",
+  "description": "task.integrated_boogaloo.pastel_moonstone_core.description",
+  "showcase": [
+    "@recipe:pastel:moonstone_core"
+  ],
+  "icon": "pastel:moonstone_core",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 26,
+  "position": {
+    "x": 6,
+    "y": 4
+  },
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/forgotten_city"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:lategame/collect_moonstone_core",
+      "description": "task.integrated_boogaloo.pastel_moonstone_core.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_imbrifer"
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "antarchy:uranium_ingot",
+      "count": 2
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_moonstone_core"
+    }
+  ],
+  "line_axis": "horizontal"
+}

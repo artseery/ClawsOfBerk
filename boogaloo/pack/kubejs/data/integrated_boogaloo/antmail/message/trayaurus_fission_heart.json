@@ -1,0 +1,18 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_display": "Dr. Trayaurus",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Please don't feed the ants",
+  "body": "You brought home a Brood Womb. I hope you washed it.\n\nSome of them have a Fission Heart inside. I worked out what it's for. An ant in Cavaryn will eat three Blocks of Uranium, and if you give it the heart after that it doesn't stay ant sized.\n\nI did the math twice. Then I hid under my desk.\n\nYour old friend,\nDr. T\n\n@archive:integrated_boogaloo:antarchy_antzilla",
+  "trigger": {
+    "type": "task_complete",
+    "value": "integrated_boogaloo:exploration/cavaryn/brood_womb",
+    "delay_minutes": 5
+  },
+  "conditions": {
+    "not_advancements": [
+      "antarchy:quiet_hive"
+    ]
+  },
+  "once": true
+}

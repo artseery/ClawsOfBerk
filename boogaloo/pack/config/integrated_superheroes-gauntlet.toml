@@ -1,0 +1,301 @@
+	[abilities.power]
+		overcharge = true
+		annihilationBeam = true
+		moonToss = true
+
+	[abilities.space]
+		spaceFold = true
+		dimensionalRift = true
+		singularity = true
+		banish = true
+
+	[abilities.reality]
+		transmute = true
+		gravityField = true
+		sizeShift = true
+		realityClipboard = true
+
+	[abilities.soul]
+		soulExchange = true
+		soulSever = true
+		reapRestore = true
+		soulSight = true
+
+	[abilities.time]
+		chronostasis = true
+		temporalDilation = true
+		timeField = true
+		timeSurge = true
+		rewind = true
+
+	[abilities.mind]
+		command = true
+		mindBeam = true
+		frenzy = true
+		mindLink = true
+
+	[abilities.snap]
+		infinityBeam = true
+		lifeHalvingSnap = true
+		restoreSnap = true
+		selectiveSnap = true
+
+	[cooldowns.power]
+		# Default: 400
+		# Range: 0 ~ 72000
+		overcharge = 400
+		# Default: 100
+		# Range: 0 ~ 72000
+		annihilationBeam = 100
+		# Default: 600
+		# Range: 0 ~ 72000
+		moonToss = 600
+
+	[cooldowns.space]
+		# Default: 100
+		# Range: 0 ~ 72000
+		spaceFold = 100
+		# Default: 0
+		# Range: 0 ~ 72000
+		dimensionalRift = 0
+		# Default: 600
+		# Range: 0 ~ 72000
+		singularity = 600
+		# Default: 400
+		# Range: 0 ~ 72000
+		banish = 400
+
+	[cooldowns.reality]
+		# Default: 20
+		# Range: 0 ~ 72000
+		transmute = 20
+		# Default: 200
+		# Range: 0 ~ 72000
+		gravityField = 200
+		# Default: 0
+		# Range: 0 ~ 72000
+		sizeShift = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		realityClipboard = 0
+
+	[cooldowns.soul]
+		# Default: 100
+		# Range: 0 ~ 72000
+		soulExchange = 100
+		# Default: 240
+		# Range: 0 ~ 72000
+		soulSever = 240
+		# Default: 200
+		# Range: 0 ~ 72000
+		reapRestore = 200
+		# Default: 200
+		# Range: 0 ~ 72000
+		soulSight = 200
+
+	[cooldowns.time]
+		# Default: 0
+		# Range: 0 ~ 72000
+		chronostasis = 0
+		# Default: 100
+		# Range: 0 ~ 72000
+		temporalDilation = 100
+		# Default: 600
+		# Range: 0 ~ 72000
+		timeField = 600
+		# Default: 600
+		# Range: 0 ~ 72000
+		timeSurge = 600
+		# Default: 900
+		# Range: 0 ~ 72000
+		rewind = 900
+
+	[cooldowns.mind]
+		# Default: 300
+		# Range: 0 ~ 72000
+		command = 300
+		# Default: 100
+		# Range: 0 ~ 72000
+		mindBeam = 100
+		# Default: 400
+		# Range: 0 ~ 72000
+		frenzy = 400
+		# Default: 400
+		# Range: 0 ~ 72000
+		mindLink = 400
+
+	[cooldowns.snap]
+		# Default: 200
+		# Range: 0 ~ 72000
+		infinityBeam = 200
+		# Default: 1200
+		# Range: 0 ~ 72000
+		lifeHalvingSnap = 1200
+		# Default: 1200
+		# Range: 0 ~ 72000
+		restoreSnap = 1200
+		# Default: 1200
+		# Range: 0 ~ 72000
+		selectiveSnap = 1200
+
+[general]
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	powerMultiplier = 1.0
+	infinityTier = true
+	terrainGriefing = true
+	worldWideEffects = true
+	# Default: 1024
+	# Range: 16 ~ 65536
+	blockEditsPerTick = 1024
+
+[reality]
+	#Largest region the clipboard copies; doubled with every stone in the Gauntlet
+	# Default: 16384
+	# Range: 1 ~ 1048576
+	maxRegionVolume = 16384
+	#How long a pasted mob lasts before it fades, in ticks
+	# Default: 1200
+	# Range: 20 ~ 72000
+	echoLifetimeTicks = 1200
+
+[space]
+	# Default: 5000
+	# Range: 64 ~ 1000000
+	banishDistance = 5000
+
+[soul]
+	# Default: 8
+	# Range: 0 ~ 64
+	allyCap = 8
+
+[time]
+	# Default: 10
+	# Range: 2 ~ 60
+	rewindSeconds = 10
+	# Default: 6000
+	# Range: 0 ~ 720000
+	timeLoopCooldown = 6000
+	#Chronostasis freezes everything within this many blocks of the wielder. 0 freezes the whole dimension.
+	# Default: 64.0
+	# Range: 0.0 ~ 4096.0
+	chronostasisRadius = 64.0
+
+[timeSurge]
+	# Default: 20
+	# Range: 1 ~ 200
+	tickMultiplier = 20
+	# Default: 4
+	# Range: 1 ~ 8
+	chunkRadius = 4
+	# Default: 20
+	# Range: 0 ~ 200
+	daySpeed = 20
+	# Default: 8
+	# Range: 0 ~ 64
+	blockEntityTicks = 8
+
+[snap]
+	spareOwned = true
+	spareNamed = true
+	spareVillagers = true
+	sparePlayers = false
+
+[resonance]
+	#Damage and strength multiplier with 1 to 5 Stones. Six Stones in a gauntlet is the Infinity tier.
+	power = [0.6, 0.7, 0.8, 0.9, 1.0]
+	#Radius, range and duration multiplier with 1 to 5 Stones.
+	extent = [0.5, 0.6, 0.75, 0.9, 1.0]
+	#Cooldown multiplier with 1 to 5 Stones.
+	cooldown = [2.0, 1.75, 1.5, 1.25, 1.0]
+	#Damage multiplier for gauntlet hits on bosses until the gauntlet holds all six Stones.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	bossDamageBelowFull = 0.5
+
+	#Stones needed in the gauntlet before each ability can be used. Snap always needs all six.
+	[resonance.requiredStones]
+
+		[resonance.requiredStones.power]
+			# Default: 1
+			# Range: 1 ~ 6
+			overcharge = 1
+			# Default: 2
+			# Range: 1 ~ 6
+			annihilationBeam = 2
+			# Default: 4
+			# Range: 1 ~ 6
+			moonToss = 4
+
+		[resonance.requiredStones.space]
+			# Default: 1
+			# Range: 1 ~ 6
+			spaceFold = 1
+			# Default: 2
+			# Range: 1 ~ 6
+			dimensionalRift = 2
+			# Default: 4
+			# Range: 1 ~ 6
+			singularity = 4
+			# Default: 3
+			# Range: 1 ~ 6
+			banish = 3
+
+		[resonance.requiredStones.reality]
+			# Default: 2
+			# Range: 1 ~ 6
+			transmute = 2
+			# Default: 4
+			# Range: 1 ~ 6
+			gravityField = 4
+			# Default: 1
+			# Range: 1 ~ 6
+			sizeShift = 1
+			# Default: 3
+			# Range: 1 ~ 6
+			realityClipboard = 3
+
+		[resonance.requiredStones.soul]
+			# Default: 2
+			# Range: 1 ~ 6
+			soulExchange = 2
+			# Default: 3
+			# Range: 1 ~ 6
+			soulSever = 3
+			# Default: 4
+			# Range: 1 ~ 6
+			reapRestore = 4
+			# Default: 1
+			# Range: 1 ~ 6
+			soulSight = 1
+
+		[resonance.requiredStones.time]
+			# Default: 5
+			# Range: 1 ~ 6
+			chronostasis = 5
+			# Default: 1
+			# Range: 1 ~ 6
+			temporalDilation = 1
+			# Default: 3
+			# Range: 1 ~ 6
+			timeField = 3
+			# Default: 4
+			# Range: 1 ~ 6
+			timeSurge = 4
+			# Default: 3
+			# Range: 1 ~ 6
+			rewind = 3
+
+		[resonance.requiredStones.mind]
+			# Default: 1
+			# Range: 1 ~ 6
+			command = 1
+			# Default: 2
+			# Range: 1 ~ 6
+			mindBeam = 2
+			# Default: 4
+			# Range: 1 ~ 6
+			frenzy = 4
+			# Default: 3
+			# Range: 1 ~ 6
+			mindLink = 3

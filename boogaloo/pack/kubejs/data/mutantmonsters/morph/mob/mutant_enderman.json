@@ -1,0 +1,82 @@
+{
+    "forEntity": "mutantmonsters:mutant_enderman",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.8,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.knockback_resistance": 1.0,
+        "minecraft:player.entity_interaction_range": 5.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitProjectileImmunity"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.4
+        },
+        {
+            "type": "traitWaterSensitivity"
+        },
+        {
+            "type": "traitMutantMonstersMeleeEffect",
+            "chance": 0.5,
+            "effects": [
+                {
+                    "id": "minecraft:blindness",
+                    "duration": 100,
+                    "amplifier": 0
+                }
+            ]
+        },
+        {
+            "type": "abilityMutantMonstersEndermanBlock",
+            "slot": 1,
+            "cooldown": 8,
+            "maxHeld": 4,
+            "grabRange": 6.0,
+            "targetRange": 32.0,
+            "throwVelocity": 1.4
+        },
+        {
+            "type": "abilityMutantMonstersEndermanBlink",
+            "slot": 2,
+            "cooldown": 80,
+            "distance": 32.0
+        },
+        {
+            "type": "abilityMutantMonstersEndermanTelesmash",
+            "slot": 3,
+            "cooldown": 160,
+            "range": 24.0,
+            "damage": 35.0,
+            "mobHeight": 7.0,
+            "playerHeight": 13.0
+        },
+        {
+            "type": "abilityMutantMonstersEndermanScream",
+            "slot": 4,
+            "cooldown": 1200,
+            "radius": 20.0,
+            "damage": 23.0,
+            "affectPlayers": true,
+            "playerNausea": true,
+            "playerNauseaTicks": 200,
+            "clearRain": true,
+            "screamTick": 40,
+            "animationTicks": 60
+        },
+        {
+            "type": "abilityMutantMonstersEndermanClone",
+            "slot": 5,
+            "cooldown": 600,
+            "count": 6,
+            "duration": 200,
+            "spread": 16.0
+        }
+    ]
+}

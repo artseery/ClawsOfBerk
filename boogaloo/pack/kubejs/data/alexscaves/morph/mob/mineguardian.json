@@ -1,0 +1,49 @@
+{
+    "forEntity": "alexscaves:mine_guardian",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitWaterBreather"
+        },
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 1.25,
+            "landMultiplier": 0.4,
+            "doNotAffectFog": false
+        },
+        {
+            "type": "abilityAlexsCavesMineGuardianScan",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.MineGuardianEntity",
+            "trueBooleanMethods": [
+                "setScanning"
+            ],
+            "lineAttack": true,
+            "range": 14.0,
+            "radius": 1.5,
+            "damage": 20.0,
+            "effectId": "minecraft:glowing",
+            "effectDuration": 120,
+            "effectAmplifier": 0,
+            "cooldown": 90,
+            "soundEventId": "alexscaves:mine_guardian_scan",
+            "slot": 1
+        },
+        {
+            "type": "abilityAlexsCavesMineGuardianScan",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.MineGuardianEntity",
+            "trueBooleanMethods": [
+                "setExploding"
+            ],
+            "explode": true,
+            "explosionRadius": 3.0,
+            "radius": 4.0,
+            "damage": 17.0,
+            "knockback": 1.0,
+            "cooldown": 160,
+            "soundEventId": "alexscaves:mine_guardian_explode",
+            "slot": 2
+        }
+    ]
+}

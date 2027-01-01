@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "structures": [],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 748311905,
+    "spacing": 112,
+    "separation": 32
+  }
+}

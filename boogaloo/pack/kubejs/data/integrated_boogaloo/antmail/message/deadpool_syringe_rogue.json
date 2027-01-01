@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Gloves off",
+  "body": "Rogue cant touch anybody without stealing a piece of them. She grabbed Logan once and walked off with his healing factor, I've been grabbing Logan for twenty years and all I've got is a restraining order and a claw-shaped hole in my spleen.\n\n-your dearest deadpool",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_rogue",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

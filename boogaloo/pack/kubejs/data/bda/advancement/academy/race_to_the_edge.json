@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "night_fury": {
+      "trigger": "minecraft:impossible"
+    },
+    "deadly_nadder": {
+      "trigger": "minecraft:impossible"
+    },
+    "gronckle": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "night_fury"
+    ],
+    [
+      "deadly_nadder"
+    ],
+    [
+      "gronckle"
+    ]
+  ],
+  "sends_telemetry_event": false,
+  "parent": "bda:academy/test_drive"
+}

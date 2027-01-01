@@ -1,0 +1,14 @@
+{
+  "name": "Meteor",
+  "category": "thematic:structures",
+  "icon": "thematic:cosmic_debris_block",
+  "priority": 10,
+  "pages": [
+    "The Meteor is a crater in the Overworld, found in plains, deserts and mountains. Breaking the debris inside gives star fragments and stardust.",
+    {
+      "type": "structure",
+      "structure": "thematic:meteor",
+      "title": "Layout"
+    }
+  ]
+}

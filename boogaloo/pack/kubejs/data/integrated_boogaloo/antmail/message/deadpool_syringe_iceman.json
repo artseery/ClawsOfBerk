@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Disney princess",
+  "body": "Disney owns Marvel and Frozen now, so technically Iceman is a Disney princess and nobody can stop me from saying it. Go build an ice ramp into the sky like Elsa running away from her responsibilities. Just stay away from Singetails unless you want to end up like Olaf in July.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_iceman",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

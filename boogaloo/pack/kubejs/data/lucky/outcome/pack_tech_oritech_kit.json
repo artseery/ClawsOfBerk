@@ -1,0 +1,33 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "oritech:basic_generator_block"
+    },
+    {
+      "type": "lucky:item",
+      "item": "oritech:pulverizer_block"
+    },
+    {
+      "type": "lucky:item",
+      "item": "oritech:powered_furnace_block"
+    },
+    {
+      "type": "lucky:item",
+      "item": "oritech:nickel_ingot",
+      "count": 16
+    },
+    {
+      "type": "lucky:item",
+      "item": "curvy_pipes:small_energy_pipe",
+      "count": 16
+    },
+    {
+      "type": "lucky:item",
+      "item": "oritech:wrench"
+    }
+  ]
+}

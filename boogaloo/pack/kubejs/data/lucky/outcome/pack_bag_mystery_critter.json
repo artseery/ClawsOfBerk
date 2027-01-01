@@ -1,0 +1,480 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Something friendly wandered out!",
+        "color": "green",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:apple_cow",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 4
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:butterfly",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 6
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 4
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:caterpillar",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 3
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:rolly_polly",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 4
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:cheep",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          },
+          "weight": 3
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:glimmer",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 3
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:elka",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:ouranwood_deer",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:brown_ant",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 3
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:flying_squirrel",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "pastel:lizard",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 4
+          },
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 3
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "pastel:egg_laying_wooly_pig",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "witchery:owl",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "witchery:spectral_pig",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:happy_ghast",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:candicorn",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:raycat",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:gummy_bear",
+          "reinit": true,
+          "weight": 2
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:subterranodon",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "alexscaves:sea_pig",
+          "reinit": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 2,
+            "max_inclusive": 3
+          },
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "iceandfire:hippocampus",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "iceandfire:amphithere",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "iceandfire:hippogryph",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "wan_ancient_beasts:walker",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "wan_ancient_beasts:glider",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "wan_ancient_beasts:surfer",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "mutantmonsters:spider_pig",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "electric_boogaloo:backup_dancer",
+          "reinit": true,
+          "count": 3,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                2,
+                1,
+                2
+              ]
+            }
+          },
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "guardvillagers:guard",
+          "reinit": true,
+          "weight": 1
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "antarchy:stink_bug",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 2,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:iron_golem",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 1,
+          "nbt": {
+            "attributes": [
+              {
+                "id": "minecraft:generic.scale",
+                "base": 0.0625
+              }
+            ]
+          }
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "pastel:kindling",
+          "reinit": true,
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                3,
+                1,
+                3
+              ]
+            }
+          },
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

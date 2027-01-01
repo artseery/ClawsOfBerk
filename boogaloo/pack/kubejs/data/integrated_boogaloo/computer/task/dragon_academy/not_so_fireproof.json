@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_not_so_fireproof.title",
+  "description": "task.integrated_boogaloo.dragon_academy_not_so_fireproof.description",
+  "showcase": [
+    "@item:minecraft:blaze_powder"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 421,
+  "position": {
+    "x": 1,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/test_drive"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:not_so_fireproof",
+      "description": "task.integrated_boogaloo.dragon_academy_not_so_fireproof.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "item",
+      "item": "minecraft:magma_cream",
+      "count": 4
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "minecraft:blaze_powder"
+}

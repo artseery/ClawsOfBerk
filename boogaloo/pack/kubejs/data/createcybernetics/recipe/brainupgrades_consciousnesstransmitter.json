@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_enchantment_industry"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "S": {
+      "item": "neosync:sync_core"
+    },
+    "P": {
+      "item": "oritech:processing_unit"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    },
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    }
+  },
+  "pattern": [
+    " T T ",
+    " PSP ",
+    "TNWNT",
+    " PNP ",
+    " T T "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:brainupgrades_consciousnesstransmitter"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Character Insignias",
+  "category": "thematic:getting_started",
+  "icon": "thematic:batman_logo",
+  "sort": 7,
+  "priority": 10,
+  "pages": [
+    "Some suits need an item tied to their character.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:batman_cowl",
+      "recipe2": "thematic:batman_logo"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:bat_belt",
+      "recipe2": "thematic:ww_bracelet"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:ww_tiara",
+      "recipe2": "thematic:superman_logo"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:loa_pendant",
+      "recipe2": "thematic:green_lantern_logo"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:sinestro_corps_logo",
+      "recipe2": "thematic:flash_logo"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:xmen_logo",
+      "recipe2": "thematic:dracula_amulet"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:myers_mask",
+      "recipe2": "thematic:ghostface_mask"
+    },
+    {
+      "type": "text",
+      "title": "Taken in a Fight",
+      "text": "A few character items can't be crafted. The Joker drops Joker Venom, and Ultron drops his chip when he's beaten."
+    }
+  ]
+}

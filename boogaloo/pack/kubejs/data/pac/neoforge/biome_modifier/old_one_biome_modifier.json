@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#pac:ghost_spawns",
+  "spawners": {
+    "type": "pac:old_one",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

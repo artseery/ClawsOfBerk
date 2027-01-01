@@ -1,0 +1,181 @@
+{
+  "criteria": {
+    "nether": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_nether"
+      }
+    },
+    "end": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_end"
+      }
+    },
+    "elythia": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "antarchy:elythia"
+      }
+    },
+    "cavaryn": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "antarchy:cavaryn"
+      }
+    },
+    "thoraxis": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "antarchy:thoraxis"
+      }
+    },
+    "nether_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "minecraft:story/enter_the_nether": true
+            }
+          }
+        }
+      }
+    },
+    "end_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "minecraft:story/enter_the_end": true
+            }
+          }
+        }
+      }
+    },
+    "elythia_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "antarchy:visit_elythia": true
+            }
+          }
+        }
+      }
+    },
+    "cavaryn_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "antarchy:visit_cavaryn": true
+            }
+          }
+        }
+      }
+    },
+    "thoraxis_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "advancements": {
+              "antarchy:visit_thoraxis": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "nether",
+      "end",
+      "elythia",
+      "nether_before",
+      "end_before",
+      "elythia_before"
+    ],
+    [
+      "nether",
+      "end",
+      "cavaryn",
+      "nether_before",
+      "end_before",
+      "cavaryn_before"
+    ],
+    [
+      "nether",
+      "end",
+      "thoraxis",
+      "nether_before",
+      "end_before",
+      "thoraxis_before"
+    ],
+    [
+      "nether",
+      "elythia",
+      "cavaryn",
+      "nether_before",
+      "elythia_before",
+      "cavaryn_before"
+    ],
+    [
+      "nether",
+      "elythia",
+      "thoraxis",
+      "nether_before",
+      "elythia_before",
+      "thoraxis_before"
+    ],
+    [
+      "nether",
+      "cavaryn",
+      "thoraxis",
+      "nether_before",
+      "cavaryn_before",
+      "thoraxis_before"
+    ],
+    [
+      "end",
+      "elythia",
+      "cavaryn",
+      "end_before",
+      "elythia_before",
+      "cavaryn_before"
+    ],
+    [
+      "end",
+      "elythia",
+      "thoraxis",
+      "end_before",
+      "elythia_before",
+      "thoraxis_before"
+    ],
+    [
+      "end",
+      "cavaryn",
+      "thoraxis",
+      "end_before",
+      "cavaryn_before",
+      "thoraxis_before"
+    ],
+    [
+      "elythia",
+      "cavaryn",
+      "thoraxis",
+      "elythia_before",
+      "cavaryn_before",
+      "thoraxis_before"
+    ]
+  ]
+}

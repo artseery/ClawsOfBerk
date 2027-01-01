@@ -1,0 +1,32 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/place structure iceandfire:pixie_village ~ ~ ~",
+          "weight": 2
+        },
+        {
+          "type": "lucky:command",
+          "command": "/place structure iceandfire:graveyard ~ ~ ~",
+          "weight": 2
+        },
+        {
+          "type": "lucky:command",
+          "command": "/place structure iceandfire:cyclops_cave ~ ~ ~",
+          "weight": 1
+        },
+        {
+          "type": "lucky:command",
+          "command": "/place structure iceandfire:siren_island ~ ~ ~",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

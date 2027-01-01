@@ -1,0 +1,19 @@
+{
+  "type": "pastel:night_archeology",
+  "conditions": [],
+  "targets": [
+    "archaeology/ocean_ruin_cold",
+    "archaeology/ocean_ruin_warm",
+    "archaeology/desert_pyramid",
+    "archaeology/desert_well",
+    "archaeology/trail_ruins_common",
+    "archaeology/trail_ruins_rare"
+  ],
+  "count": {
+    "type": "uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 2
+  },
+  "chance": 0.05,
+  "replace": false
+}

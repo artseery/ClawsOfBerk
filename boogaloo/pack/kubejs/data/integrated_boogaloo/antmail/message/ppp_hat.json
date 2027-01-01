@@ -1,0 +1,27 @@
+{
+  "sender": "ppp@antmail.com",
+  "sender_display": "P.P.P.",
+  "sender_avatar_item": "reimaginingpotatoes:poisonous_potato_plant",
+  "subject": "A completely normal hat",
+  "body": "Congratulations. You have been to a lot of Dimensions, so you have won a hat.\n\nIt is a normal hat. Put it on your head like you would with a normal hat. If the hat starts talking, jump so it knows you're listening.\n\nThen follow the green sparkles. The hat knows a Dimension you haven't been to.\n\nThis mail was written by an Ant. Not by a Potato.\n\nP.P.P.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:dimension/visited_three",
+    "delay_seconds": 90
+  },
+  "conditions": {
+    "not_advancements": [
+      "reimaginingpotatoes:enter_the_potato"
+    ]
+  },
+  "once": true,
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "id": "reimaginingpotatoes:poisonous_potato_plant",
+        "count": 1
+      }
+    ]
+  }
+}

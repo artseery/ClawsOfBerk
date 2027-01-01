@@ -1,0 +1,24 @@
+{
+  "name": "Storage Network",
+  "category": "thematic:getting_started",
+  "icon": "thematic:batcomputer",
+  "sort": 8,
+  "pages": [
+    "Put a Storage Link against any chest, barrel or other inventory and it joins the network, along with every inventory touching that one, chest beside chest beside barrel. Hoppers, furnaces and other machines are not pulled in unless the link touches them itself. Chain Data Conduits to reach further. There are no channels and no limits. Packs can add their own terminals, such as the heroes pack's red and gold Holo Console.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:batcomputer",
+      "title": "Batcomputer",
+      "text": "Place it beside a Storage Link or Data Conduit and use it to search, sort and take items from every linked inventory. It also has a crafting grid that refills from the network."
+    },
+    "Autocrafting: lay a recipe out in the terminal's crafting grid, put a Blueprint in the slot beside it and press Encode. Put blueprints into a Fabricator on the network. Items the network can craft are marked with a +, even at zero; middle-click one to see the plan, set an amount and confirm. Jobs show under Jobs.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:fabricator",
+      "title": "Fabricator",
+      "text": "It crafts the recipes of its blueprints for the whole network, taking the inputs out of storage and putting the results back. Speed and Parallel Processing Cards make it faster, and its keep-in-stock rules restock an item whenever the network holds less than a target."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

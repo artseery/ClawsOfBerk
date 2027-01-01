@@ -1,0 +1,615 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 1.25,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Butter not included\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Potato Rain\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:weather.rain.above"
+      },
+      "volume": 2.0,
+      "pitch": 0.7
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 10,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 10,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 10,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 22,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 22,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 22,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.slime_block.fall"
+      },
+      "delay": 37,
+      "volume": 1.0,
+      "pitch": 0.8
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 34,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 34,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 34,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 46,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 46,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 46,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.slime_block.fall"
+      },
+      "delay": 61,
+      "volume": 1.0,
+      "pitch": 0.8
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 58,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 58,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 58,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 70,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 70,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 70,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.slime_block.fall"
+      },
+      "delay": 85,
+      "volume": 1.0,
+      "pitch": 0.8
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 82,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 82,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 82,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:potato",
+      "count": 5,
+      "reinit": true,
+      "delay": 94,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:baked_potato",
+      "count": 2,
+      "reinit": true,
+      "delay": 94,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:poisonous_potato",
+      "count": 1,
+      "reinit": true,
+      "delay": 94,
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{playerPosX}",
+          "{playerPosY}+10",
+          "{playerPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            6,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.slime_block.fall"
+      },
+      "delay": 109,
+      "volume": 1.0,
+      "pitch": 0.8
+    }
+  ]
+}

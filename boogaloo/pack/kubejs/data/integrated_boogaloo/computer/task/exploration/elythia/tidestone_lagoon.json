@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_tidestone_lagoon.title",
+  "description": "task.integrated_boogaloo.elythia_tidestone_lagoon.description",
+  "showcase": [
+    "@item:antarchy:tidestone"
+  ],
+  "icon": "antarchy:tidestone",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 39,
+  "position": {
+    "x": 7,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:tidestone_lagoon",
+      "description": "task.integrated_boogaloo.elythia_tidestone_lagoon.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

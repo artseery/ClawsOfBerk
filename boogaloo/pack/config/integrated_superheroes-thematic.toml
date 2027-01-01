@@ -1,0 +1,94 @@
+#Only used when Thematic is installed.
+[onboarding]
+	#Turn off Thematic's starter character picker (Steve, Alex, Toby, Herobrine) and its /thematic starter command.
+	#Operators can still use the command.
+	disableStarters = true
+	#Don't hand out Thematic's first-join items (the Tablet and the Wallet).
+	noStartItems = true
+
+[rules]
+	#Keep vanilla death messages instead of Thematic's rewritten ones.
+	vanillaDeathMessages = true
+	#Show name tags at the normal distance instead of hiding them past a few blocks.
+	showNameTags = true
+	#Turn off Thematic's potion and golden apple cooldowns (gamerule disableConsumableCooldowns).
+	#The gamerules below are only changed while they still hold Thematic's default, so an admin's own setting sticks.
+	noConsumableCooldowns = true
+	#Turn off Thematic's cap of Resistance III on every entity (gamerule maxResistanceAmplifier -1).
+	noResistanceCap = false
+	#Let players place tripwire again (gamerule disableTripWire false).
+	allowTripwire = true
+	#Stop Thematic from cancelling flight that comes from somewhere else (serum heroes, Iron Man, Viltrumite, creative-flight items).
+	#Without this, Thematic takes away flight and resets fly speed every tick for any player who isn't wearing one of its flying suits.
+	#Thematic's own grounding effects (Grounded, Frozen, Speed Stun, Reflex Slow) and Offline still apply.
+	keepOtherFlight = true
+	#Let elytras from other mods work once a Thematic suit with gliding is loaded.
+	#Also stops Thematic's elytra tick from running for anyone without a Thematic glider or flyer, which wore vanilla elytras out twice as fast.
+	otherElytras = true
+	#Apply vanilla armour, toughness and armour durability loss again. Thematic skips them for every entity, suited or not.
+	#A Thematic suit's defence still divides the damage on top.
+	vanillaArmor = true
+	#Keep vanilla explosion knockback. Thematic cuts the upward push of every explosion to about a tenth;
+	#with this on that only happens for explosions caused by someone wearing a Thematic suit.
+	vanillaExplosionKnockback = true
+	#Fire the normal attack event before a suited player's punch, so protection, claims and frozen time can stop it.
+	#Without this, Thematic's suit attacks skip every other mod's attack checks.
+	attackEvents = true
+	#Keep vanilla Regeneration, Poison, Wither and Instant Health for suited entities (gamerule oldStatusEffects true).
+	#Thematic otherwise rewrites how they heal and hurt anyone in a suit.
+	vanillaStatusEffects = true
+	#Only let Thematic handle shield damage for its own shields. Other mods' shields take damage their own way again.
+	otherShields = true
+
+[suits]
+	#Every new suit gets this rarity instead of a random roll: 1 Common, 2 Uncommon, 3 Rare, 4 Epic, 5 Legendary.
+	#Each step adds 2 to the suit's stats. Combining two identical suits in an anvil still upgrades them. 0 keeps Thematic's random roll.
+	# Default: 3
+	# Range: 0 ~ 5
+	fixedRarity = 3
+	#Players fully shrunk in a suit tagged integrated_superheroes:quantum_divers (Ant-Man, Wasp) who keep crouching
+	#shrink past the subatomic and land in the Quantum Realm.
+	quantumDive = true
+	#Ticks of crouching while fully shrunk before the dive.
+	# Default: 100
+	# Range: 20 ~ 1200
+	quantumDiveTicks = 100
+	#Witchery vampire level a player needs to wear Dracula and his variants. Needs Witchery; without it anyone can wear them.
+	#0 lets anyone wear them.
+	# Default: 5
+	# Range: 0 ~ 10
+	draculaVampireLevel = 5
+	#Let players take off or swap a suit while one of its abilities is active or cooling down.
+	#Off: Thematic puts Curse of Binding on the suit until the cooldown ends, so it can't be removed.
+	freeSuitSwaps = true
+
+[performance]
+	#Raise Thematic's logger to INFO. Its debug lines (every ability tick, every entity created or saved) were most of debug.log.
+	quietDebugLog = true
+	#Only sync Thematic's speed and component data for players, their copies, Thematic's own mobs and mobs wearing a suit.
+	#Plain mobs no longer send packets whenever their speed changes or a player starts tracking them.
+	trimMobSync = true
+	#Only send Thematic's own status effects to every nearby player. Vanilla and other mods' effects go to the affected player only, as in vanilla.
+	trimEffectBroadcasts = true
+
+[safety]
+	#Only let Thematic load items, blocks, entities, guns, suits, effects and professions from the thematic and integrated_superheroes data folders.
+	#Thematic reads those folders from every namespace, so other mods' files with the same folder name (Scorched Guns' guns, for one) were read as Thematic content.
+	ownContentOnly = true
+
+[visuals]
+	#Hero and suit abilities use Thematic's effects where one fits, instead of their own particles.
+	thematicVisuals = true
+	#Load Thematic gun models that still use the old forge:separate_transforms model loader, through NeoForge's own loader. Needs a game restart.
+	legacyGunModels = true
+
+[lanterns]
+	#Green and Yellow Lantern rings run on charge: moves, flight and the construct in hand spend it, each color refills its own way, and an empty ring loses its constructs and flight.
+	#Off: rings refill on their own as Thematic made them.
+	lanternCharge = true
+
+[criminals]
+	#With Scorched Guns installed, Thematic's gun-carrying criminals (street crews, the strong tier, Penguin, Two-Face and HYDRA crews)
+	#carry and fire a Scorched Guns gun that fits their role instead of a Thematic gun: pistols, SMGs, rifles, shotguns, a gatling, launchers.
+	#Only affects criminals that spawn after the change.
+	scorchedGuns = true

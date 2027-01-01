@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "integrated_superheroes:soul_stone"
+          }
+        ]
+      }
+    },
+    "in_gauntlet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "integrated_superheroes:infinity_gauntlet",
+              "integrated_superheroes:nano_gauntlet"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{integrated_superheroes_stones:{soul:1b}}"
+            }
+          }
+        ]
+      }
+    },
+    "in_gauntlet_legacy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "integrated_superheroes:infinity_gauntlet",
+              "integrated_superheroes:nano_gauntlet"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{boogaloo_core_stones:{soul:1b}}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has",
+      "in_gauntlet",
+      "in_gauntlet_legacy"
+    ]
+  ]
+}

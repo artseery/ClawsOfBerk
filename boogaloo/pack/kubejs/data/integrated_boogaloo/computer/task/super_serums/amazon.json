@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_amazon.title",
+  "description": "task.integrated_boogaloo.super_serums_amazon.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_amazon_diana_prince"
+  ],
+  "icon": "integrated_superheroes:syringe_amazon_diana_prince",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 84,
+  "position": {
+    "x": 6,
+    "y": 4
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_amazon"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_amazon",
+      "description": "task.integrated_boogaloo.super_serums_amazon.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

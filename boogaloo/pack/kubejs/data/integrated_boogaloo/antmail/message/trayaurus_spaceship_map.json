@@ -1,0 +1,24 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Something crashed",
+  "body": "Found something on one of my old desert maps! A ship came down out there a long time ago and never took off again. There's green stuff all over the floor, and the robots guarding it are still switched on.\n\nWhatever they were built to hunt, it bled green. That's the kind of thing you'd want a sample of, mate. Map's on the way. @archive:integrated_boogaloo:survey_spaceship\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 120,
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/has_assembler"
+  },
+  "conditions": {
+    "dimension": "minecraft:overworld"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "explorer_map": "thematic:spaceship_no_lantern",
+        "dimension": "minecraft:overworld",
+        "name": "item.integrated_boogaloo.spaceship_map"
+      }
+    ]
+  }
+}

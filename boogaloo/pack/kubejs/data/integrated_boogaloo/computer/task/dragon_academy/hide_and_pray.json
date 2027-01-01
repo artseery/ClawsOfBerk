@@ -1,0 +1,43 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_hide_and_pray.title",
+  "description": "task.integrated_boogaloo.dragon_academy_hide_and_pray.description",
+  "showcase": [
+    "@entity:bookofdragons:nightfury"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 405,
+  "position": {
+    "x": 5,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/hidden_world"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:hide_and_pray",
+      "description": "task.integrated_boogaloo.dragon_academy_hide_and_pray.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 400
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_rare",
+      "mode": "random"
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon_entity": "bookofdragons:nightfury",
+  "shape": "octagon",
+  "hide_until_dependencies_complete": true
+}

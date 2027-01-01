@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Flashbacks",
+  "body": "Melbot says you built a machine that grows spare bodies. Please be careful, mate. Remember my cloning machine? One dog went in and seven bones came out. It took a whole revival machine to put him back together, and he’s been a skeleton ever since.\n\nSo please don’t put Grim in yours. If you’re going to do it anyway, at least set it up properly. @display:integrated_boogaloo:guide/body_shop\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "neosync:main/place_constructor"
+  }
+}

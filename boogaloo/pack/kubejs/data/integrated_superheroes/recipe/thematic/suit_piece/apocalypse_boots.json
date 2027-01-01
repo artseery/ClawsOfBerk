@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:apocalypse"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_boots"
+  },
+  "ingredients": [
+    {
+      "item": "antarchy:primordial_scute"
+    },
+    {
+      "item": "antarchy:primordial_scute"
+    },
+    {
+      "item": "iceandfire:hydra_heart"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:apocalypse"
+    }
+  }
+}

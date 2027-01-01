@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:ouranwood_forest",
+    "antarchy:truffalo_spires",
+    "antarchy:fungal_reserve",
+    "integrated_boogaloo:elythia_ginkgo_grove"
+  ],
+  "spawners": {
+    "type": "wan_ancient_beasts:snatcher",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

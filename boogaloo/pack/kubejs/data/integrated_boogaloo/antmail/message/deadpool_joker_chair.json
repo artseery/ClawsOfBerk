@@ -1,0 +1,12 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Chair",
+  "body": "ok so a clown tied me to a chair for six hours and I want to be very clear that I had a GREAT time. Then I got bored and walked out. The chair came with me. We're kind of a thing now.\n\nDoc T is fine btw, he's been home asleep the whole time. There was never a second street, the clown just wanted you running scared. Go anyway. Bring every weapon you own",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:joker_pick_one",
+    "delay_minutes": 10
+  }
+}

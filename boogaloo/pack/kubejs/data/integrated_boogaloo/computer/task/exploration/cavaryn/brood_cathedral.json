@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_brood_cathedral.title",
+  "description": "task.integrated_boogaloo.cavaryn_brood_cathedral.description",
+  "showcase": [
+    "@item:antarchy:spiracle"
+  ],
+  "icon": "antarchy:spiracle",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 31,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "structure_entered",
+      "target": "antarchy:brood_cathedral",
+      "description": "task.integrated_boogaloo.cavaryn_brood_cathedral.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_rare",
+      "mode": "random"
+    }
+  ],
+  "line_axis": "horizontal"
+}

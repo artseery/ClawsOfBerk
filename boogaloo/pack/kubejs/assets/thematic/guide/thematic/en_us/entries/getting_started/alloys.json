@@ -1,0 +1,64 @@
+{
+  "name": "Alloys",
+  "category": "thematic:getting_started",
+  "icon": "thematic:white_dwarf_star_alloy_ingot",
+  "sort": 2,
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "thematic:alloy_smelter",
+      "title": "Alloy Smelter",
+      "text": "The Alloy Smelter is used to make various alloy metals used for crafting suits."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:amazonium_ingot",
+      "link_recipe": true,
+      "text": "Amazonium Ingots are made with Gold Ingots and Steel Ingots in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:promethium_ingot",
+      "link_recipe": true,
+      "text": "Promethium Ingots are made with Iron Ingots and Magnesium Ingots in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:gold_titanium_alloy_ingot",
+      "link_recipe": true,
+      "text": "Gold-Titanium Alloy Ingots are made with Gold Ingots and Titanium Ingots in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:white_dwarf_star_alloy_ingot",
+      "link_recipe": true,
+      "text": "White Dwarf Star Alloy Ingots are made with Gold Ingots and Cosmic Debris in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:carbonadium_ingot",
+      "link_recipe": true,
+      "text": "Carbonadium Ingots are made with Titanium Ingots and Magnesium Ingots in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:adamantium",
+      "link_recipe": true,
+      "text": "Adamantium is made with Magnesium Ingots and Hardened Steel in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:steel_ingot",
+      "link_recipe": true,
+      "text": "Steel Ingots are made with Iron Ingots and Concentrated Carbon in the Alloy Smelter."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:electrum_ingot",
+      "link_recipe": true,
+      "text": "Electrum Ingots are made with Silver Ingots and Gold Ingots in the Alloy Smelter."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

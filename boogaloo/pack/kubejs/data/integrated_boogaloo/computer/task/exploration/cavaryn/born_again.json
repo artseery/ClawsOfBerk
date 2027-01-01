@@ -1,0 +1,36 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_born_again.title",
+  "description": "task.integrated_boogaloo.cavaryn_born_again.description",
+  "showcase": [
+    "@item:antarchy:egg_fossil"
+  ],
+  "icon": "antarchy:egg_fossil",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 30,
+  "position": {
+    "x": 4,
+    "y": 4
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:born_again",
+      "description": "task.integrated_boogaloo.cavaryn_born_again.goal",
+      "count": 1
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:exploration/cavaryn/brood_womb"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 80
+    }
+  ],
+  "line_axis": "horizontal"
+}

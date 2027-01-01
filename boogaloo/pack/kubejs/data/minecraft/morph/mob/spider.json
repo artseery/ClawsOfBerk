@@ -1,0 +1,27 @@
+{
+    "forEntity": "minecraft:spider",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "traitBlockPass",
+            "blocks": [
+                "minecraft:cobweb"
+            ]
+        },
+        {
+            "type": "abilityPlaceBlock",
+            "blockId": "minecraft:cobweb",
+            "range": 8.0,
+            "decayTicks": 200,
+            "maxPlaced": 6,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.spider.ambient",
+            "slot": 1
+        }
+    ]
+}

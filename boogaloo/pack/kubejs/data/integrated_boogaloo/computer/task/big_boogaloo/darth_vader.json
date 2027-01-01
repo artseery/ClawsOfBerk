@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.boogaloo_darth_vader.title",
+  "description": "task.integrated_boogaloo.boogaloo_darth_vader.description",
+  "showcase": [
+    "@recipe:thematic:darth_vader"
+  ],
+  "icon": "thematic:darth_vader",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 28,
+  "position": {
+    "x": 9,
+    "y": -4
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:big_boogaloo/bedrock_armor",
+    "integrated_boogaloo:infinity_gauntlet/mind_stone",
+    "integrated_boogaloo:hit_list/vader"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "thematic:darth_vader",
+      "description": "task.integrated_boogaloo.boogaloo_darth_vader.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 500
+    }
+  ],
+  "line_axis": "horizontal"
+}

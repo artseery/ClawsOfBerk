@@ -1,0 +1,15 @@
+{
+    "forEntity": "minecraft:nautilus",
+    "traits": [
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 3.0,
+            "landMultiplier": 0.1,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "traitWaterBreather",
+            "suffocatesOnLand": true
+        }
+    ]
+}

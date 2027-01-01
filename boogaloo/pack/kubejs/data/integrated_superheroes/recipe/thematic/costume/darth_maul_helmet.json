@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_maul"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "RBD",
+    " Q "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:goat_horn"
+    },
+    "R": {
+      "item": "minecraft:red_concrete"
+    },
+    "B": {
+      "item": "pastel:bedrock_helmet"
+    },
+    "D": {
+      "item": "minecraft:black_dye"
+    },
+    "Q": {
+      "item": "antarchy:queen_scale"
+    }
+  },
+  "result": {
+    "id": "integrated_superheroes:suit_helmet",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darth_maul"
+    },
+    "count": 1
+  }
+}

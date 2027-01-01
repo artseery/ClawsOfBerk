@@ -1,0 +1,17 @@
+{
+    "forEntity": "netherexp:vessel",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "netherexp:phasmo_arrow",
+            "velocity": 1.6,
+            "inaccuracy": 1.0,
+            "cooldown": 30,
+            "soundEventId": "netherexp:entity.vessel.fire",
+            "slot": 1
+        }
+    ]
+}

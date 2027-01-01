@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_fence.title",
+  "description": "task.integrated_boogaloo.netrunning_fence.description",
+  "icon": "createcybernetics:brainupgrades_coaxialport",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 6,
+  "position": {
+    "x": 4,
+    "y": 0
+  },
+  "availability": "automatic",
+  "shape": "diamond",
+  "requires": [
+    "integrated_boogaloo:netrunning/backbone"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:netrunner/fence",
+      "description": "task.integrated_boogaloo.netrunning_fence.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_position_four.title",
+  "description": "task.integrated_boogaloo.dragon_academy_position_four.description",
+  "showcase": [
+    "@item:minecraft:phantom_membrane"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 422,
+  "position": {
+    "x": 2,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/not_so_fireproof"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:position_four",
+      "description": "task.integrated_boogaloo.dragon_academy_position_four.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    },
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 2
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "minecraft:phantom_membrane"
+}

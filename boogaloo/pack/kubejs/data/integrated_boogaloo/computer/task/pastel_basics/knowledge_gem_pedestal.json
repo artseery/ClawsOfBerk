@@ -1,0 +1,44 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_knowledge_gem_pedestal.title",
+  "description": "task.integrated_boogaloo.pastel_knowledge_gem_pedestal.description",
+  "showcase": [
+    "@item:boogaloo_core:knowledge_gem_pedestal",
+    "@recipe:boogaloo_core:knowledge_gem_pedestal"
+  ],
+  "icon": "boogaloo_core:knowledge_gem_pedestal",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 35,
+  "position": {
+    "x": 7,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/enchanter"
+  ],
+  "objectives": [
+    {
+      "id": "gem",
+      "type": "item",
+      "target": "pastel:knowledge_gem",
+      "description": "task.integrated_boogaloo.pastel_knowledge_gem_pedestal.gem",
+      "count": 1
+    },
+    {
+      "id": "pedestal",
+      "type": "item",
+      "target": "boogaloo_core:knowledge_gem_pedestal",
+      "description": "task.integrated_boogaloo.pastel_knowledge_gem_pedestal.pedestal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,50 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_bedrock_armor.title",
+  "description": "task.integrated_boogaloo.pastel_bedrock_armor.description",
+  "showcase": [
+    "@recipe:pastel:bedrock_chestplate"
+  ],
+  "icon": "pastel:bedrock_chestplate",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 20,
+  "position": {
+    "x": 5,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/ruin"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:task/bedrock_armor_set",
+      "description": "task.integrated_boogaloo.pastel_bedrock_armor.goal",
+      "count": 1,
+      "tag_mode": "all",
+      "sticky": true
+    },
+    {
+      "id": "dust",
+      "type": "item",
+      "target": "pastel:bedrock_dust",
+      "description": "task.integrated_boogaloo.pastel_bedrock_armor.dust",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_bottles"
+  ],
+  "rewards": [
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_rare",
+      "mode": "random"
+    }
+  ],
+  "line_axis": "vertical"
+}

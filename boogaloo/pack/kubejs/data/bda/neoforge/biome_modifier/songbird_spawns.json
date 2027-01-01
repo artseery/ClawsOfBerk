@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#bda:spawns/songbird",
+  "spawners": {
+    "type": "bda:songbird",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.25,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"It wants to talk to you\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"New Hat\", \"color\": \"green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/boogaloo_core potato_plant grow {playerName}"
+    }
+  ]
+}

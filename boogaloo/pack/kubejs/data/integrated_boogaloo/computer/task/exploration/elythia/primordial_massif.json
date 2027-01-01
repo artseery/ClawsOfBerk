@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_primordial_massif.title",
+  "description": "task.integrated_boogaloo.elythia_primordial_massif.description",
+  "showcase": [
+    "@item:minecraft:calcite"
+  ],
+  "icon": "minecraft:calcite",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 11,
+  "position": {
+    "x": 3,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:primordial_massif",
+      "description": "task.integrated_boogaloo.elythia_primordial_massif.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

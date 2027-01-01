@@ -1,0 +1,38 @@
+{
+  "green_tint": true,
+  "title": "task.integrated_boogaloo.boogaloo_dr_doom.title",
+  "description": "task.integrated_boogaloo.boogaloo_dr_doom.description",
+  "showcase": [
+    "@recipe:thematic:dr_doom"
+  ],
+  "icon": "thematic:dr_doom",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 30,
+  "position": {
+    "x": 10,
+    "y": -4
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:big_boogaloo/bedrock_armor",
+    "integrated_boogaloo:engineering/prometheum",
+    "integrated_boogaloo:hit_list/doom"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_superheroes:doom_full_set",
+      "count": 1,
+      "description": "task.integrated_boogaloo.boogaloo_dr_doom.goal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 500
+    }
+  ],
+  "line_axis": "horizontal"
+}

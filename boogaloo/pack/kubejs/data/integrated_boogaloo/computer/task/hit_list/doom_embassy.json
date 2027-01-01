@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_doom_embassy.title",
+  "description": "task.integrated_boogaloo.hit_list_doom_embassy.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 610,
+  "position": {
+    "x": 1,
+    "y": 6
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "answer",
+      "type": "program_ending",
+      "target": "integrated_boogaloo:doom_embassy",
+      "count": 1,
+      "description": "task.integrated_boogaloo.hit_list_doom_embassy.answer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/doom_all_six"
+  ],
+  "icon": "thematic:cover_dr_doom"
+}

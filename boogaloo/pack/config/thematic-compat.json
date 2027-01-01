@@ -1,0 +1,24 @@
+{
+  "programs": {
+    "cpu_ms_per_tick_per_player": "4",
+    "cpu_ms_per_tick_server": "10",
+    "net_bytes_per_minute_per_player": "1048576",
+    "over_capacity_seconds": "5",
+    "max_program_bytes": "262144",
+    "max_player_bytes": "2097152",
+    "range": "32",
+    "unit_reach": "5",
+    "hardness_cap": "3",
+    "combat_players": "false",
+    "crash_suit": true,
+    "crash_ticks": "80",
+    "enemy_ability_events": "auto",
+    "mode": "ops"
+  },
+  "legends": {
+    "shareRecipeItems": true
+  },
+  "palladium": {
+    "shareRecipeItems": true
+  }
+}

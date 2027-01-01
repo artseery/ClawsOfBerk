@@ -1,0 +1,30 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Pocket-sized poultry!",
+        "color": "yellow"
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "minecraft:chicken",
+      "nbt": {
+        "CustomName": "{\"text\":\"Tiny Chicken\",\"color\":\"yellow\"}",
+        "Tags": [
+          "lucky_tiny_chicken"
+        ]
+      },
+      "reinit": true
+    },
+    {
+      "type": "lucky:command",
+      "command": "/effect give @e[type=minecraft:chicken,tag=lucky_tiny_chicken,sort=nearest,limit=1,distance=..8] antarchy:shrinking 1200 2 true"
+    }
+  ],
+  "chance": 1.05
+}

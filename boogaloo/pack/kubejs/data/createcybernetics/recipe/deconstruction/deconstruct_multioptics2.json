@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_deconstruct",
+  "inputs": [
+    {
+      "item": "createcybernetics:eyeupgrades_multioptics2"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "antarchy:titanium_nugget",
+      "count": 16
+    },
+    {
+      "id": "minecraft:glass_pane",
+      "count": 9
+    },
+    {
+      "id": "createcybernetics:component_synthnerves",
+      "count": 5
+    },
+    {
+      "id": "oritech:silicon",
+      "count": 4
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 4
+    },
+    {
+      "id": "antarchy:bluestone",
+      "count": 4
+    }
+  ]
+}

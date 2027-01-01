@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "pet_power_from_ability_damage",
+      "note": "Pet Power is twice the piece's Serum Ability Damage, so IS's armor curves and ability_damage data map drive both",
+      "select": { "kind": "armor" },
+      "change": { "attribute": "pet_project:pet_power", "op": "depends_on", "from": "integrated_superheroes:ability_damage", "value": 2 }
+    }
+  ]
+}

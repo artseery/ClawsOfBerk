@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#integrated_api:collections/mountains",
+      "required": false
+    },
+    {
+      "id": "#integrated_api:collections/hills",
+      "required": false
+    },
+    "minecraft:stony_peaks",
+    "minecraft:stony_shore",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "minecraft:jagged_peaks",
+    "minecraft:frozen_peaks"
+  ]
+}

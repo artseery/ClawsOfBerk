@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "G": {
+      "item": "oritech:silicon_wafer"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    },
+    "S": {
+      "item": "createcybernetics:skinupgrades_synthskin"
+    }
+  },
+  "pattern": [
+    "     ",
+    "SGGGS",
+    "PLLLP",
+    "W W W",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:skinupgrades_solarskin"
+  }
+}

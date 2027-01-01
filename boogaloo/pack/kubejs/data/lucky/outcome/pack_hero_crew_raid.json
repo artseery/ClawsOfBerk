@@ -1,0 +1,15 @@
+{
+  "type": "lucky:random",
+  "luck": -1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run heroraid {playerName} penguin"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run heroraid {playerName} two_face"
+    }
+  ]
+}

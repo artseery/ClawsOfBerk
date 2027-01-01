@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_ghost_rider.title",
+  "description": "task.integrated_boogaloo.super_serums_ghost_rider.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_spirit_of_vengeance_johnny_blaze"
+  ],
+  "icon": "integrated_superheroes:syringe_spirit_of_vengeance_johnny_blaze",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 18,
+  "position": {
+    "x": 10,
+    "y": 0
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_ghost_rider"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_ghost_rider",
+      "description": "task.integrated_boogaloo.super_serums_ghost_rider.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

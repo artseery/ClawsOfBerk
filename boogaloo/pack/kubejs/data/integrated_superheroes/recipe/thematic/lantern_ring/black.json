@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witchery"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "thematic:death_shard"
+    },
+    "L": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "A": {
+      "item": "witchery:necromantic_stone"
+    },
+    "B": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "ABA",
+    "S S"
+  ],
+  "result": {
+    "id": "thematic:black_ring"
+  }
+}

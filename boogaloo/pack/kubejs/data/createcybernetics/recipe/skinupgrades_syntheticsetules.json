@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "minecraft:iron_nugget"
+    },
+    "N": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "S": {
+      "item": "createcybernetics:skinupgrades_synthskin"
+    }
+  },
+  "pattern": [
+    "     ",
+    "T T T",
+    "SSSSS",
+    " N N ",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:skinupgrades_syntheticsetules"
+  }
+}

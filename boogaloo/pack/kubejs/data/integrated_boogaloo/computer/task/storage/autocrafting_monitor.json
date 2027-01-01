@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.storage_autocrafting_monitor.title",
+  "description": "task.integrated_boogaloo.storage_autocrafting_monitor.description",
+  "showcase": [
+    "@item:refinedstorage:autocrafting_monitor",
+    "@recipe:refinedstorage:autocrafting_monitor"
+  ],
+  "icon": "refinedstorage:autocrafting_monitor",
+  "program": "integrated_boogaloo:storage",
+  "category": "integrated_boogaloo:storage",
+  "sort_order": 25,
+  "position": {
+    "x": 3,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:storage/autocrafter"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "refinedstorage:autocrafting_monitor",
+      "description": "task.integrated_boogaloo.storage_autocrafting_monitor.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ],
+  "line_axis": "horizontal"
+}

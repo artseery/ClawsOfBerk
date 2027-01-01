@@ -1,0 +1,26 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A pterosaur pal!",
+        "color": "gold",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "alexscaves:subterranodon",
+      "reinit": true,
+      "nbt": {
+        "Owner": "{playerUUID}",
+        "Tame": true,
+        "PersistenceRequired": true
+      }
+    }
+  ]
+}

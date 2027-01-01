@@ -1,0 +1,26 @@
+{
+    "forEntity": "antarchy:flytrap",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.5,
+            "damage": 20.0,
+            "arcDegrees": 140.0,
+            "cooldown": 30,
+            "soundEventId": "antarchy:triffid_attack",
+            "slot": 1
+        },
+        {
+            "type": "abilityGrapple",
+            "range": 8.0,
+            "damage": 15.0,
+            "pullDurationTicks": 15,
+            "soundEventId": "antarchy:triffid_grab",
+            "slot": 2
+        }
+    ]
+}

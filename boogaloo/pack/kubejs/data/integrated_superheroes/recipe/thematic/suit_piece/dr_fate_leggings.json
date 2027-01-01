@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_fate"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_leggings"
+  },
+  "ingredients": [
+    {
+      "item": "pastel:pure_gold"
+    },
+    {
+      "item": "pastel:pure_gold"
+    },
+    {
+      "item": "witchery:soul_of_the_world"
+    },
+    {
+      "item": "marvellegacy:cloth_blue"
+    },
+    {
+      "item": "marvellegacy:cloth_yellow"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_leggings",
+    "components": {
+      "integrated_superheroes:suit": "thematic:dr_fate"
+    }
+  }
+}

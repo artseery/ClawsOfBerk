@@ -1,0 +1,100 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.weapons_of_gods.title",
+  "description": "task.integrated_boogaloo.collection.weapons_of_gods.description",
+  "icon": "marvel:mjolnir",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 201,
+  "position": {
+    "x": 1,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "mjolnir",
+      "type": "item",
+      "target": "marvel:mjolnir",
+      "description": "task.integrated_boogaloo.collection.weapons_of_gods.mjolnir",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "stormbreaker",
+      "type": "item",
+      "target": "marvel:stormbreaker",
+      "description": "task.integrated_boogaloo.collection.weapons_of_gods.stormbreaker",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "royal_guardian_sword",
+      "type": "item",
+      "target": "antarchy:royal_guardian_sword",
+      "description": "task.integrated_boogaloo.collection.weapons_of_gods.royal_guardian_sword",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "royal_assailant_battleaxe",
+      "type": "item",
+      "target": "antarchy:royal_assailant_battleaxe",
+      "description": "task.integrated_boogaloo.collection.weapons_of_gods.royal_assailant_battleaxe",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "royal_assailant_staff",
+      "type": "item",
+      "target": "antarchy:royal_assailant_staff",
+      "description": "task.integrated_boogaloo.collection.weapons_of_gods.royal_assailant_staff",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 4000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

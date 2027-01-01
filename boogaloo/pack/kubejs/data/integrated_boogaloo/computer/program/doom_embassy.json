@@ -1,0 +1,109 @@
+{
+  "type": "adventure",
+  "title": "program.integrated_boogaloo.doom_embassy.title",
+  "start": "start",
+  "nodes": {
+    "start": {
+      "text": "A green crest fills the screen. Under it, an envoy in a grey suit folds his hands.\n\n\"His Majesty offers terms. You surrender the Infinity Gauntlet. In return he lets you keep the arm. Your answer?\"",
+      "choices": [
+        {
+          "text": "No",
+          "goto": "refuse"
+        },
+        {
+          "text": "Tell him what you really think",
+          "goto": "insult"
+        },
+        {
+          "text": "Offer him one Stone instead",
+          "goto": "bargain"
+        },
+        {
+          "text": "Ask Dr. T",
+          "goto": "ask"
+        }
+      ]
+    },
+    "ask": {
+      "text": "Dr. T types back in capitals. DON'T. GIVE. HIM. ANYTHING. Then, a second later: also ask if Latveria has a gift shop.\n\nThe envoy waits.",
+      "choices": [
+        {
+          "text": "No",
+          "goto": "refuse"
+        },
+        {
+          "text": "Tell him what you really think",
+          "goto": "insult"
+        },
+        {
+          "text": "Offer him one Stone instead",
+          "goto": "bargain"
+        }
+      ]
+    },
+    "refuse": {
+      "text": "\"No,\" you type. The envoy nods as if he expected nothing else.\n\n\"His Majesty will collect it himself, then. He asks that you be home tonight.\"",
+      "ending": "refused",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/refused"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/answered"
+        }
+      ]
+    },
+    "insult": {
+      "text": "You type something about the mask. Then something about the cape. You're quite proud of the one about Latverian cooking.\n\nThe envoy's face does not move. \"I will pass that on word for word.\"",
+      "choices": [
+        {
+          "text": "Keep going",
+          "goto": "insult_more"
+        },
+        {
+          "text": "Stop there",
+          "goto": "insulted"
+        }
+      ]
+    },
+    "insult_more": {
+      "text": "You keep going. Dr. T sends a single thumbs up and then logs off very quickly.\n\nThe envoy writes it all down. \"His Majesty will want to hear these in person.\"",
+      "choices": [
+        {
+          "text": "Good",
+          "goto": "insulted"
+        }
+      ]
+    },
+    "insulted": {
+      "text": "The crest flickers. Somewhere, a very large door slams.\n\n\"Tonight,\" the envoy says, and the window closes on its own.",
+      "ending": "insulted",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/insulted"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/answered"
+        }
+      ]
+    },
+    "bargain": {
+      "text": "You offer one Stone. Just one. The envoy considers it for a long moment.\n\n\"His Majesty accepts. A Doombot will collect it at nightfall.\" He smiles for the first time, which is worse.",
+      "ending": "bargained",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/bargained"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:doom/answered"
+        }
+      ]
+    }
+  }
+}

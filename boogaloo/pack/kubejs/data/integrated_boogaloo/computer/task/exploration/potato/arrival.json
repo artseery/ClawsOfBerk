@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_arrival.title",
+  "description": "task.integrated_boogaloo.potato_arrival.description",
+  "showcase": [
+    "@entity:boogaloo_core:potato_ant",
+    "@item:reimaginingpotatoes:poisonous_potato_plant"
+  ],
+  "icon": "boogaloo_core:potato_ant_spawn_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 1,
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "shape": "hexagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "reimaginingpotatoes:enter_the_potato",
+      "description": "task.integrated_boogaloo.potato_arrival.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:potato_ant"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    }
+  ]
+}

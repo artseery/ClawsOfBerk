@@ -1,0 +1,16 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "minecraft:beacon"
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:iron_block",
+      "count": 9
+    }
+  ],
+  "chance": 0.8
+}

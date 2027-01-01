@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_juggernaut.title",
+  "description": "task.integrated_boogaloo.super_serums_juggernaut.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_cyttorak_avatar_cain_marko"
+  ],
+  "icon": "integrated_superheroes:syringe_cyttorak_avatar_cain_marko",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 17,
+  "position": {
+    "x": 9,
+    "y": 0
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_juggernaut"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_juggernaut",
+      "description": "task.integrated_boogaloo.super_serums_juggernaut.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

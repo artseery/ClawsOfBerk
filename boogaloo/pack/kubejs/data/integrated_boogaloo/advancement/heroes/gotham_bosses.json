@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "penguin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "thematic:penguin_boss"
+            }
+          }
+        ]
+      }
+    },
+    "two_face": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "thematic:twoface_boss"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "penguin"
+    ],
+    [
+      "two_face"
+    ]
+  ]
+}

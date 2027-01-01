@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_maul"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " Q ",
+    "WBC"
+  ],
+  "key": {
+    "Q": {
+      "item": "antarchy:queen_scale"
+    },
+    "W": {
+      "item": "antarchy:manticore_wing"
+    },
+    "B": {
+      "item": "pastel:bedrock_boots"
+    },
+    "C": {
+      "item": "marvellegacy:cloth_black"
+    }
+  },
+  "result": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darth_maul"
+    },
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "forEntity": "createcybernetics:hogboy",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 24.0,
+        "minecraft:generic.attack_damage": 4.0,
+        "minecraft:generic.knockback_resistance": 0.15
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityCyberneticsHogBoyBarter",
+            "slot": 1,
+            "cooldown": 60,
+            "barterTicks": 60
+        }
+    ]
+}

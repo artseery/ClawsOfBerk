@@ -1,0 +1,95 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Someone lives here\", \"color\": \"light_purple\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"A tower of licorice...\", \"color\": \"dark_purple\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:structure",
+          "structure": "alexscaves:licowitch_tower",
+          "pos": [
+            "{blockPosX}-14",
+            "{blockPosY}-1",
+            "{blockPosZ}-11"
+          ],
+          "delay": 10
+        },
+        {
+          "type": "lucky:command",
+          "command": "/fill {blockPosX}-14 {blockPosY}-1 {blockPosZ}-11 {blockPosX}+13 {blockPosY}+29 {blockPosZ}+11 minecraft:air replace minecraft:structure_block",
+          "delay": 15
+        },
+        {
+          "type": "lucky:command",
+          "command": "/fill {blockPosX}-14 {blockPosY}-1 {blockPosZ}-11 {blockPosX}+13 {blockPosY}+29 {blockPosZ}+11 minecraft:air replace minecraft:jigsaw",
+          "delay": 15
+        },
+        {
+          "type": "lucky:command",
+          "command": "/fill {blockPosX}-14 {blockPosY}-1 {blockPosZ}-11 {blockPosX}+13 {blockPosY}+29 {blockPosZ}+11 minecraft:air replace minecraft:structure_block",
+          "delay": 75
+        },
+        {
+          "type": "lucky:command",
+          "command": "/fill {blockPosX}-14 {blockPosY}-1 {blockPosZ}-11 {blockPosX}+13 {blockPosY}+29 {blockPosZ}+11 minecraft:air replace minecraft:jigsaw",
+          "delay": 75
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX} {blockPosY}+12 {blockPosZ}+7 {LootTable:\"alexscaves:chests/licowitch_tower\"}",
+          "delay": 12
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX}+3 {blockPosY}+12 {blockPosZ} {LootTable:\"alexscaves:chests/licowitch_tower\"}",
+          "delay": 12
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX}-10 {blockPosY}+18 {blockPosZ}-2 {LootTable:\"alexscaves:chests/licowitch_tower\"}",
+          "delay": 12
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX}-1 {blockPosY}+18 {blockPosZ} {LootTable:\"alexscaves:chests/licowitch_tower\"}",
+          "delay": 12
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX}+3 {blockPosY}+18 {blockPosZ}-6 {LootTable:\"alexscaves:chests/licowitch_tower\"}",
+          "delay": 12
+        },
+        {
+          "type": "lucky:command",
+          "command": "/data merge block {blockPosX}+1 {blockPosY}+23 {blockPosZ}-3 {LootTable:\"alexscaves:chests/licowitch_tower_secret\"}",
+          "delay": 12
+        }
+      ]
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "alexscaves:licowitch",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}+2",
+        "{blockPosZ}"
+      ],
+      "delay": 40
+    }
+  ]
+}

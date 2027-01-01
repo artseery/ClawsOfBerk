@@ -1,0 +1,115 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_anvil",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_dingot",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_pingot",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_dubstep",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_mickerson",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_shield",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_heart",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_biome",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_end_portal",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_sated_chest",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_nether_portal",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_quiver",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_house",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_enchanting_table",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "inventorypets:pet_brewing_stand",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_magnet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_lucky_block",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_monolith",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_dimensional_door",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_apple_cow",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_fairie",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

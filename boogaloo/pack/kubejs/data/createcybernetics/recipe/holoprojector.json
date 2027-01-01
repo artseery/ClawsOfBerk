@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "L": {
+      "item": "oritech:enderic_lens"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "TLT",
+    "TRT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:holoprojector"
+  }
+}

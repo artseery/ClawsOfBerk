@@ -1,0 +1,16 @@
+{
+  "sender": "boogaloo@antmail.com",
+  "sender_display": "Electric Boogaloo",
+  "sender_avatar_entity": "electric_boogaloo:electric_boogaloo",
+  "subject": "Hello nayber",
+  "body": "We are having a danse party at yor house tonite. Pleez leev the door open. Yoo do not need to bring snaks. Just bring yor hed.\n\nSinseerly,\nElectric Boogaloo",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:boogaloo/day_three",
+    "delay_minutes": 10
+  },
+  "deliver_window": {
+    "from": 9000,
+    "to": 13000
+  }
+}

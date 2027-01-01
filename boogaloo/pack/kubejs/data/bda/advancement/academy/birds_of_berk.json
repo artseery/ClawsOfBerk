@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "crow": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "bda:crow"
+        }
+      }
+    },
+    "seagull": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "bda:seagull"
+        }
+      }
+    },
+    "songbird": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "bda:songbird"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crow"
+    ],
+    [
+      "seagull"
+    ],
+    [
+      "songbird"
+    ]
+  ],
+  "sends_telemetry_event": false,
+  "parent": "bda:academy/berks_livestock"
+}

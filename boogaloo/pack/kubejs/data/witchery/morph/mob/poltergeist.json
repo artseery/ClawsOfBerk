@@ -1,0 +1,39 @@
+{
+    "forEntity": "witchery:poltergeist",
+    "tickMode": "client_strict",
+    "variantNbtStrip": [
+        "Origin",
+        "UuidMap"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "traitProjectileImmunity"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityWitcheryHaunt",
+            "slot": 1,
+            "hits": 5,
+            "hitInterval": 3,
+            "speed": 0.9,
+            "damage": 20.0,
+            "radius": 1.4,
+            "cooldown": 140,
+            "soundEventId": "minecraft:entity.vex.charge"
+        }
+    ]
+}

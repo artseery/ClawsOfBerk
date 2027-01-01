@@ -1,0 +1,13 @@
+{
+  "command": "jackin",
+  "aliases": [
+    "jack-in"
+  ],
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ]
+  },
+  "action": "boogaloo_core:jackin",
+  "once": false
+}

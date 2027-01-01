@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_spawns",
+  "spawners": [
+    {
+      "minCount": 1,
+      "type": "celestisynth:star_monolith",
+      "weight": 1,
+      "maxCount": 1
+    }
+  ],
+  "biomes": [
+    "antarchy:dream_dunes",
+    "antarchy:lucid_pools",
+    "antarchy:nightmare_wastes",
+    "antarchy:umbral_hills",
+    "antarchy:magnetic_caves"
+  ]
+}

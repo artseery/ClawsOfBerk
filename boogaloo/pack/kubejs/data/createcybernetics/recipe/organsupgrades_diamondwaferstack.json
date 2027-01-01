@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "minecraft:gold_nugget"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "V": {
+      "item": "minecraft:black_dye"
+    },
+    "B": {
+      "item": "minecraft:blue_dye"
+    },
+    "R": {
+      "item": "minecraft:red_dye"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    },
+    "a": {
+      "item": "oritech:silicon_wafer"
+    }
+  },
+  "pattern": [
+    "aa aD",
+    "DE ED",
+    " W W ",
+    " RWB ",
+    " WVW "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:organsupgrades_diamondwaferstack"
+  }
+}

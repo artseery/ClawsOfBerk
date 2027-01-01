@@ -1,0 +1,643 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "thematic:anim",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:bleed",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:blur",
+			"data": {
+				"Instant": false,
+				"Color": 16711422,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:confusion",
+			"data": {
+				"Instant": false,
+				"Color": 10079283,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:cripple",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:crushed_hand",
+			"data": {
+				"Instant": false,
+				"Color": 13222584,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:deadly_knuckles",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:disable",
+			"data": {
+				"Instant": false,
+				"Color": 10079283,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:doused",
+			"data": {
+				"Instant": false,
+				"Color": 10215450,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:fear",
+			"data": {
+				"Instant": false,
+				"Color": 3133786,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:flashed",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:frozen",
+			"data": {
+				"Instant": false,
+				"Color": 311039,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:gambit",
+			"data": {
+				"Instant": false,
+				"Color": 16434157,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:green_flashed",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:grounded",
+			"data": {
+				"Instant": false,
+				"Color": 11250603,
+				"Category": "neutral"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:hamstrung",
+			"data": {
+				"Instant": false,
+				"Color": 8003102,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:head_blocked",
+			"data": {
+				"Instant": false,
+				"Color": 10194175,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:hobbled",
+			"data": {
+				"Instant": false,
+				"Color": 13158608,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:hunted",
+			"data": {
+				"Instant": false,
+				"Color": 11538448,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:immobile",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:invaded",
+			"data": {
+				"Instant": false,
+				"Color": 8388736,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:jets_lit",
+			"data": {
+				"Instant": false,
+				"Color": 16747050,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:judgement",
+			"data": {
+				"Instant": false,
+				"Color": 3932011,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:kneeling",
+			"data": {
+				"Instant": false,
+				"Color": 13208122,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:kryptonian_guard",
+			"data": {
+				"Instant": false,
+				"Color": 16769696,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:kryptonian_wrath",
+			"data": {
+				"Instant": false,
+				"Color": 15216668,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:laughing",
+			"data": {
+				"Instant": false,
+				"Color": 11468602,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:life_steal",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:mind_virus",
+			"data": {
+				"Instant": false,
+				"Color": 12587050,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:molten",
+			"data": {
+				"Instant": false,
+				"Color": 16738816,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:motion",
+			"data": {
+				"Instant": false,
+				"Color": 11250603,
+				"Category": "neutral"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:myers_downed",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:myers_drained",
+			"data": {
+				"Instant": false,
+				"Color": 5898240,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:myers_dread",
+			"data": {
+				"Instant": false,
+				"Color": 3801088,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:myers_face",
+			"data": {
+				"Instant": false,
+				"Color": 5900810,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:prone",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:psychic_vulnerable",
+			"data": {
+				"Instant": false,
+				"Color": 10178513,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:questioning",
+			"data": {
+				"Instant": false,
+				"Color": 11468602,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:recharge",
+			"data": {
+				"Instant": false,
+				"Color": 16434157,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:red_flashed",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:reflex_slow",
+			"data": {
+				"Instant": false,
+				"Color": 16774916,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:retaliation",
+			"data": {
+				"Instant": false,
+				"Color": 14700624,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:scramble",
+			"data": {
+				"Instant": false,
+				"Color": 10079283,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:shock",
+			"data": {
+				"Instant": false,
+				"Color": 16774916,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:slayer_mark",
+			"data": {
+				"Instant": false,
+				"Color": 11540504,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:speed_blur",
+			"data": {
+				"Instant": false,
+				"Color": 16711422,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:speed_force",
+			"data": {
+				"Instant": false,
+				"Color": 16776960,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:speed_stun",
+			"data": {
+				"Instant": false,
+				"Color": 16774916,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:spider_signal",
+			"data": {
+				"Instant": false,
+				"Color": 16774358,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:spider_tracer",
+			"data": {
+				"Instant": false,
+				"Color": 15214652,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:stalked",
+			"data": {
+				"Instant": false,
+				"Color": 5900810,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:steadfast",
+			"data": {
+				"Instant": false,
+				"Color": 12632256,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:stun",
+			"data": {
+				"Instant": false,
+				"Color": 11250603,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:suffocate",
+			"data": {
+				"Instant": false,
+				"Color": 16767192,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:supine",
+			"data": {
+				"Instant": false,
+				"Color": 13154472,
+				"Category": "neutral"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:terror",
+			"data": {
+				"Instant": false,
+				"Color": 1706506,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:terror_resistance",
+			"data": {
+				"Instant": false,
+				"Color": 12040136,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:unrelenting_down",
+			"data": {
+				"Instant": false,
+				"Color": 9048080,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:unseen",
+			"data": {
+				"Instant": false,
+				"Color": 6293512,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:upright",
+			"data": {
+				"Instant": false,
+				"Color": 9048080,
+				"Category": "neutral"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:vital_points",
+			"data": {
+				"Instant": false,
+				"Color": 14033436,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:vulnerable",
+			"data": {
+				"Instant": false,
+				"Color": 11546714,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:wall_menace",
+			"data": {
+				"Instant": false,
+				"Color": 2763306,
+				"Category": "beneficial"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:web_blind",
+			"data": {
+				"Instant": false,
+				"Color": 15263976,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:web_electrified",
+			"data": {
+				"Instant": false,
+				"Color": 10147839,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:web_exposure",
+			"data": {
+				"Instant": false,
+				"Color": 16053492,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:web_marked",
+			"data": {
+				"Instant": false,
+				"Color": 15263976,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:web_streak",
+			"data": {
+				"Instant": false,
+				"Color": 16053492,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:weighed_down",
+			"data": {
+				"Instant": false,
+				"Color": 2763315,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:winded",
+			"data": {
+				"Instant": false,
+				"Color": 13214247,
+				"Category": "harmful"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "thematic:yellow_flashed",
+			"data": {
+				"Instant": false,
+				"Color": 16777215,
+				"Category": "harmful"
+			}
+		}
+	]
+}

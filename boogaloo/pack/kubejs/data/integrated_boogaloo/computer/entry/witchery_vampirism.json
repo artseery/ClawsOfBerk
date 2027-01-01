@@ -1,0 +1,36 @@
+{
+  "green_tint": false,
+  "type": "article",
+  "category": "general",
+  "folder": "integrated_boogaloo:witchcraft",
+  "sort_order": 160,
+  "title": "guide.integrated_boogaloo.entry.witchery_vampirism.title",
+  "subtitle": "guide.integrated_boogaloo.entry.witchery_vampirism.subtitle",
+  "cover_item": "witchery:wine_glass_blood",
+  "gallery": [
+    {
+      "item": "witchery:wine_glass"
+    },
+    {
+      "item": "witchery:coffin"
+    },
+    {
+      "item": "witchery:cage"
+    }
+  ],
+  "lookup": [],
+  "content": [
+    {
+      "text": "guide.integrated_boogaloo.entry.witchery_vampirism.body_1"
+    },
+    {
+      "display": "integrated_boogaloo:guide/turn_villager"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.witchery_vampirism.body_2"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.witchery_vampirism.body_3"
+    }
+  ]
+}

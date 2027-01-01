@@ -1,0 +1,35 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Boss Attack!!",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:hercules_beetle"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:toreterror"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:emperor_scorpion"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:kraken"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:brutalfly"
+    }
+  ],
+  "chance": 1.4
+}

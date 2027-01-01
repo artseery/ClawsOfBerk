@@ -1,0 +1,88 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_battle_beast.title",
+  "description": "task.integrated_boogaloo.hit_list_battle_beast.description",
+  "showcase": [
+    "@recipe:integrated_boogaloo:ritual/call_of_the_beast",
+    "@item:viltrumitecore:battle_beast_mace"
+  ],
+  "icon_entity": "viltrumitecore:battle_beast",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 320,
+  "position": {
+    "x": 2,
+    "y": 3
+  },
+  "shape": "octagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/viltrumite_squad"
+  ],
+  "objectives": [
+    {
+      "id": "defeat_beast",
+      "type": "stat",
+      "target": "viltrumitecore:battle_beast",
+      "stat_type": "entity_killed",
+      "description": "task.integrated_boogaloo.hit_list_battle_beast.defeat_beast",
+      "count": 1
+    },
+    {
+      "id": "mace",
+      "type": "item",
+      "target": "viltrumitecore:battle_beast_mace",
+      "description": "task.integrated_boogaloo.hit_list_battle_beast.mace",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:witchery_viltrumites"
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 25
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:toxic_caves"
+  ],
+  "spawners": {
+    "type": "opposing_force:gusher",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_deconstruct",
+  "inputs": [
+    {
+      "item": "createcybernetics:eyeupgrades_nightvision"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:glass_pane",
+      "count": 4
+    },
+    {
+      "id": "oritech:silicon",
+      "count": 3
+    }
+  ]
+}

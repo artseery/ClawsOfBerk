@@ -1,0 +1,39 @@
+{
+    "forEntity": "minecraft:vex",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.npc.AbstractVillager",
+            "distance": 8.0,
+            "farRunSpeed": 0.5,
+            "nearRunSpeed": 0.5
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityDash",
+            "speed": 1.4,
+            "durationTicks": 10,
+            "damage": 20.0,
+            "knockback": 0.6,
+            "radius": 1.5,
+            "breakBlocks": false,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.vex.charge",
+            "slot": 1
+        }
+    ]
+}

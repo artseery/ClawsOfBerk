@@ -1,0 +1,50 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_fusion_shrine.title",
+  "description": "task.integrated_boogaloo.pastel_fusion_shrine.description",
+  "showcase": [
+    "@item:pastel:fusion_shrine_basalt",
+    "@recipe:pastel:fusion_shrine_basalt"
+  ],
+  "icon": "pastel:fusion_shrine_basalt",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 8,
+  "position": {
+    "x": 6,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/cmy_pedestal"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:build_fusion_shrine",
+      "description": "task.integrated_boogaloo.pastel_fusion_shrine.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:clock",
+      "count": 1
+    },
+    {
+      "type": "antcoins",
+      "amount": 10
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_fusion_shrine"
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_fusion_shrine"
+    }
+  ],
+  "line_axis": "horizontal"
+}

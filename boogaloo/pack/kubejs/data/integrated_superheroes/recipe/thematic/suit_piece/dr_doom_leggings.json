@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_doom"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_leggings"
+  },
+  "ingredients": [
+    {
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "item": "thematic:advanced_technology"
+    },
+    {
+      "item": "witchery:infernal_animus"
+    },
+    {
+      "item": "marvellegacy:cloth_green"
+    },
+    {
+      "item": "integrated_superheroes:doombot_circuitry"
+    },
+    {
+      "item": "integrated_superheroes:latverian_sigil"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_leggings",
+    "components": {
+      "integrated_superheroes:suit": "thematic:dr_doom"
+    }
+  }
+}

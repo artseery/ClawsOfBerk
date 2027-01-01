@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "antarchy:bluestone_torch"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "E": {
+      "item": "mutantmonsters:endersoul_hand"
+    },
+    "C": {
+      "item": "minecraft:chorus_flower"
+    },
+    "a": {
+      "item": "alexscaves:telecore"
+    }
+  },
+  "pattern": [
+    "  C a",
+    "  PP ",
+    "CPEPC",
+    "PLP  ",
+    "TPC  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:brainupgrades_enderjammer"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A garden of strange ingredients!",
+        "color": "green"
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:item",
+      "item": "witchery:mutandis",
+      "count": 2
+    },
+    {
+      "type": "lucky:item",
+      "item": "witchery:belladonna_seeds",
+      "count": 2
+    },
+    {
+      "type": "lucky:item",
+      "item": "witchery:mandrake_seeds",
+      "count": 2
+    },
+    {
+      "type": "lucky:item",
+      "item": "witchery:wormwood_seeds",
+      "count": 2
+    }
+  ],
+  "chance": 1.05
+}

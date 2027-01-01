@@ -1,0 +1,54 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_fresh_out_of_the_shell.title",
+  "description": "task.integrated_boogaloo.dragon_academy_fresh_out_of_the_shell.description",
+  "showcase": [
+    "@item:iceandfire:dragonegg_red"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 423,
+  "position": {
+    "x": 3,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/position_four"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/hatched",
+      "description": "task.integrated_boogaloo.dragon_academy_fresh_out_of_the_shell.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cod",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "minecraft:chicken",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "minecraft:name_tag",
+      "count": 1
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "iceandfire:dragonegg_red",
+  "archive_entries": [
+    "integrated_boogaloo:iaf_dragons"
+  ]
+}

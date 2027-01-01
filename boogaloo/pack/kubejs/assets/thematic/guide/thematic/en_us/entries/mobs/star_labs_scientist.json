@@ -1,0 +1,37 @@
+{
+  "name": "S.T.A.R. Labs Scientists",
+  "category": "thematic:mobs",
+  "icon": "thematic:cosmic_treadmill",
+  "sort": 3,
+  "priority": 10,
+  "pages": [
+    "{#0000EE}SPAWN CONDITIONS:{/}\nAn unemployed Villager takes a [Cosmic Treadmill](thematic:decorative_blocks/dc_furniture#cosmic_treadmill) as its workstation.\n{#0000EE}BEHAVIOR:{/} Passive, Villager, Trader",
+    {
+      "type": "figure",
+      "name": "S.T.A.R. Labs Scientist",
+      "text": " ",
+      "entity": "thematic:star_labs_scientist"
+    },
+    {
+      "type": "figure",
+      "name": "Silas Stone",
+      "text": " ",
+      "entity": "thematic:star_labs_scientist"
+    },
+    {
+      "type": "text",
+      "title": "The Job",
+      "text": "Scientists are villagers with a job: a Cosmic Treadmill is their workstation, the way a lectern is a librarian's. Each treadmill employs one villager, who works and restocks there. Break it before trading and the villager loses the job.\n\nOne in twenty scientists is Silas Stone."
+    },
+    {
+      "type": "text",
+      "title": "Trades",
+      "text": "Each scientist offers 5 trades picked at random, fixed the first time you open its trades. Lightning Shards are in the pool, so check several scientists. Each offer has a limited number of uses (3 to 8) and restocks at the treadmill. Scientists never level up. Silas Stone has the same pool."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:lightning_shard",
+      "text": "Lightning Shards come from scientist trades and from beating Reverse Flash."
+    }
+  ]
+}

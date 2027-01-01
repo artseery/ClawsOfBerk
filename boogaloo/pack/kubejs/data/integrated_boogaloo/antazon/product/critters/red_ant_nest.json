@@ -1,0 +1,33 @@
+{
+  "name": "computer.integrated_boogaloo.product.critters.red_ant_nest.name",
+  "description": "computer.integrated_boogaloo.product.critters.red_ant_nest.description",
+  "category": "critters",
+  "tags": ["no_deals"],
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 100
+    }
+  ],
+  "thumbnail": {
+    "item": "antarchy:red_ant_nest"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:exploration/thoraxis/arrival"
+  ],
+  "unlock_mode": "all",
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 2,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "antarchy:red_ant_nest",
+      "count": 1
+    }
+  ]
+}

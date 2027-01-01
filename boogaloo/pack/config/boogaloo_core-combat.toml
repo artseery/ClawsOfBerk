@@ -1,0 +1,6 @@
+[combat_style]
+	#PLAYER_CHOICE: each player switches Better Combat on or off with the Toggle Combat Style key (Alt+B).
+	#ALWAYS_ON: Better Combat is on for everyone and the key does nothing.
+	#ALWAYS_OFF: Better Combat is off for everyone and the key does nothing.
+	#Allowed Values: PLAYER_CHOICE, ALWAYS_ON, ALWAYS_OFF
+	mode = "PLAYER_CHOICE"

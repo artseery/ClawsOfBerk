@@ -1,0 +1,14 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "YOU BEAT DARTH VADER",
+  "body": "My computer's back to normal and I'm still screaming!! Melbot wants to frame the wallpaper.\n\nOne small thing. Did the helmet come off? Did you see what's under it? Don't tell me. Actually tell me. No, don't.\n\nKeep that red crystal away from the lab, it hums at me.\n\nYour old friend,\nDr. T",
+  "wallpaper": {
+    "restore": true
+  },
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_superheroes:villains/vader",
+    "delay_minutes": 3
+  }
+}

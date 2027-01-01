@@ -1,0 +1,18 @@
+{
+  "sender": "vader@antmail.com",
+  "sender_display": "Lord Vader",
+  "sender_avatar_entity": "thematic:villain_vader",
+  "subject": "Coordinates confirmed",
+  "body": "Your answer has been noted.\n\nI am coming. Stay under the open sky. Hiding will only make it slower.",
+  "style": "hijacked",
+  "wallpaper": {
+    "id": "integrated_boogaloo:vader",
+    "force": true
+  },
+  "takeover": "integrated_boogaloo:vader_inbound",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:vader/answered",
+    "delay_seconds": 10
+  }
+}

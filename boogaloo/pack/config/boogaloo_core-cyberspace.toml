@@ -1,0 +1,49 @@
+[server_tower]
+	#FE per tick a Server Tower burns while someone is jacked in or connecting, for tiers 1, 2 and 3. An idle tower burns nothing but needs one tick's worth stored to accept a connection. The tower caps input at 20,000 FE/t and stores 1,000,000.
+	tier_draw_fe_per_tick = [500, 2000, 8000]
+
+[jack_in]
+	#How long the jackin terminal command takes to connect.
+	# Default: 10
+	# Range: 1 ~ 60
+	seconds = 10
+	#How far (blocks) the player can move from the computer while connecting before it aborts.
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	uplink_range = 6.0
+	#Require a Link Cable in hand to jack in.
+	require_link_cable = true
+	#Disable the Cybernetics hold-to-jack-in key, so the jackin terminal command is the only way in.
+	terminal_only = true
+
+[architecture]
+	#Real-time minutes before a tower's cyberspace dungeon can be rebuilt. It rebuilds on the next jack-in once this has passed and nobody is inside. Changing tier needs a rebuild too.
+	# Default: 20
+	# Range: 0 ~ 1440
+	reset_cooldown_minutes = 20
+	#Jigsaw depth of the dungeon for tiers 1, 2 and 3. Each step is one hall, crossroads or loot room.
+	tier_depth = [4, 6, 8]
+	#Loot table every Data Cache in the dungeon rolls, for tiers 1, 2 and 3.
+	tier_cache_loot_table = ["integrated_boogaloo:cyberspace/data_cache_t1", "integrated_boogaloo:cyberspace/data_cache_t2", "integrated_boogaloo:cyberspace/data_cache_t3"]
+
+[ice]
+	#ICE detection (percent) added for each code fragment mined.
+	# Default: 4
+	# Range: 0 ~ 100
+	detection_per_fragment = 4
+	#ICE detection added the first time a Data Cache is opened in a run.
+	# Default: 8
+	# Range: 0 ~ 100
+	detection_per_cache = 8
+	#Seconds between each passive +1% detection while inside, for tiers 1, 2 and 3. 0 turns it off.
+	tier_passive_seconds = [15, 10, 6]
+	#ICE health multiplier for tiers 1, 2 and 3.
+	tier_ice_health = [1.0, 1.75, 3.0]
+	#ICE spawned at each 25% of detection, for tiers 1, 2 and 3. Black ICE at 100% adds a Smasher.
+	tier_wave_size = [2, 3, 4]
+	#Once detection hits 100%, another wave arrives this often until you leave. 0 turns it off.
+	# Default: 45
+	# Range: 0 ~ 600
+	black_ice_repeat_seconds = 45
+	#Chance an ICE kill drops a microprogram, for tiers 1, 2 and 3.
+	tier_microprogram_drop_chance = [0.15, 0.25, 0.35]

@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_fry_cutter.title",
+  "description": "task.integrated_boogaloo.potato_fry_cutter.description",
+  "showcase": [
+    "@recipe:boogaloo_core:fry_cutter"
+  ],
+  "icon": "boogaloo_core:fry_cutter",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 8,
+  "position": {
+    "x": 3,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "boogaloo_core:fry_cutter",
+      "description": "task.integrated_boogaloo.potato_fry_cutter.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

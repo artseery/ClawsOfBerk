@@ -1,0 +1,74 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.witchery_brazier.title",
+  "description": "task.integrated_boogaloo.witchery_brazier.description",
+  "showcase": [
+    "@item:witchery:brazier",
+    "@recipe:witchery:brazier"
+  ],
+  "icon": "witchery:brazier",
+  "program": "integrated_boogaloo:witchcraft",
+  "category": "integrated_boogaloo:witchcraft",
+  "sort_order": 16,
+  "position": {
+    "x": 9,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:witchery_basics/necromancy"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "witchery:brazier",
+      "description": "task.integrated_boogaloo.witchery_brazier.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:witchery_necromancy"
+    }
+  ],
+  "line_axis": "horizontal"
+}

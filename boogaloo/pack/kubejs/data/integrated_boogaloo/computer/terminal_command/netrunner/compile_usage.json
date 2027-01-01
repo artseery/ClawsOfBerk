@@ -1,0 +1,13 @@
+{
+  "command": "compile",
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ]
+  },
+  "once": false,
+  "style": "error",
+  "output": [
+    "terminal.boogaloo_core.cyberspace.compile.usage"
+  ]
+}

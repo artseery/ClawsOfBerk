@@ -1,0 +1,84 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.iron_man_allies.title",
+  "description": "task.integrated_boogaloo.collection.iron_man_allies.description",
+  "icon": "marvel:war_machine_mark_1_chestplate",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 3,
+  "position": {
+    "x": 3,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "war_machine_mark_1_chestplate",
+      "type": "item",
+      "target": "marvel:war_machine_mark_1_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_allies.war_machine_mark_1_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "war_machine_mark_2_chestplate",
+      "type": "item",
+      "target": "marvel:war_machine_mark_2_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_allies.war_machine_mark_2_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_patriot_chestplate",
+      "type": "item",
+      "target": "marvel:iron_patriot_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_allies.iron_patriot_chestplate",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

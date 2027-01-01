@@ -1,0 +1,39 @@
+{
+  "type": "lucky:random",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "thematic:superman"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:supergirl"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:the_flash"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:wonder_woman"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:aquaman"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:shazam"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:martian_manhunter"
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:black_canary"
+    }
+  ]
+}

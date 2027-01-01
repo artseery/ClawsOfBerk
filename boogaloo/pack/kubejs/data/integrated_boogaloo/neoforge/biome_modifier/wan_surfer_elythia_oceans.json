@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:elythia_ocean",
+    "antarchy:elythia_coral_spikes",
+    "antarchy:elythia_beach",
+    "antarchy:conglomerate_shore",
+    "antarchy:arkrose_strand",
+    "antarchy:tidestone_lagoon"
+  ],
+  "spawners": {
+    "type": "wan_ancient_beasts:surfer",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

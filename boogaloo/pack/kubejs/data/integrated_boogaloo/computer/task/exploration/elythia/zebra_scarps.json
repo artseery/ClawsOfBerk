@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_zebra_scarps.title",
+  "description": "task.integrated_boogaloo.elythia_zebra_scarps.description",
+  "showcase": [
+    "@item:antarchy:zebra_stone"
+  ],
+  "icon": "antarchy:zebra_stone",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 40,
+  "position": {
+    "x": 8,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:zebra_scarps",
+      "description": "task.integrated_boogaloo.elythia_zebra_scarps.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

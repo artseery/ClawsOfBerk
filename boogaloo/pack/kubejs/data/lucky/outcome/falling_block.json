@@ -1,0 +1,286 @@
+{
+  "type": "lucky:random",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "minecraft:diamond_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "minecraft:emerald_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:happy_villager"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:block.grass.break"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "minecraft:gold_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:flame"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.ghast.shoot"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "minecraft:iron_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:large_smoke"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:block.fire.extinguish"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "minecraft:lapis_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:splash"
+          },
+          "count": 1000,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.player.swim"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "oritech:nickel_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:large_smoke"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:block.fire.extinguish"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "antarchy:titanium_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:large_smoke"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:block.fire.extinguish"
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:falling_block",
+          "nbt": {
+            "BlockState": {
+              "Name": "antarchy:uranium_block"
+            }
+          },
+          "pos": [
+            "{blockVecX}",
+            "{blockVecY}+7",
+            "{blockVecZ}"
+          ]
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:large_smoke"
+          },
+          "count": 500,
+          "delay": 45
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:block.fire.extinguish"
+          },
+          "delay": 45
+        },
+        {
+          "type": "lucky:effect",
+          "status_effect": {
+            "id": "alexscaves:irradiated",
+            "amplifier": 0,
+            "duration": 200
+          },
+          "delay": 45
+        }
+      ],
+      "weight": 1
+    }
+  ]
+}

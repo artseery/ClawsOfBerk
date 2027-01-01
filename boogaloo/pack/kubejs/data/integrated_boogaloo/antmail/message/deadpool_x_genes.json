@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "A cure with a side of chimichanga",
+  "body": "You stabbed a villager with a syringe and spun his blood in a centrifuge until X-Genes fell out. He said \"hrmm.\" Pretty sure that means thank you. Those go into my Weapon X syringe. They tortured me for weeks for my healing factor and you get yours with a chimichanga. Im not mad. Im not. They just could've offered me a chimichanga.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/has_x_genes",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

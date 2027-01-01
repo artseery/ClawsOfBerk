@@ -1,0 +1,32 @@
+{
+  "name": "computer.integrated_boogaloo.product.gear.miners_dream.name",
+  "description": "computer.integrated_boogaloo.product.gear.miners_dream.description",
+  "category": "gear",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 250
+    }
+  ],
+  "thumbnail": {
+    "item": "miners_dream:miners_dream"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:start_here/miners_dream"
+  ],
+  "unlock_mode": "all",
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 3,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "miners_dream:miners_dream",
+      "count": 1
+    }
+  ]
+}

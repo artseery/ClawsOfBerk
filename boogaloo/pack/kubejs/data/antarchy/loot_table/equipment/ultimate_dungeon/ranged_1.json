@@ -1,0 +1,284 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:tigers_eye_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:tigers_eye_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:tigers_eye_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:tigers_eye_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_jean_grey.title",
+  "description": "task.integrated_boogaloo.super_serums_jean_grey.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_telekinesis_jean_grey"
+  ],
+  "icon": "integrated_superheroes:syringe_telekinesis_jean_grey",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 44,
+  "position": {
+    "x": 16,
+    "y": 1
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_jean_grey"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_jean_grey",
+      "description": "task.integrated_boogaloo.super_serums_jean_grey.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

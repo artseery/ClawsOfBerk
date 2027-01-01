@@ -1,0 +1,39 @@
+{
+  "name": "Technology",
+  "category": "thematic:getting_started",
+  "icon": "thematic:technology",
+  "sort": 5,
+  "pages": [
+    "Technology is the final step you will need before making the [Suit Bench](getting_started/suit_bench). It is also used to craft various characters and gadgets in the mod.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:technology",
+      "recipe2": "thematic:advanced_technology"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:queen_tech",
+      "recipe2": "thematic:wayne_tech"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:alien_tech",
+      "recipe2": "thematic:stark_tech"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:luthor_tech",
+      "recipe2": "thematic:future_tech"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:pym_tech"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:basic_ai_chip"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

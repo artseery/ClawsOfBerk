@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_hot_potato.title",
+  "description": "task.integrated_boogaloo.potato_hot_potato.description",
+  "showcase": [
+    "@recipe:boogaloo_core:hot_potato_launcher"
+  ],
+  "icon": "boogaloo_core:hot_potato_launcher",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 12,
+  "position": {
+    "x": 2,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "boogaloo_core:hot_potato_launcher",
+      "description": "task.integrated_boogaloo.potato_hot_potato.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 60
+    }
+  ]
+}

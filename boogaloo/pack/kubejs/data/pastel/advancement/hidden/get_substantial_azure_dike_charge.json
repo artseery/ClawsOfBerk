@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "max_azure_dike_charge": {
+      "trigger": "pastel:azure_dike_charge_change",
+      "new_charges": {
+        "min": 30
+      }
+    },
+    "gotten_previous": {
+      "trigger": "databank:has_advancement",
+      "conditions": {
+        "advancement": "pastel:midgame/collect_azurite"
+      }
+    }
+  }
+}

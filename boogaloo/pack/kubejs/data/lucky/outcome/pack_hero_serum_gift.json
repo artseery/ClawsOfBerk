@@ -1,0 +1,48 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.1,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Still warm. Don't ask.\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Unlabelled Syringe\", \"color\": \"light_purple\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_martian_jonn_jonzz"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_shazam_billy_batson"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_atlantean_arthur_curry"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_amazon_diana_prince"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_sonic_dinah_lance"
+        },
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_compound_v_homelander"
+        }
+      ]
+    }
+  ]
+}

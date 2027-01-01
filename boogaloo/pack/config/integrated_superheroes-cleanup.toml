@@ -1,0 +1,114 @@
+#Removed items are hidden from JEI and creative tabs, their recipes are dropped, they turn into their replacement
+#(or vanish) in loot and inventories, and their ores stop generating. Changes apply after a restart.
+[removals]
+	#Infinity Gauntlet's own gauntlets and stones become this mod's.
+	infinityGauntletDuplicates = true
+	#Infinity Gauntlet's uru becomes Marvel's uru ingot; raw uru, uru ore, the uru star, the smithing template and the netherite stick are removed.
+	uruMaterials = true
+	#Infinity Gauntlet's Mjolnir becomes Marvel's and its Sceptre becomes the Mind Stone; the Cosmi Rods, Stone Tracker and Suit-Case are removed.
+	infinityGauntletExtras = true
+	#Marvel's titanium becomes Antarchy titanium.
+	titanium = true
+	#Palladium ingots and blocks become netherite; the rest of palladium is removed. The Palladium Arc Reactor becomes the Netherite Arc Reactor.
+	palladium = true
+	#Proto-adamantium becomes adamantium.
+	protoAdamantium = true
+	#Hydra bricks, slabs, stairs, walls and lamps are removed.
+	hydraBricks = true
+	#Marvel's syringe, reinforced leather, web shooter and web fluid give way to Marvel Legacy's. Legacy's empty syringe draws villager blood.
+	legacyMerge = true
+	#Hide the items suits hand out for their abilities (claws, blasts, repulsors, the drill and so on) from JEI and creative tabs.
+	hideSuitAbilityItems = true
+	#Thematic only: its vibranium, adamantium, carbonadium, gold-titanium, titanium, fabrics, reinforced leather, vials,
+	#mutant genes and pym tech become the Marvel, Marvel Legacy or Antarchy versions. Silver becomes Ice and Fire silver
+	#(iron without Ice and Fire) and electrum becomes Oritech electrum (gold without Oritech). Their Thematic ores stop generating.
+	thematicMerges = true
+	#Thematic only: cut its extra materials. Tin and crimson iron become copper; magnesium, dark iron and steel become iron;
+	#amazonium becomes gold; promethium becomes Oritech prometheum (netherite without Oritech); krypt steel becomes netherite;
+	#hardened steel becomes titanium; kevlar becomes black cloth; peridot becomes emerald; ruby, scarlet emerald, blood diamond
+	#and ruby quartz become Antarchy blood crystal (redstone without Antarchy, and their ores stop); sapphire becomes Antarchy
+	#bluestone (lapis without Antarchy); nth metal becomes Antarchy antimetal (iron without Antarchy); infernal fossil becomes
+	#Nether Expansion fossil fuel (blaze powder without it); thunder-infused rock and electrolytic solution become Lightning Shards;
+	#concentrated carbon becomes a coal block; white dwarf star alloy becomes uru; dark quartz becomes quartz; fibers become string;
+	#plates become the ingot they're pressed from (the Plate Press, Alloy Smelter and Centrifuge are retired).
+	#The Leather Jacket becomes a black leather chestplate, dog tags a name tag, the magnifying glass and batnoculars a spyglass,
+	#the voice changer a note block, the blueprint paper, and alien blood vials and splatters become Alien Blood.
+	#Limestone becomes diorite and slate becomes deepslate. The diamond cube, bat wing, mysterious acid, gamma sample, Cyclops
+	#visors, ancient relic, plasma ball, lobster thermidor, cosmic debris, the unused emotion shards, the blue, rose and smoky
+	#quartz families, fiber clusters and the shapes of every cut material are removed. Compound V is made with diamond blocks.
+	#Thematic's starter suits still charge diamond cubes and reinforced leather in their tier costs, so they stay off.
+	thematicExtras = true
+	#Thematic only: its suits are made at Marvel's Suit Table and reskinned in the table's Variants tab.
+	#Thematic's Suit Bench and its recipes are retired, and the Book of Champions is removed.
+	thematicSuitTable = true
+	#Thematic only: its cash (bills, money stacks, wallets, the cash register and the Lexcoin, Queencoin and Waynecoin) is removed.
+	#Criminals stop dropping cash.
+	thematicMoney = true
+	#Thematic only: its copies of things Marvel already has are removed. Its two Mjolnirs become Marvel's, its
+	#Captain America shield becomes the vibranium shield and Deadpool's katana becomes Marvel's. The Entombed Mjolnir,
+	#the Iron Man helmet, the Hydra spawn eggs and its Thor, Iron Man, War Machine, Ant-Man, Wasp, Winter Soldier and
+	#Killmonger suits are removed, since Marvel has its own.
+	thematicDuplicates = true
+	#Thematic and Oritech only: Thematic's tech parts become Oritech components. Technology becomes the Processing Unit;
+	#Advanced Technology, the Basic A.I. Chip and Wayne, Queen and Stark Tech become the Advanced Computing Engine;
+	#Luthor Tech and Alien Tech become the Super A.I. Chip; carbon fiber becomes Carbon Fibre Strands.
+	thematicTech = true
+	#Thematic only, off by default: flavour swaps onto other mods' materials. With Alex's Caves, kryptonite becomes uranium
+	#(its ores stop), filled ooze canisters become toxic paste (empty canisters are removed and ooze lakes stop) and the radioactive
+	#barrel becomes a waste drum. With the Immersive Vehicles official pack, the car wheel becomes a medium wheel. With Ice and Fire,
+	#the Atlantean plate becomes blue sea serpent scales and the nth feather becomes a stymphalian bird feather. With Pastel, cosmic
+	#debris becomes star fragments and its block becomes a stardust block. The chili pot and the storage network's data cores,
+	#upgrade cards, terminal link and construction projector are removed.
+	thematicPackSwaps = true
+	#Thematic only, off by default: its decor that another installed mod already has becomes that mod's block. Tuff blocks become
+	#vanilla's; basalt and calcite bricks, tiles and polished blocks become Pastel's; soul sandstone, the nether brick pillar and
+	#netherite slabs and stairs become Nether Expansion's; plain terracotta slabs and stairs and the driftwood set become Dimensional
+	#Doors'; plain wallpapers, frosted and dirty glass, barbed wire, the desk bell and life preserver become Abyssal Decor's; steel
+	#doors and trapdoors become Malisis Doors'; candelabras, candlesticks, the blackboard, globe and clock become Supplementaries';
+	#kitchen, bathroom, lamps, ceiling lights, couches and wooden chairs, tables and crates become Refurbished Furniture's; TVs become
+	#Vista's; the willow set becomes Nature's Spirit's; concrete and wool slabs and stairs become VanillaBackport's. The soul brazier,
+	#soul lamp post, creeping schist, ammo bench and arcane workbench are removed, and criminal spawn eggs and technical blocks are hidden.
+	thematicDecor = true
+	#Thematic only: removes its filler blocks. Its storage network (Batcomputer, Holo Console, Core Array, Satellite Uplink,
+	#Signal Relay, drives, ports, conduits and cards), the Quantum Tunnel, the Police Box, the Ghostbusters sign and soul, the Jedi and
+	#Sith archives and holocrons, the Star Wars logo, every movie poster, neon lights and pillars, cement, frosted, dirty and borderless
+	#glass, the coloured quartz families, ore and metal slabs, stairs and walls, concrete, wool, terracotta and shingle slabs and stairs,
+	#shingles, plank panels and pillars, the charred and driftwood sets, brick, sandy brick, obsidian, crying obsidian and dripstone
+	#variants, and the holiday and horror decorations. Swaps from the other cleanup groups still win over these removals.
+	thematicBloat = true
+
+[creative]
+	#Show Marvel, Marvel Legacy, Infinity Gauntlet and this mod in one creative tab, grouped by kind. JEI follows the same order.
+	unifiedTab = true
+	#Hide suits that can only be made by swapping looks at the Suit Table, and their pieces, from JEI and EMI.
+	#They stay in the creative tab and in the Suit Table's Variants tab.
+	hideVariants = true
+	#Hide serum heroes' Thematic costume suits from JEI and EMI. Every one of them is a look you can pick with /heroskin.
+	#Marvel and Marvel Legacy hero suits stay visible and craftable.
+	hideSerumCostumes = true
+
+#Catalog cleanup only hides entries and disables recipes; existing inventory items are never removed. Restart after changes.
+[catalog]
+	ultronRequiresIronMan = true
+	hideUnusedStations = true
+	cosmeticMerges = true
+	retireLegacyGadgets = true
+	#Master switch for catalog cleanup, including the cosmetic/serum viewer filters below creative. False restores the previous recipes and entries.
+	enabled = true
+	#Hide reviewed cosmetic or unsupported suits, including every component-based armor piece.
+	hideInertCostumes = true
+	#Hide Sub-Zero's axe, hammer and sword, and the reviewed Lantern constructs. Crafted gadgets and arrows stay visible.
+	hideGeneratedEquipment = true
+	#Hide decorative comic cover block items. Does not affect guides or their recipes.
+	hideComicCovers = true
+	#Disable recipes producing reviewed cosmetic/inert suits and their armor pieces. False restores these recipes independently of JEI visibility.
+	disableCostumeRecipes = true
+	#Disable direct crafting of ability-generated equipment. Powers can still create it.
+	disableGeneratedEquipmentRecipes = true
+	#Exact suit IDs excluded from catalog retirement and cosmetic viewer filtering. Add suits here when developing abilities. Also protects their armor pieces.
+	keepSuits = []
+	#Additional exact suit IDs to hide and disable recipes for; keepSuits takes priority. Functional Steel and Talia are not retired by default.
+	extraRetiredSuits = ["thematic:han_solo", "thematic:leia", "thematic:chewbacca", "thematic:lando", "thematic:padme", "thematic:poe_dameron", "thematic:finn", "thematic:jim_gordon", "thematic:alfred", "thematic:hush", "thematic:toyman", "thematic:myers_risen", "thematic:jason_voorhees_risen", "thematic:ghostface_risen", "thematic:sandman", "thematic:amanda", "thematic:dir_bones", "thematic:jimmy_olsen", "thematic:detective_chimp", "thematic:dr_midnite", "thematic:mr_miracle", "thematic:the_atom", "thematic:polkadot_man", "thematic:eddie", "thematic:onomatopoeia", "thematic:vertigo", "thematic:kano", "thematic:noob", "thematic:kotal", "thematic:havik", "thematic:chris_redfield", "thematic:john_marston", "thematic:indiana_jones", "thematic:spectre", "thematic:rick_grimes", "thematic:michonne", "thematic:abraham", "thematic:andrea", "thematic:carl_grimes", "thematic:ezekiel", "thematic:glenn", "thematic:jesus", "thematic:lee", "thematic:maggie", "thematic:negan", "thematic:princess", "thematic:the_gov", "thematic:tyreese", "thematic:alpha", "thematic:beta"]
+	hideUncraftableWeapons = true
+	#Hide every Thematic suit that isn't in the integrated_superheroes:craftable_suits tag. Looks, skins and retired suits stay wearable through their commands.
+	hideUncraftableSuits = true

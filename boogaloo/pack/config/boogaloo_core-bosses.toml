@@ -1,0 +1,77 @@
+[damage_budget]
+	#Most health each boss can lose per window, after armor and every damage multiplier. Format: entity_id=amount
+	budgets = ["antarchy:king=60", "antarchy:queen=50", "antarchy:kraken=70", "antarchy:antzilla=60", "reimaginingpotatoes:mega_spud=45", "bda:red_death=65", "witchery:death=90", "dog:devourer_head=150", "boogaloo_core:herobrine=150", "antarchy:toreterror=30", "antarchy:hercules_beetle=45", "antarchy:brutalfly=35", "antarchy:emperor_scorpion=30", "antarchy:alpha_mantis=30", "iceandfire:hydra=30", "alexscaves:hullbreaker=30", "alexscaves:luxtructosaurus=100", "electric_boogaloo:electric_boogaloo=50", "witchery:lilith=40", "witchery:leonard=40", "minecraft:wither=60", "minecraft:ender_dragon=50", "integrated_superheroes:witherstorm=150"]
+	#Separate budget for melee hits from a player holding Big Bertha or a royal weapon forged from her (see bertha_weapons). These hits don't count against the boss's normal budget. Bosses not listed here put Bertha hits in the normal budget. Format: entity_id=amount
+	bertha_budgets = ["antarchy:king=400", "antarchy:queen=250", "antarchy:antzilla=300"]
+	#Items whose melee hits use the Bertha budget: Big Bertha and the royal weapons forged from her.
+	bertha_weapons = ["antarchy:big_bertha", "antarchy:big_betsy", "antarchy:big_antonia", "antarchy:royal_guardian_sword", "antarchy:royal_assailant_battleaxe"]
+	#Length of the rolling window in ticks.
+	# Default: 20
+	# Range: 1 ~ 1200
+	window_ticks = 20
+	#Budget increase for each extra player near the boss.
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	per_extra_player = 0.35
+	#Player count the budget stops scaling at.
+	# Default: 4
+	# Range: 1 ~ 64
+	max_scaled_players = 4
+	#Radius in blocks used to count players near the boss.
+	# Default: 64.0
+	# Range: 1.0 ~ 512.0
+	player_range = 64.0
+	#Share of damage past a cap that still lands. Applies to every boss cap: this budget and Herobrine's caps. 0 makes them hard limits.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	overflow_rate = 0.25
+	#Cap increase for each Infinity Stone the attacking player has found.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	per_stone = 0.25
+	#Players who have held a complete Infinity Gauntlet ignore every boss cap. Phase floors still apply.
+	gauntlet_uncaps = true
+	#How much of a boss's difficulty health multiplier, relative to Normal, also raises its caps. 1 keeps the fastest kill the same on every difficulty; lower makes harder difficulties take longer.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	difficulty_share = 0.75
+	#Budget for Conquest, the Viltrumite invasion boss. He's a fake player, so he can't go in the budgets list.
+	# Default: 60.0
+	# Range: 0.0 ~ 100000.0
+	conquest_budget = 60.0
+	#Bosses that keep their cap against players who have held a complete Infinity Gauntlet. For these, the Gauntlet multiplies the stone scaling instead of removing the cap. Format: entity_id=multiplier
+	gauntlet_multipliers = ["integrated_superheroes:witherstorm=2"]
+
+[player_hit_limit]
+	#Bosses whose single hits are limited against well-armored players.
+	attackers = ["antarchy:king", "antarchy:queen", "antarchy:kraken", "antarchy:antzilla", "integrated_superheroes:witherstorm", "boogaloo_core:herobrine", "boogaloo_core:herobrine_doppelganger", "dog:devourer_head", "dog:devourer_segment", "dog:devourer_tail"]
+	#Most of a player's max health these bosses can take within the window below. 1 turns the limit off.
+	# Default: 1.0
+	# Range: 0.05 ~ 1.0
+	max_health_fraction = 0.5
+	#Armor points a player needs for the limit to apply. Netherite is 20, Bedrock 32, Royal 36.
+	# Default: 24
+	# Range: 0 ~ 1024
+	min_armor = 24
+	#Ticks that hits from these bosses add up over before the limit resets, so a beam that hits several times counts as one attack. 1 limits each hit on its own.
+	# Default: 40
+	# Range: 1 ~ 1200
+	window_ticks = 40
+
+[boss_hits]
+	#Bosses whose hits on players always deal at least min_damage_fraction of their damage, however much armor, Protection or Resistance the player has. Antarchy's bosses get through armor on their own, so they don't belong here. Use entity_id=fraction to give one boss its own share. That share is kept through armor and Resistance too, not just Protection.
+	floor_attackers = ["bda:red_death", "iceandfire:hydra", "alexscaves:hullbreaker", "integrated_superheroes:witherstorm=0.4", "boogaloo_core:herobrine=0.35", "boogaloo_core:herobrine_doppelganger=0.35", "dog:devourer_head=0.3", "dog:devourer_segment=0.3", "dog:devourer_tail=0.3"]
+	#Share of a floor attacker's hit that always gets through armor, Protection and Resistance. 0 turns the floor off.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	min_damage_fraction = 0.15
+	#Bosses whose ability hits read a fixed damage value and skip difficulty scaling. Their non-melee hits get the same difficulty damage multiplier as mob attack damage.
+	difficulty_scaled_attackers = ["antarchy:toreterror", "reimaginingpotatoes:mega_spud", "integrated_superheroes:witherstorm", "bda:red_death"]
+
+[witherstorm_corndog]
+	#Least time in seconds one player's Infinity Corndog needs to bring the Witherstorm down from full health while its core is shielded, one entry per stage. 0 removes the limit for that stage. Extra players raise the limit by per_extra_player.
+	shielded_seconds = [180, 240, 360, 480, 600]
+	#How many times more damage per second gets through when the hit lands on the exposed core.
+	# Default: 4.0
+	# Range: 1.0 ~ 100.0
+	core_multiplier = 4.0

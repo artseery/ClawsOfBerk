@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_junkie.title",
+  "description": "task.integrated_boogaloo.cybernetics_junkie.description",
+  "icon": "createcybernetics:neuropozyne_autoinjector",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 7,
+  "position": {
+    "x": 1,
+    "y": 0
+  },
+  "availability": "automatic",
+  "shape": "diamond",
+  "requires": [
+    "integrated_boogaloo:cybernetics/neuropozyne"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "createcybernetics:cyberware/chrome_junkie",
+      "description": "task.integrated_boogaloo.cybernetics_junkie.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 2
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,24 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Under the Foundry",
+  "body": "Melbot has been printing the same picture ever since we got that thing out of him. An old factory half sunk into the ground, four big pods in the basement, and ULTRON written on every one of them in red pen. Craig is dropping off the map he made. @archive:integrated_boogaloo:survey_foundry\n\nIf Ultron's telling the truth, the last of him is asleep in one of those pods, waiting for the Stone. Please don't go. Or go, and tell me everything!!\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 8,
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/purged"
+  },
+  "conditions": {
+    "dimension": "minecraft:overworld"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "explorer_map": "thematic:foundry",
+        "dimension": "minecraft:overworld",
+        "name": "item.integrated_boogaloo.foundry_map"
+      }
+    ]
+  }
+}

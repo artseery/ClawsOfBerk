@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witchery"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "thematic:willpower_shard"
+    },
+    "L": {
+      "item": "thematic:green_lantern_logo"
+    },
+    "A": {
+      "item": "witchery:focused_will"
+    },
+    "B": {
+      "item": "thematic:willpower_battery"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "ABA",
+    "S S"
+  ],
+  "result": {
+    "id": "thematic:greenlanternring"
+  }
+}

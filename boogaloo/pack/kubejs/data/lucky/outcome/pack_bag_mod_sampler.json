@@ -1,0 +1,475 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A little bit of everything!",
+        "color": "aqua",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "oritech:nickel_ingot",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 6,
+                "max_inclusive": 12
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "oritech:energy_pipe",
+              "count": 8
+            },
+            {
+              "type": "lucky:item",
+              "item": "oritech:wrench"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "refinedstorage:cable",
+              "count": 8
+            },
+            {
+              "type": "lucky:item",
+              "item": "refinedstorage:1k_storage_disk"
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "ironchest:iron_chest"
+            },
+            {
+              "type": "lucky:item",
+              "item": "ironchest:copper_chest"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "pastel:topaz_shard",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "pastel:citrine_shard",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "pastel:amethyst_powder",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "witchery:mandrake_root",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 3
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "witchery:drop_of_luck"
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "alexscaves:caramel",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "alexscaves:lollipop_bunch"
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "iceandfire:pixie_dust",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "iceandfire:bestiary"
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "scguns:pistol_ammo_box"
+            },
+            {
+              "type": "lucky:item",
+              "item": "scguns:grenade",
+              "count": 2
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "vista:viewfinder"
+            },
+            {
+              "type": "lucky:item",
+              "item": "vista:cassette",
+              "count": 2
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "supplementaries:slingshot"
+            },
+            {
+              "type": "lucky:item",
+              "item": "supplementaries:bomb",
+              "count": 3
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "securitycraft:portable_radar"
+            },
+            {
+              "type": "lucky:item",
+              "item": "securitycraft:taser"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "travelersbackpack:magnet_upgrade"
+            },
+            {
+              "type": "lucky:item",
+              "item": "travelersbackpack:pickup_upgrade"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "tempad:time_steel",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "tempad:chronon_battery"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "replication:replica_ingot",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "replication:memory_chip"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "miners_dream:miners_dream",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          },
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "cartographers_quills:cartographers_quill",
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "transmog:transmogrification_table"
+            },
+            {
+              "type": "lucky:item",
+              "item": "transmog:void_fragment",
+              "count": 4
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "antarchy:duct_tape",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "antarchy:bug_spray"
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "wan_ancient_beasts:chisel"
+            },
+            {
+              "type": "lucky:item",
+              "item": "wan_ancient_beasts:hang_glider"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "netherexp:wisp_bottle",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "randomium:randomium_ore",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          },
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "dimdoors:rift_key"
+            },
+            {
+              "type": "lucky:item",
+              "item": "dimdoors:unstable_dimensional_door"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "weather2:weather_deflector",
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "marvel:pym_particle",
+              "count": 2
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "abyssal_decor:black_pearl",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 3
+          },
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "ironchest:iron_chest",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "ironchest:iron_to_gold_chest_upgrade"
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "alloy_forgery:polished_basalt_forge_controller"
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:polished_basalt",
+              "count": 16
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "tempad:chronon_battery"
+            },
+            {
+              "type": "lucky:item",
+              "item": "tempad:time_steel",
+              "count": 2
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:random",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "malisisdoorsreborn:hbm_vault_door"
+            },
+            {
+              "type": "lucky:item",
+              "item": "malisisdoorsreborn:saloon_door",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "malisisdoorsreborn:jail_door",
+              "count": 2
+            }
+          ],
+          "weight": 2
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "transmog:transmogrification_table"
+            },
+            {
+              "type": "lucky:item",
+              "item": "transmog:void_fragment",
+              "count": 4
+            }
+          ],
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

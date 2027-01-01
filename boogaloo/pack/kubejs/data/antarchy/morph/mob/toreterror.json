@@ -1,0 +1,58 @@
+{
+    "forEntity": "antarchy:toreterror",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityAntarchyToreterrorWaterCannon",
+            "range": 25.0,
+            "minSpeed": 1.5,
+            "count": 2,
+            "huge": false,
+            "cooldown": 10,
+            "slot": 1
+        },
+        {
+            "type": "abilityAntarchyToreterrorSpin",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.ToreterrorEntity",
+            "intMethods": {
+                "setAnimationState": 4
+            },
+            "triggerControllerName": "main_controller",
+            "triggerAnimName": "spin_attack_start",
+            "radius": 2.5,
+            "damage": 31.0,
+            "knockback": 0.8,
+            "cooldown": 60,
+            "soundEventId": "antarchy:toreterror_spin",
+            "slot": 2
+        },
+        {
+            "type": "abilityAntarchyToreterrorJumpShockwave",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.ToreterrorEntity",
+            "intMethods": {
+                "setAnimationState": 3
+            },
+            "triggerControllerName": "main_controller",
+            "triggerAnimName": "jump_attack",
+            "radius": 6.0,
+            "damage": 50.0,
+            "knockback": 1.2,
+            "selfMotion": true,
+            "selfMotionForward": 0.6,
+            "selfMotionUp": 1.15,
+            "cooldown": 100,
+            "soundEventId": "antarchy:toreterror_jump_up",
+            "slot": 3
+        }
+    ],
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.attack_damage": 9.0
+    }
+}

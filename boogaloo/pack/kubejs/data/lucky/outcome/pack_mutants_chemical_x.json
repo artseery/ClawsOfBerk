@@ -1,0 +1,14 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 0.2,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "minecraft:splash_potion",
+      "components": {
+        "minecraft:potion_contents": "mutantmonsters:chemical_x"
+      }
+    }
+  ]
+}

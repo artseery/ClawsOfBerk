@@ -1,0 +1,35 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Treasures from the deep!",
+        "color": "dark_aqua",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:item",
+      "item": "abyssal_decor:bellmetal_lantern",
+      "count": 2
+    },
+    {
+      "type": "lucky:item",
+      "item": "abyssal_decor:big_seabrass_sconce",
+      "count": 2
+    },
+    {
+      "type": "lucky:item",
+      "item": "abyssal_decor:black_pearl"
+    },
+    {
+      "type": "lucky:item",
+      "item": "abyssal_decor:ammonite",
+      "count": 2
+    }
+  ]
+}

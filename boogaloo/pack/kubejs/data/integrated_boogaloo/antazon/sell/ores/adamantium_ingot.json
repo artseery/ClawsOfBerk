@@ -1,0 +1,11 @@
+{
+  "item": "marvel:adamantium_ingot",
+  "value": 700,
+  "limit": 8,
+  "limit_reset": "minecraft_day",
+  "green_tint": false,
+  "unlock_tasks": [
+    "integrated_boogaloo:marvel_engineering/adamantium"
+  ],
+  "unlock_mode": "all"
+}

@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.marvel_engineering_vision.title",
+  "description": "task.integrated_boogaloo.marvel_engineering_vision.description",
+  "showcase": [
+    "@item:thematic:vision"
+  ],
+  "icon": "thematic:vision",
+  "program": "integrated_boogaloo:engineering",
+  "category": "integrated_boogaloo:engineering",
+  "sort_order": 92,
+  "position": {
+    "x": 4,
+    "y": 9
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:marvel_engineering/costumes"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "thematic:vision",
+      "description": "task.integrated_boogaloo.marvel_engineering_vision.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 300
+    }
+  ]
+}

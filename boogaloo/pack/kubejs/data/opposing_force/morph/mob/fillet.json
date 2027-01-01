@@ -1,0 +1,25 @@
+{
+  "forEntity": "opposing_force:fillet",
+  "tickMode": "client_strict",
+  "traits": [
+    {
+      "type": "traitWaterBreather"
+    },
+    {
+      "type": "traitSwimmer",
+      "swimMultiplier": 2.0,
+      "landMultiplier": 0.3
+    },
+    {
+      "type": "abilityDash",
+      "speed": 1.2,
+      "durationTicks": 6,
+      "damage": 20.0,
+      "knockback": 0.3,
+      "radius": 1.0,
+      "cooldown": 50,
+      "soundEventId": "minecraft:entity.fish.swim",
+      "slot": 1
+    }
+  ]
+}

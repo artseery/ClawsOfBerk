@@ -1,0 +1,36 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.marvel_engineering_costumes.title",
+  "description": "task.integrated_boogaloo.marvel_engineering_costumes.description",
+  "showcase": [
+    "@item:marvel:suit_table"
+  ],
+  "icon": "thematic:batman",
+  "program": "integrated_boogaloo:engineering",
+  "category": "integrated_boogaloo:engineering",
+  "sort_order": 90,
+  "position": {
+    "x": 2,
+    "y": 9
+  },
+  "shape": "hexagon",
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:marvel_engineering/workshop"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "marvel:suit_table",
+      "description": "task.integrated_boogaloo.marvel_engineering_costumes.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

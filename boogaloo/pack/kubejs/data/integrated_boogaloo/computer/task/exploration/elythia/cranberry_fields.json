@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_cranberry_fields.title",
+  "description": "task.integrated_boogaloo.elythia_cranberry_fields.description",
+  "showcase": [
+    "@item:antarchy:cranberry"
+  ],
+  "icon": "antarchy:cranberry",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 35,
+  "position": {
+    "x": 7,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:cranberry_fields",
+      "description": "task.integrated_boogaloo.elythia_cranberry_fields.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

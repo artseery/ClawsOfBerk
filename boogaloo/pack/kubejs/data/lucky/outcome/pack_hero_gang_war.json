@@ -1,0 +1,49 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "chance": 0.8,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} subtitle {\"text\": \"Wrong street, wrong night\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} title {\"text\": \"GANG WAR\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:penguin_criminal ~5 ~ ~",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:penguin_criminal_pistol ~5 ~ ~2",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:penguin_strong ~6 ~ ~-1",
+      "delay": 25
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:twoface_criminal ~-5 ~ ~",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:twoface_criminal_pistol ~-5 ~ ~-2",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:twoface_strong ~-6 ~ ~1",
+      "delay": 25
+    }
+  ]
+}

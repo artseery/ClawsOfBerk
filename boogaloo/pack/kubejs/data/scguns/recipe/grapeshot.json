@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "scguns:gunpowder_dust"
+    },
+    {
+      "item": "scguns:pebbles"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "scguns:grapeshot"
+  }
+}

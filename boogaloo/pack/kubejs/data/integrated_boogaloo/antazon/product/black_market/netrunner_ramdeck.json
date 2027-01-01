@@ -1,0 +1,43 @@
+{
+  "name": "computer.integrated_boogaloo.product.black_market.ramdeck.name",
+  "description": "computer.integrated_boogaloo.product.black_market.ramdeck.description",
+  "category": "black_market",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 400
+    }
+  ],
+  "thumbnail": {
+    "item": "createcybernetics:brainupgrades_ramdeck"
+  },
+  "unlock_commands": [
+    "integrated_boogaloo:netrunner/fence"
+  ],
+  "unlock_mode": "all",
+  "hidden_until_unlocked": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 1,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "createcybernetics:brainupgrades_ramdeck",
+      "count": 1
+    }
+  ],
+  "reviews": [
+    {
+      "id": "neo",
+      "author": "Neo",
+      "title": "computer.integrated_boogaloo.product.black_market.ramdeck.review.neo.title",
+      "body": "computer.integrated_boogaloo.product.black_market.ramdeck.review.neo.body",
+      "rating": 5,
+      "badge": "THE ONE"
+    }
+  ]
+}

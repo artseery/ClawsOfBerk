@@ -1,0 +1,74 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_roost_discoverer.title",
+  "description": "task.integrated_boogaloo.dragon_academy_roost_discoverer.description",
+  "showcase": [
+    "@item:bookofdragons:roost_controller"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 402,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/trail_tracker"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:roost_discoverer",
+      "description": "task.integrated_boogaloo.dragon_academy_roost_discoverer.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "glade",
+          "title": "item.bookofdragons.glade_roost_map",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "bookofdragons:glade_roost_map",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "wetland",
+          "title": "item.bookofdragons.wetland_roost_map",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "bookofdragons:wetland_roost_map",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "barrens",
+          "title": "item.bookofdragons.barrens_roost_map",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "bookofdragons:barrens_roost_map",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "bookofdragons:roost_controller"
+}

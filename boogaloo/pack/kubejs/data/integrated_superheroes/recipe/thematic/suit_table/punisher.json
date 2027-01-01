@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:punisher"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "minecraft:diamond_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:skeleton_skull"
+    },
+    {
+      "item": "scguns:armor_plate"
+    },
+    {
+      "item": "scguns:heavy_armor_plate"
+    },
+    {
+      "item": "scguns:combat_shotgun"
+    },
+    {
+      "item": "scguns:grenade"
+    },
+    {
+      "item": "scguns:molotov_cocktail"
+    },
+    {
+      "item": "scguns:stun_grenade"
+    },
+    {
+      "item": "marvellegacy:cloth_black"
+    },
+    {
+      "item": "marvellegacy:cloth_white"
+    }
+  ],
+  "results": {
+    "id": "thematic:punisher"
+  }
+}

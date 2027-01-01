@@ -1,0 +1,208 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.7,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"LEVEL UP!\", \"color\": \"green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/experience add {playerName} 30 levels"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:entity.player.levelup"
+      }
+    },
+    {
+      "type": "lucky:random",
+      "count": 3,
+      "duplicates": false,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:protection": 4
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:sharpness": 5
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:efficiency": 5
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:fortune": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:looting": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:unbreaking": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:mending": 1
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:power": 5
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:feather_falling": 4
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:silk_touch": 1
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:density": 5
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:breach": 4
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:wind_burst": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:swift_sneak": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:soul_speed": 3
+              }
+            }
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:enchanted_book",
+          "components": {
+            "minecraft:stored_enchantments": {
+              "levels": {
+                "minecraft:thorns": 3
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

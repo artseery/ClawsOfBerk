@@ -1,0 +1,45 @@
+{
+    "forEntity": "opposing_force:gusher",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.knockback_resistance": 0.5
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "traitDamageTypeImmunity",
+            "damageTypes": [
+                "opposing_force:acid"
+            ]
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "opposing_force:acid_charge",
+            "velocity": 1.0,
+            "inaccuracy": 1.0,
+            "soundEventId": "minecraft:entity.llama.spit",
+            "cooldown": 80,
+            "slot": 1,
+            "nativeAnimationState": 2,
+            "nativeAnimationTicks": 40
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 4.5,
+            "damage": 35.0,
+            "arcDegrees": 140.0,
+            "cooldown": 60,
+            "soundEventId": "minecraft:entity.ravager.attack",
+            "slot": 2,
+            "nativeAnimationState": 1,
+            "nativeAnimationTicks": 30
+        }
+    ]
+}

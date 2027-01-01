@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_resin.title",
+  "description": "task.integrated_boogaloo.potato_resin.description",
+  "showcase": [
+    "@recipe:reimaginingpotatoes:potato_refinery",
+    "@recipe:reimaginingpotatoes:toxic_resin"
+  ],
+  "icon": "reimaginingpotatoes:toxic_resin",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 3,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "reimaginingpotatoes:toxic_resin",
+      "description": "task.integrated_boogaloo.potato_resin.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

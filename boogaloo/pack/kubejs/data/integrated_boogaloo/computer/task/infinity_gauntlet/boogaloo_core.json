@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.gauntlet_boogaloo_core.title",
+  "description": "task.integrated_boogaloo.gauntlet_boogaloo_core.description",
+  "showcase": [
+    "@entity:electric_boogaloo:electric_boogaloo"
+  ],
+  "icon": "boogaloo_core:boogaloo_core",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 10,
+  "position": {
+    "x": 6,
+    "y": 0
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:big_bertha/big_bertha"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:gauntlet/has_boogaloo_core",
+      "description": "task.integrated_boogaloo.gauntlet_boogaloo_core.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "experience_levels",
+      "levels": 5
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:electric_boogaloo"
+    }
+  ],
+  "line_axis": "horizontal"
+}

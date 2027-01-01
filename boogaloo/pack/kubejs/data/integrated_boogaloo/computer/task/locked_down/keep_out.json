@@ -1,0 +1,79 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.locked_down_keep_out.title",
+  "description": "task.integrated_boogaloo.locked_down_keep_out.description",
+  "showcase": [
+    "@recipe:mffs:interdiction_matrix"
+  ],
+  "icon": "mffs:interdiction_matrix",
+  "program": "integrated_boogaloo:locked_down",
+  "category": "integrated_boogaloo:locked_down",
+  "sort_order": 24,
+  "position": {
+    "x": 7,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:locked_down/stay_charged",
+    "integrated_boogaloo:locked_down/keycards",
+    "integrated_boogaloo:engineering/atomic_forge"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "mffs:interdiction_matrix",
+      "description": "task.integrated_boogaloo.locked_down_keep_out.goal",
+      "count": 1
+    },
+    {
+      "id": "card",
+      "type": "item",
+      "target": "mffs:id_card",
+      "description": "task.integrated_boogaloo.locked_down_keep_out.card",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "line_axis": "horizontal"
+}

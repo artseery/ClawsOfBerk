@@ -1,0 +1,2471 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "pastel_bedrock_helmet",
+      "select": {
+        "items": [
+          "pastel:bedrock_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "pastel_bedrock_chestplate",
+      "select": {
+        "items": [
+          "pastel:bedrock_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "pastel_bedrock_leggings",
+      "select": {
+        "items": [
+          "pastel:bedrock_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "pastel_bedrock_boots",
+      "select": {
+        "items": [
+          "pastel:bedrock_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.explosion_knockback_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "pastel_ferocious_chestplate",
+      "select": {
+        "items": [
+          "pastel:ferocious_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.max_absorption",
+        "op": "add",
+        "value": 8
+      }
+    },
+    {
+      "id": "iceandfire_dragonsteel_fire_helmet",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_fire_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_fire_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_fire_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "iceandfire:generic.dragon_forge_speed",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_fire_leggings",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_fire_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_fire_boots",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_fire_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_ice_helmet",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_ice_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:cold_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_ice_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_ice_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:cold_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "iceandfire:generic.dragon_forge_speed",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_ice_leggings",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_ice_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:cold_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_ice_boots",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_ice_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:cold_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_lightning_helmet",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_lightning_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.03
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_lightning_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_lightning_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.03
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        },
+        {
+          "attribute": "iceandfire:generic.dragon_forge_speed",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_lightning_leggings",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_lightning_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.03
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_lightning_boots",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_lightning_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.05
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_base",
+          "value": 0.03
+        },
+        {
+          "attribute": "sinew:air_speed",
+          "op": "add",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_armor_red_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_red_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_red_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_red_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_red_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_red_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_red_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_red_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_bronze_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_bronze_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_bronze_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_bronze_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_bronze_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_bronze_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_bronze_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_bronze_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_gray_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_gray_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_gray_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_gray_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_gray_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_gray_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_gray_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_gray_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_green_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_green_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_green_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_green_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_green_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_green_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_green_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_green_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.burning_time",
+        "op": "multiply_total",
+        "value": -0.15
+      }
+    },
+    {
+      "id": "iceandfire_armor_blue_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_blue_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_blue_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_blue_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_blue_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_blue_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_blue_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_blue_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_white_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_white_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_white_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_white_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_white_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_white_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_white_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_white_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_sapphire_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_sapphire_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_sapphire_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_sapphire_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_sapphire_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_sapphire_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_sapphire_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_sapphire_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_silver_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_silver_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_silver_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_silver_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_silver_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_silver_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_silver_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_silver_boots"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 4
+      }
+    },
+    {
+      "id": "iceandfire_armor_electric_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_electric_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_electric_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_electric_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_electric_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_electric_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_electric_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_electric_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_amethyst_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_amethyst_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_amethyst_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_amethyst_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_amethyst_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_amethyst_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_amethyst_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_amethyst_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_copper_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_copper_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_copper_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_copper_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_copper_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_copper_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_copper_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_copper_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_black_helmet",
+      "select": {
+        "items": [
+          "iceandfire:armor_black_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_black_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:armor_black_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_black_leggings",
+      "select": {
+        "items": [
+          "iceandfire:armor_black_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_armor_black_boots",
+      "select": {
+        "items": [
+          "iceandfire:armor_black_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.movement_speed",
+        "op": "multiply_base",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "iceandfire_tide_blue_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_blue_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_blue_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_blue_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_blue_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_blue_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_blue_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_blue_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_bronze_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_bronze_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_bronze_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_bronze_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_bronze_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_bronze_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_bronze_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_bronze_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_deepblue_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_deepblue_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_deepblue_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_deepblue_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_deepblue_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_deepblue_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_deepblue_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_deepblue_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_green_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_green_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_green_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_green_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_green_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_green_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_green_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_green_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_purple_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_purple_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_purple_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_purple_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_purple_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_purple_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_purple_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_purple_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_red_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_red_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_red_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_red_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_red_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_red_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_red_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_red_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_teal_helmet",
+      "select": {
+        "items": [
+          "iceandfire:tide_teal_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_teal_chestplate",
+      "select": {
+        "items": [
+          "iceandfire:tide_teal_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_teal_leggings",
+      "select": {
+        "items": [
+          "iceandfire:tide_teal_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_tide_teal_boots",
+      "select": {
+        "items": [
+          "iceandfire:tide_teal_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "neoforge:swim_speed",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_solar_crystal_helmet",
+      "select": {
+        "items": [
+          "celestisynth:solar_crystal_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_solar_crystal_chestplate",
+      "select": {
+        "items": [
+          "celestisynth:solar_crystal_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        },
+        {
+          "attribute": "celestisynth:celestial_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_solar_crystal_leggings",
+      "select": {
+        "items": [
+          "celestisynth:solar_crystal_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_solar_crystal_boots",
+      "select": {
+        "items": [
+          "celestisynth:solar_crystal_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "op": "multiply_total",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_lunar_stone_helmet",
+      "select": {
+        "items": [
+          "celestisynth:lunar_stone_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.075
+        },
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_lunar_stone_chestplate",
+      "select": {
+        "items": [
+          "celestisynth:lunar_stone_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.075
+        },
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_lunar_stone_leggings",
+      "select": {
+        "items": [
+          "celestisynth:lunar_stone_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.075
+        },
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "op": "add",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "celestisynth_lunar_stone_boots",
+      "select": {
+        "items": [
+          "celestisynth:lunar_stone_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "op": "multiply_base",
+          "value": -0.075
+        },
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "op": "add",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_uru_helmet",
+      "select": {
+        "items": [
+          "infinity_gauntlet:uru_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_uru_chestplate",
+      "select": {
+        "items": [
+          "infinity_gauntlet:uru_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_uru_leggings",
+      "select": {
+        "items": [
+          "infinity_gauntlet:uru_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_uru_boots",
+      "select": {
+        "items": [
+          "infinity_gauntlet:uru_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_uru_slim_chestplate",
+      "select": {
+        "items": [
+          "infinity_gauntlet:uru_slim_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "lodestone:magic_resistance",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "infinity_gauntlet_eye_of_agamotto_chestplate",
+      "select": {
+        "items": [
+          "infinity_gauntlet:eye_of_agamotto_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:cooldown_reduction",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "lodestone:magic_proficiency",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_world_thread_helmet",
+      "select": {
+        "items": [
+          "dimdoors:world_thread_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_world_thread_chestplate",
+      "select": {
+        "items": [
+          "dimdoors:world_thread_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_world_thread_leggings",
+      "select": {
+        "items": [
+          "dimdoors:world_thread_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_world_thread_boots",
+      "select": {
+        "items": [
+          "dimdoors:world_thread_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_garment_of_reality_helmet",
+      "select": {
+        "items": [
+          "dimdoors:garment_of_reality_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 1.0
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_garment_of_reality_chestplate",
+      "select": {
+        "items": [
+          "dimdoors:garment_of_reality_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 1.0
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_garment_of_reality_leggings",
+      "select": {
+        "items": [
+          "dimdoors:garment_of_reality_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 1.0
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dimdoors_garment_of_reality_boots",
+      "select": {
+        "items": [
+          "dimdoors:garment_of_reality_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "op": "add",
+          "value": 1.0
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "oritech_exo_helmet",
+      "select": {
+        "items": [
+          "oritech:exo_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "oritech_exo_chestplate",
+      "select": {
+        "items": [
+          "oritech:exo_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "oritech_exo_leggings",
+      "select": {
+        "items": [
+          "oritech:exo_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "oritech_exo_boots",
+      "select": {
+        "items": [
+          "oritech:exo_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.step_height",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "mutantmonsters_mutant_skeleton_chestplate",
+      "select": {
+        "items": [
+          "mutantmonsters:mutant_skeleton_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:arrow_damage",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:draw_speed",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "mutantmonsters_mutant_skeleton_leggings",
+      "select": {
+        "items": [
+          "mutantmonsters:mutant_skeleton_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:arrow_damage",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:draw_speed",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "mutantmonsters_mutant_skeleton_boots",
+      "select": {
+        "items": [
+          "mutantmonsters:mutant_skeleton_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:arrow_damage",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:draw_speed",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "scguns_exo_suit_helmet",
+      "select": {
+        "items": [
+          "scguns:exo_suit_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "scguns_exo_suit_chestplate",
+      "select": {
+        "items": [
+          "scguns:exo_suit_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "scguns_exo_suit_leggings",
+      "select": {
+        "items": [
+          "scguns:exo_suit_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "scguns_exo_suit_boots",
+      "select": {
+        "items": [
+          "scguns:exo_suit_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "scguns:bullet_damage_multiplier",
+          "op": "add",
+          "value": 0.05
+        },
+        {
+          "attribute": "scguns:reload_speed",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "scguns_cog_knight_helmet",
+      "select": {
+        "items": [
+          "scguns:cog_knight_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "scguns_cog_knight_chestplate",
+      "select": {
+        "items": [
+          "scguns:cog_knight_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "scguns_cog_knight_leggings",
+      "select": {
+        "items": [
+          "scguns:cog_knight_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "scguns_cog_knight_boots",
+      "select": {
+        "items": [
+          "scguns:cog_knight_boots"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:reload_speed",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "scguns_diamond_steel_helmet",
+      "select": {
+        "items": [
+          "scguns:diamond_steel_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:additional_bullet_damage",
+        "op": "add",
+        "value": 1
+      }
+    },
+    {
+      "id": "scguns_diamond_steel_chestplate",
+      "select": {
+        "items": [
+          "scguns:diamond_steel_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:additional_bullet_damage",
+        "op": "add",
+        "value": 1
+      }
+    },
+    {
+      "id": "scguns_diamond_steel_leggings",
+      "select": {
+        "items": [
+          "scguns:diamond_steel_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:additional_bullet_damage",
+        "op": "add",
+        "value": 1
+      }
+    },
+    {
+      "id": "scguns_diamond_steel_boots",
+      "select": {
+        "items": [
+          "scguns:diamond_steel_boots"
+        ]
+      },
+      "change": {
+        "attribute": "scguns:additional_bullet_damage",
+        "op": "add",
+        "value": 1
+      }
+    },
+    {
+      "id": "inventorypets_solstice_helmet",
+      "select": {
+        "items": [
+          "inventorypets:solstice_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "inventorypets_solstice_chestplate",
+      "select": {
+        "items": [
+          "inventorypets:solstice_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "inventorypets_solstice_leggings",
+      "select": {
+        "items": [
+          "inventorypets:solstice_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "inventorypets_solstice_boots",
+      "select": {
+        "items": [
+          "inventorypets:solstice_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    }
+  ]
+}

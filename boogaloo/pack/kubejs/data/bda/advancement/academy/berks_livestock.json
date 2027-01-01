@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "yak": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "bda:yak"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "yak"
+    ]
+  ],
+  "sends_telemetry_event": false,
+  "parent": "bda:academy/welcome_to_berk"
+}

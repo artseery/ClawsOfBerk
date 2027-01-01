@@ -1,0 +1,34 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_purge.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_purge.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 430,
+  "position": {
+    "x": 3,
+    "y": 4
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "purged",
+      "type": "advancement",
+      "target": "integrated_boogaloo:ultron/purged",
+      "description": "task.integrated_boogaloo.hit_list_ultron_purge.purged"
+    }
+  ],
+  "shape": "octagon",
+  "requires": [
+    "integrated_boogaloo:hit_list/ultron_trace"
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "boogaloo_core:ultron_backup",
+      "count": 1
+    }
+  ],
+  "icon_entity": "thematic:rogue_ultron_sentinel_prime"
+}

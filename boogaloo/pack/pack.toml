@@ -1,0 +1,12 @@
+name = "Integrated Boogaloo + Let's Do"
+version = "1.4.1-1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ea705798d994567a5c4e1855cbf18bf05958e6ae21fd72f8085cd9fcd6c07b86"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

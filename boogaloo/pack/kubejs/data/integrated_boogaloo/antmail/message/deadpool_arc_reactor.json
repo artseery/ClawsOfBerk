@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "The OTHER blue",
+  "body": "I mixed up the blues once and my whole Arc Reactor played Wham! for an hour, best hour of my life. Anyway keep the Netherite one, the Titanium Arc Reactor is that same reactor plus Titanium and LIGHT blue Radon Lamps. Not cyan.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/has_palladium_arc_reactor",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

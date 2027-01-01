@@ -1,0 +1,34 @@
+{
+  "name": "computer.integrated_boogaloo.product.rematches.brutalfly_glimmer_sigil.name",
+  "description": "computer.integrated_boogaloo.product.rematches.brutalfly_glimmer_sigil.description",
+  "category": "rematches",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 400
+    }
+  ],
+  "thumbnail": {
+    "item": "antarchy:brutalfly_glimmer_sigil"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:hit_list/brutalfly"
+  ],
+  "unlock_mode": "any",
+  "hidden_until_unlocked": false,
+  "notify_on_unlock": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 2,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "antarchy:brutalfly_glimmer_sigil",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.witchery_warp_scroll.title",
+  "description": "task.integrated_boogaloo.witchery_warp_scroll.description",
+  "showcase": [
+    "@recipe:kubejs:waystones/crafting/warp_scroll"
+  ],
+  "icon": "waystones:warp_scroll",
+  "program": "integrated_boogaloo:witchcraft",
+  "category": "integrated_boogaloo:witchcraft",
+  "sort_order": 36,
+  "position": {
+    "x": 5,
+    "y": -1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:witchery_basics/warp_stone",
+    "integrated_boogaloo:witchery_basics/distillery"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "waystones:warp_scroll",
+      "description": "task.integrated_boogaloo.witchery_warp_scroll.goal",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 15
+    }
+  ],
+  "line_axis": "vertical"
+}

@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "pastel_circlet_of_arrogance",
+      "select": {
+        "items": [
+          "pastel:circlet_of_arrogance"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "op": "add",
+          "value": 20,
+          "slot": "curio"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "op": "add",
+          "value": 2,
+          "slot": "curio"
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "op": "add",
+          "value": 2,
+          "slot": "curio"
+        }
+      ]
+    },
+    {
+      "id": "pastel_neat_ring",
+      "select": {
+        "items": [
+          "pastel:neat_ring"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.luck",
+        "op": "add",
+        "value": 1,
+        "slot": "curio"
+      }
+    }
+  ]
+}

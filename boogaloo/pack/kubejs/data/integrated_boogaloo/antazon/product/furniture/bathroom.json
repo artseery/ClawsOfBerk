@@ -1,0 +1,26 @@
+{
+  "name": "computer.integrated_boogaloo.product.furniture.bathroom.name",
+  "description": "computer.integrated_boogaloo.product.furniture.bathroom.description",
+  "category": "furniture",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 200
+    }
+  ],
+  "thumbnail": {
+    "item": "refurbished_furniture:white_bath"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 8,
+    "player_limit_reset": "minecraft_day"
+  },
+  "variants": {
+    "tag": "integrated_boogaloo:antazon_furniture/bathroom",
+    "mode": "choose"
+  }
+}

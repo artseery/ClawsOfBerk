@@ -1,0 +1,368 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "block": "minecraft:cobblestone",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.35,
+      "output_block": "supplementaries:urn"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.045,
+      "output_block": "lucky:lucky_block"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:flower_pot",
+      "probability": 0.12,
+      "output_blocks": [
+        "supplementaries:urn",
+        "supplementaries:jar"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stone_pressure_plate",
+      "probability": 0.2,
+      "output_blocks": [
+        "securitycraft:mine",
+        "securitycraft:bouncing_betty"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:dark_oak_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:hay_block",
+      "probability": 0.04,
+      "output_blocks": [
+        "refurbished_furniture:red_trampoline",
+        "refurbished_furniture:yellow_trampoline",
+        "refurbished_furniture:lime_trampoline"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stone",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate",
+      "probability": 0.003,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cobbled_deepslate",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:candle",
+      "probability": 0.25,
+      "output_block": "supplementaries:candle_holder"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:red_wool",
+      "probability": 1.0,
+      "output_block": "witchery:blood_stained_wool"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:candle",
+      "probability": 0.3,
+      "output_blocks": [
+        "witchery:iron_candelabra",
+        "witchery:black_iron_candelabra"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:bookshelf",
+      "probability": 0.15,
+      "output_block": "abyssal_decor:book_block"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:flower_pot",
+      "probability": 0.2,
+      "output_blocks": [
+        "witchery:chalice",
+        "supplementaries:urn"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:hay_block",
+      "probability": 0.4,
+      "output_block": "witchery:blood_stained_hay"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_planks",
+      "output_block": "witchery:hawthorn_planks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_stairs",
+      "output_block": "witchery:hawthorn_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_slab",
+      "output_block": "witchery:hawthorn_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_fence",
+      "output_block": "witchery:hawthorn_fence",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_fence_gate",
+      "output_block": "witchery:hawthorn_fence_gate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_trapdoor",
+      "output_block": "witchery:hawthorn_trapdoor",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_door",
+      "output_block": "witchery:hawthorn_door",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_log",
+      "output_block": "witchery:hawthorn_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_wood",
+      "output_block": "witchery:hawthorn_wood",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_button",
+      "output_block": "witchery:hawthorn_button",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_pressure_plate",
+      "output_block": "witchery:hawthorn_pressure_plate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_spruce_log",
+      "output_block": "witchery:stripped_hawthorn_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_spruce_wood",
+      "output_block": "witchery:stripped_hawthorn_wood",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_planks",
+      "output_block": "witchery:rowan_planks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_stairs",
+      "output_block": "witchery:rowan_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_slab",
+      "output_block": "witchery:rowan_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_fence",
+      "output_block": "witchery:rowan_fence",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_fence_gate",
+      "output_block": "witchery:rowan_fence_gate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_trapdoor",
+      "output_block": "witchery:rowan_trapdoor",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_door",
+      "output_block": "witchery:rowan_door",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_log",
+      "output_block": "witchery:rowan_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_wood",
+      "output_block": "witchery:rowan_wood",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_button",
+      "output_block": "witchery:rowan_button",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_pressure_plate",
+      "output_block": "witchery:rowan_pressure_plate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_oak_log",
+      "output_block": "witchery:stripped_rowan_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_oak_wood",
+      "output_block": "witchery:stripped_rowan_wood",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_planks",
+      "output_block": "witchery:alder_planks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_stairs",
+      "output_block": "witchery:alder_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_slab",
+      "output_block": "witchery:alder_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_fence",
+      "output_block": "witchery:alder_fence",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_fence_gate",
+      "output_block": "witchery:alder_fence_gate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_trapdoor",
+      "output_block": "witchery:alder_trapdoor",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_door",
+      "output_block": "witchery:alder_door",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_log",
+      "output_block": "witchery:alder_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_button",
+      "output_block": "witchery:alder_button",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:birch_pressure_plate",
+      "output_block": "witchery:alder_pressure_plate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_birch_log",
+      "output_block": "witchery:stripped_alder_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_birch_wood",
+      "output_block": "witchery:stripped_alder_wood",
+      "probability": 1.0
+    }
+  ]
+}

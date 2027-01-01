@@ -1,0 +1,44 @@
+{
+  "name": "Blood & Chemicals",
+  "category": "thematic:mobs",
+  "icon": "thematic:blood_vial",
+  "sort": 2,
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "thematic:centrifuge",
+      "text": "The Centrifuge can be used to make various chemicals and compounds."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:blood_vial",
+      "link_recipe": true,
+      "text": "Blood is a crafting material that drops from several Vanilla mobs.\n\nIt has a 15% chance to drop from Cows, Pigs, and Sheep.\n\nIt has a 50% chance to drop from Villagers.\n\nIt has a 75% chance to drop from Goats."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:alien_blood_splatter",
+      "link_recipe": true,
+      "text": "Alien Blood Splatters can be found inside the [Spaceship](thematic:structures/spaceship) structure.\n\nThey can be mined with a Shovel."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:alien_blood_vial",
+      "link_recipe": true,
+      "text": "Putting an Alien Blood Splatter and an Empty Vial into a Centrifuge will produce an Alien Blood Vial."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:mysterious_acid_vial",
+      "link_recipe": true,
+      "text": "Mysterious Acid is a crafting material that drops from a couple Vanilla mobs.\n\nIt has a 50% chance to drop from Wandering Traders.\n\nIt has a 20% chance to drop from Witches."
+    },
+    {
+      "type": "spotlight",
+      "item": "thematic:mysterious_acid_vial",
+      "text": "It can also be crafted in the Centrifuge using an Empty Vial, a Spider Eye, and Blood."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

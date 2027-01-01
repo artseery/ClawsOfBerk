@@ -1,0 +1,29 @@
+{
+  "green_tint": false,
+  "type": "entity",
+  "category": "bestiary_wild",
+  "folder": "integrated_boogaloo:bestiary",
+  "sort_order": 55,
+  "entity": "electric_boogaloo:electric_boogaloo",
+  "cover_entity": "electric_boogaloo:electric_boogaloo",
+  "rotation": 45,
+  "title": "guide.integrated_boogaloo.entry.electric_boogaloo.title",
+  "subtitle": "guide.integrated_boogaloo.entry.electric_boogaloo.subtitle",
+  "lookup": [
+    "boogaloo_core:boogaloo_core"
+  ],
+  "content": [
+    {
+      "text": "guide.integrated_boogaloo.entry.electric_boogaloo.body_1"
+    },
+    {
+      "display": "integrated_boogaloo:guide/rites_summon"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.electric_boogaloo.body_2"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.electric_boogaloo.body_3"
+    }
+  ]
+}

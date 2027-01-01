@@ -1,0 +1,957 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "integrated_superheroes:infinity_gauntlet",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:nano_gauntlet",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:storm_command_block",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:mind_stone",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:power_stone",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:reality_stone",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:soul_stone",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:space_stone",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:time_stone",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:infinity_gauntlet_item",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:nano_gauntlet_item",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:g_0",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:g_6",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:gb_0",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:gb_6",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:ng_0",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:ng_6",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:ngb_0",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:ngb_6",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:fg_6",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:mind",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:power",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:reality",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:soul",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:space",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:time",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:mindblock",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:soul_block",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:reality_block",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cube_block",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:orb_block",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:the_sceptre",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:eye_of_agamotto_chestplate",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_mind",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_power",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_reality",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_soul",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_space",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:cosmi_rod_time",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:mjolnir",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:mjolnir_hammer",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:mjolnir_strike",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:single_uru_sword",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:dual_uru_sword",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:uru_helmet",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:uru_chestplate",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:uru_slim_chestplate",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:uru_leggings",
+      "required": false
+    },
+    {
+      "id": "infinity_gauntlet:uru_boots",
+      "required": false
+    },
+    {
+      "id": "marvel:space_stone",
+      "required": false
+    },
+    {
+      "id": "marvel:mjolnir",
+      "required": false
+    },
+    {
+      "id": "marvel:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "marvel:adamantium_claws",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_25_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_28_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_30_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_33_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_35_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_37_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_38_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_39_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_42_chestplate",
+      "required": false
+    },
+    {
+      "id": "marvel:iron_man_mark_43_chestplate",
+      "required": false
+    },
+    {
+      "id": "pastel:primordial_lighter",
+      "required": false
+    },
+    {
+      "id": "pastel:primordial_torch",
+      "required": false
+    },
+    {
+      "id": "pastel:bottle_of_forfeiture",
+      "required": false
+    },
+    {
+      "id": "pastel:mysterious_locket",
+      "required": false
+    },
+    {
+      "id": "pastel:mysterious_locket_socketed",
+      "required": false
+    },
+    {
+      "id": "pastel:mysterious_compass",
+      "required": false
+    },
+    {
+      "id": "pastel:creative_ink_assortment",
+      "required": false
+    },
+    {
+      "id": "pastel:creative_particle_spawner",
+      "required": false
+    },
+    {
+      "id": "pastel:enchanter_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:fusion_shrine_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:cinderhearth_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:spirit_instiller_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:pedestal_tier_1_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:pedestal_tier_2_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:pedestal_tier_3_structure_placer",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_helmet",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_chestplate",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_leggings",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_boots",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_sword",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_pickaxe",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_axe",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_shovel",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_hoe",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_bow",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_crossbow",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_shield",
+      "required": false
+    },
+    {
+      "id": "pastel:dreamflayer",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_block_detector",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_bricks",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_chest",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_controller",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_glass",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_roundel",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_slab",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_stairs",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_turret_head",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_turret_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "pastel:preservation_wall",
+      "required": false
+    },
+    {
+      "id": "pastel:invisible_wall",
+      "required": false
+    },
+    {
+      "id": "pastel:cracked_end_portal_frame",
+      "required": false
+    },
+    {
+      "id": "pastel:downstone",
+      "required": false
+    },
+    {
+      "id": "pastel:black_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:blue_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:brown_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:cyan_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:deep_light_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:dike_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:dream_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:gray_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:green_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:light_blue_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:light_gray_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:lime_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:magenta_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:orange_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:pink_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:powder_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:purple_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:red_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:white_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "pastel:yellow_chiseled_preservation_stone",
+      "required": false
+    },
+    {
+      "id": "dog:cosmic_worm",
+      "required": false
+    },
+    {
+      "id": "antarchy:king_scale",
+      "required": false
+    },
+    {
+      "id": "antarchy:queen_scale",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_helmet",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_chestplate",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_leggings",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_boots",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_battleaxe",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_assailant_staff",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_helmet",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_chestplate",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_leggings",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_boots",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_sword",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_guardian_shield",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_bertha",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_bertha_blade",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_bertha_hilt",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_bertha_handle",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_betsy",
+      "required": false
+    },
+    {
+      "id": "oritech:creative_storage_block",
+      "required": false
+    },
+    {
+      "id": "oritech:creative_tank_block",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_7",
+      "required": false
+    },
+    {
+      "id": "celestisynth:solaris",
+      "required": false
+    },
+    {
+      "id": "celestisynth:crescentia",
+      "required": false
+    },
+    {
+      "id": "celestisynth:breezebreaker",
+      "required": false
+    },
+    {
+      "id": "celestisynth:poltergeist",
+      "required": false
+    },
+    {
+      "id": "celestisynth:aquaflora",
+      "required": false
+    },
+    {
+      "id": "celestisynth:rainfall_serenity",
+      "required": false
+    },
+    {
+      "id": "celestisynth:frostbound",
+      "required": false
+    },
+    {
+      "id": "celestisynth:keres",
+      "required": false
+    },
+    {
+      "id": "celestisynth:celestial_debugger",
+      "required": false
+    },
+    {
+      "id": "iceandfire:creative_dragon_meal",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_debug_stick",
+      "required": false
+    },
+    {
+      "id": "iceandfire:godly_dragon_seeker",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_queen_staff",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_queen_sword",
+      "required": false
+    },
+    {
+      "id": "titanium:creative_fe_generator",
+      "required": false
+    },
+    {
+      "id": "replication:creative_matter_tank",
+      "required": false
+    },
+    {
+      "id": "replication:creative_memory_chip",
+      "required": false
+    },
+    {
+      "id": "tempad:creative_chronometer",
+      "required": false
+    },
+    {
+      "id": "scguns:creative_ammo_box",
+      "required": false
+    },
+    {
+      "id": "scguns:creative_air_canister",
+      "required": false
+    },
+    {
+      "id": "gigeresque:dev_debug_stick",
+      "required": false
+    },
+    {
+      "id": "gigeresque:black_fluid_bucket",
+      "required": false
+    },
+    {
+      "id": "citadel:debug",
+      "required": false
+    },
+    {
+      "id": "securitycraft:admin_tool",
+      "required": false
+    },
+    {
+      "id": "antarchy:undertrial_spawner",
+      "required": false
+    },
+    {
+      "id": "antarchy:duplicator_sapling",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_spawner",
+      "required": false
+    },
+    {
+      "id": "dimdoors:monolith_spawner",
+      "required": false
+    },
+    {
+      "id": "orbital_railgun:orbital_railgun",
+      "required": false
+    },
+    {
+      "id": "boogaloo_core:boogaloo_core",
+      "required": false
+    },
+    {
+      "id": "boogaloo_core:infinity_corndog",
+      "required": false
+    },
+    {
+      "id": "minecraft:command_block",
+      "required": false
+    },
+    {
+      "id": "inventorypets:april_fool_pet",
+      "required": false
+    },
+    {
+      "id": "inventorypets:item_gift",
+      "required": false
+    },
+    {
+      "id": "mffs:infinite_power_card",
+      "required": false
+    },
+    {
+      "id": "mffs:redstone_torch_off",
+      "required": false
+    },
+    {
+      "id": "createcybernetics:macroprogram_administrator_access_armor_helmet",
+      "required": false
+    },
+    {
+      "id": "createcybernetics:macroprogram_administrator_access_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "createcybernetics:macroprogram_administrator_access_armor_leggings",
+      "required": false
+    },
+    {
+      "id": "createcybernetics:macroprogram_administrator_access_armor_boots",
+      "required": false
+    },
+    {
+      "id": "databank:megastructure_save",
+      "required": false
+    },
+    {
+      "id": "elysium_api:mob_barrier",
+      "required": false
+    },
+    {
+      "id": "elysium_api:glass_structure_void",
+      "required": false
+    },
+    {
+      "id": "elysium_api:solid_structure_void",
+      "required": false
+    },
+    {
+      "id": "elysium_api:panorama_camera",
+      "required": false
+    },
+    {
+      "id": "elysium_api:structure_stamp_anchor",
+      "required": false
+    },
+    {
+      "id": "abyssal_decor:testsapling",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.drill",
+      "required": false
+    },
+    {
+      "id": "mts:mts.y2kbutton",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:witherstorm_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "timevortex:doorway_frame",
+      "required": false
+    },
+    {
+      "id": "timevortex:window_frame",
+      "required": false
+    },
+    {
+      "id": "timevortex:doorway_linker",
+      "required": false
+    },
+    {
+      "id": "randomium:randomium",
+      "required": false
+    },
+    {
+      "id": "randomium:any_item",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_assailant_iron_man_helmet",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_assailant_iron_man_chestplate",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_assailant_iron_man_leggings",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_assailant_iron_man_boots",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_guardian_iron_man_helmet",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_guardian_iron_man_chestplate",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_guardian_iron_man_leggings",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:antzilla_iron_man_helmet",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:antzilla_iron_man_chestplate",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:antzilla_iron_man_leggings",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:antzilla_iron_man_boots",
+      "required": false
+    },
+    {
+      "id": "integrated_superheroes:royal_guardian_iron_man_boots",
+      "required": false
+    },
+    {
+      "id": "mts:mts.creative_lockpick",
+      "required": false
+    },
+    {
+      "id": "refinedstorage_quartz_arsenal:creative_wireless_crafting_grid",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.ecoline_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.engineecoline",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.engineikarus",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.engineminorisv6",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.exterior_luggage",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.ikarus",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.ikarus_green",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.ikarus_orange",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.ikarus_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luggage_suitcase",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.seat_bus",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.susdashornament",
+      "required": false
+    },
+    {
+      "id": "antarchy:big_antonia",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_scale",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_pincer",
+      "required": false
+    },
+    {
+      "id": "antarchy:fission_heart",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_helmet",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_chestplate",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_leggings",
+      "required": false
+    },
+    {
+      "id": "antarchy:antzilla_boots",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"The wizard was aiming for someone else\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"SHAZAM!\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/summon minecraft:lightning_bolt ~3 ~ ~3",
+      "delay": 10
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:strength",
+        "amplifier": 0,
+        "duration": 600
+      },
+      "delay": 12
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:speed",
+        "amplifier": 1,
+        "duration": 600
+      },
+      "delay": 12
+    },
+    {
+      "type": "lucky:random",
+      "delay": 15,
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "integrated_superheroes:syringe_shazam_billy_batson",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "thematic:lightning_shard",
+          "count": 2,
+          "weight": 3
+        },
+        {
+          "type": "lucky:none",
+          "weight": 6
+        }
+      ]
+    }
+  ]
+}

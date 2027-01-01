@@ -1,0 +1,44 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_forgotten_city.title",
+  "description": "task.integrated_boogaloo.pastel_forgotten_city.description",
+  "showcase": [
+    "@recipe:pastel:moonstone_core"
+  ],
+  "icon": "pastel:moonstone_core",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 25,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/complex"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:lategame/find_forgotten_city",
+      "description": "task.integrated_boogaloo.pastel_forgotten_city.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_imbrifer"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 60
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_forgotten_city"
+    }
+  ],
+  "line_axis": "horizontal"
+}

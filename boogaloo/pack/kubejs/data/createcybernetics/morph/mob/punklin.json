@@ -1,0 +1,14 @@
+{
+    "forEntity": "createcybernetics:punklin",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 32.0,
+        "minecraft:generic.attack_damage": 5.0,
+        "minecraft:generic.knockback_resistance": 0.15
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        }
+    ]
+}

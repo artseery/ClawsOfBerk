@@ -1,0 +1,78 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_sea_serpent.title",
+  "description": "task.integrated_boogaloo.hit_list_sea_serpent.description",
+  "showcase": [
+    "@entity:iceandfire:sea_serpent"
+  ],
+  "icon_entity": "iceandfire:sea_serpent",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 400,
+  "position": {
+    "x": 0,
+    "y": 4
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "kill",
+      "type": "stat",
+      "stat_type": "entity_killed",
+      "target": "iceandfire:sea_serpent",
+      "description": "task.integrated_boogaloo.hit_list_sea_serpent.kill",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:iaf_sea_serpent"
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 200
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 10
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:iaf_sea_serpent"
+    }
+  ]
+}

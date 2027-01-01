@@ -1,0 +1,700 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_bamboo_jungle",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_bamboo_jungle"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_birch_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_birch_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_cherry_grove",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_cherry_grove"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_dappled_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_dappled_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_flower_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_flower_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_meadow",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_meadow"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_old_growth_birch_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_old_growth_birch_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_old_growth_pine_taiga",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_old_growth_pine_taiga"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_old_growth_spruce_taiga"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_pale_garden",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_pale_garden"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_savanna",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_savanna"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_snowy_taiga",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_snowy_taiga"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_sparse_jungle",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_sparse_jungle"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_swamp",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_swamp"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_taiga",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_taiga"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_windswept_forest",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_windswept_forest"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:abandoned_camp_wooded_badlands",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:abandoned_camp_wooded_badlands"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:bastion_remnant",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:bastion_remnant"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:buried_treasure",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:buried_treasure"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:desert_pyramid",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:desert_pyramid"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:end_city",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:end_city"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:fortress",
+			"data": {
+				"step": "underground_decoration",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"type": "minecraft:blaze",
+								"weight": 10,
+								"minCount": 2,
+								"maxCount": 3
+							},
+							{
+								"type": "minecraft:zombified_piglin",
+								"weight": 5,
+								"minCount": 4,
+								"maxCount": 4
+							},
+							{
+								"type": "minecraft:wither_skeleton",
+								"weight": 8,
+								"minCount": 5,
+								"maxCount": 5
+							},
+							{
+								"type": "minecraft:skeleton",
+								"weight": 2,
+								"minCount": 5,
+								"maxCount": 5
+							},
+							{
+								"type": "minecraft:magma_cube",
+								"weight": 3,
+								"minCount": 4,
+								"maxCount": 4
+							},
+							{
+								"type": "celestisynth:star_monolith",
+								"weight": 5,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"id": "minecraft:fortress"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:igloo",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:igloo"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:jungle_pyramid",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:jungle_pyramid"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:mansion",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:mansion"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:mineshaft",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:mineshaft"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:mineshaft_mesa",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:mineshaft_mesa"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:monument",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"axolotls": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"underground_water_creature": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"type": "minecraft:guardian",
+								"weight": 1,
+								"minCount": 2,
+								"maxCount": 4
+							}
+						]
+					}
+				},
+				"id": "minecraft:monument"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:nether_fossil",
+			"data": {
+				"step": "underground_decoration",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:nether_fossil"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ocean_ruin_cold",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ocean_ruin_cold"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ocean_ruin_warm",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ocean_ruin_warm"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:pillager_outpost",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"type": "minecraft:pillager",
+								"weight": 1,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"id": "minecraft:pillager_outpost"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_desert",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_desert"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_jungle",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_jungle"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_mountain",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_mountain"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_nether",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_nether"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_ocean",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_ocean"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:ruined_portal_swamp",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:ruined_portal_swamp"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:shipwreck",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:shipwreck"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:shipwreck_beached",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:shipwreck_beached"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:stronghold",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "bury",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:stronghold"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:swamp_hut",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"creature": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"type": "minecraft:cat",
+								"weight": 1,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					},
+					"monster": {
+						"bounding_box": "piece",
+						"spawns": [
+							{
+								"type": "minecraft:witch",
+								"weight": 1,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"id": "minecraft:swamp_hut"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:trail_ruins",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "bury",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:trail_ruins"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:trial_chambers",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "encapsulate",
+				"spawn_overrides": {
+					"ambient": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"misc": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"water_ambient": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"axolotls": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"creature": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"underground_water_creature": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"monster": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					},
+					"water_creature": {
+						"bounding_box": "piece",
+						"spawns": [
+						]
+					}
+				},
+				"id": "minecraft:trial_chambers"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:village_desert",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:village_desert"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:village_plains",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:village_plains"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:village_savanna",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:village_savanna"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:village_snowy",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:village_snowy"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "minecraft:village_taiga",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "minecraft:village_taiga"
+			}
+		}
+	]
+}

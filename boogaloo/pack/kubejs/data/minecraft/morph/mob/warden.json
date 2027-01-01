@@ -1,0 +1,38 @@
+{
+    "forEntity": "minecraft:warden",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityBeam",
+            "range": 16.0,
+            "width": 1.0,
+            "damage": 35.0,
+            "knockback": 1.5,
+            "damageType": "sonic_boom",
+            "pierce": true,
+            "throughBlocks": true,
+            "particleId": "minecraft:sonic_boom",
+            "particleSpacing": 1.0,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.warden.sonic_boom",
+            "slot": 1
+        },
+        {
+            "type": "abilityPulseReveal",
+            "radius": 32.0,
+            "glowTicks": 200,
+            "cooldown": 300,
+            "soundEventId": "minecraft:entity.warden.sniff",
+            "slot": 2
+        }
+    ]
+}

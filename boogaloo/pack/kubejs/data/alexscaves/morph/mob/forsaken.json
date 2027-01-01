@@ -1,0 +1,28 @@
+{
+    "forEntity": "alexscaves:forsaken",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityAlexsCavesForsakenSonic",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.ForsakenEntity",
+            "animationFieldName": "ANIMATION_SONIC_ATTACK",
+            "trueBooleanMethods": [
+                "setSonicCharge",
+                "setRunning"
+            ],
+            "lineAttack": true,
+            "range": 20.0,
+            "radius": 1.8,
+            "damage": 20.0,
+            "knockback": 1.1,
+            "effectId": "minecraft:darkness",
+            "effectDuration": 100,
+            "effectAmplifier": 0,
+            "cooldown": 120,
+            "soundEventId": "alexscaves:forsaken_sonic_attack",
+            "slot": 1
+        }
+    ]
+}

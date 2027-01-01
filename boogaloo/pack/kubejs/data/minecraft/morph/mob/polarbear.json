@@ -1,0 +1,35 @@
+{
+    "forEntity": "minecraft:polar_bear",
+    "traits": [
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.animal.Fox",
+            "distance": 8.0,
+            "farRunSpeed": 1.6,
+            "nearRunSpeed": 1.4
+        },
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 2.0,
+            "landMultiplier": 1.0,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 20.0,
+            "arcDegrees": 100.0,
+            "cooldown": 80,
+            "soundEventId": "minecraft:entity.polar_bear.warning",
+            "slot": 1
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.5,
+            "nearEntities": [
+                "minecraft:polar_bear"
+            ],
+            "nearBabiesOnly": true
+        }
+    ]
+}

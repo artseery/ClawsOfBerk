@@ -1,0 +1,25 @@
+{
+  "name": "Gadget Bench",
+  "category": "thematic:gadget",
+  "icon": "thematic:gadget_bench",
+  "sort": 0,
+  "priority": 10,
+  "pages": [
+    "Batman suits carry their gadgets built into the belt, so they never need the bench.\n\nTap **R** to throw the gadget you used last. Hold **R** to open the belt wheel, then let go on the gadget you want. Every gadget has its own cooldown, and the grapnel is on the wheel too.",
+    {
+      "type": "text",
+      "title": "Other Gadget Suits",
+      "text": "Other suits with a utility belt load it here. Wear the suit and open the bench. The top row is your belt and the rows under it are spare storage.\n\nThe suit's belt level sets how many top-row slots you can use."
+    },
+    {
+      "type": "text",
+      "title": "Using a Loaded Belt",
+      "text": "**Utility Belt** picks the next gadget. Crouch while pressing it to go back one.\n\n**Utility Use** throws the selected gadget."
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gadget_bench",
+      "recipe2": "thematic:gadget_batarang"
+    }
+  ]
+}

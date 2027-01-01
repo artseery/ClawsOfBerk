@@ -1,0 +1,78 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_complex.title",
+  "description": "task.integrated_boogaloo.pastel_complex.description",
+  "showcase": [
+    "@item:pastel:pedestal_moonstone",
+    "@recipe:pastel:pedestal_moonstone"
+  ],
+  "icon": "pastel:pedestal_moonstone",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 23,
+  "position": {
+    "x": 4,
+    "y": 4
+  },
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/moonstone"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:lategame/build_complex_pedestal_structure",
+      "description": "task.integrated_boogaloo.pastel_complex.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_pedestal"
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_complex"
+    }
+  ],
+  "line_axis": "vertical"
+}

@@ -1,0 +1,20 @@
+{
+  "category": "integrated_boogaloo:recovered",
+  "title": "guide.integrated_boogaloo.disk.backbone_dump.title",
+  "description": "guide.integrated_boogaloo.disk.backbone_dump.description",
+  "encryption": {
+    "password": "dinner",
+    "password_any": [
+      "a dinner",
+      "dinner date"
+    ],
+    "hint": "guide.integrated_boogaloo.disk.backbone_dump.hint",
+    "case_sensitive": false
+  },
+  "files": [
+    {
+      "path": "mina.txt",
+      "source": "integrated_boogaloo:netrunner/mina.txt"
+    }
+  ]
+}

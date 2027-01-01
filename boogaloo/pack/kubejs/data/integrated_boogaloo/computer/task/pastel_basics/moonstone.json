@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_moonstone.title",
+  "description": "task.integrated_boogaloo.pastel_moonstone.description",
+  "icon": "pastel:moonstone_shard",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 22,
+  "position": {
+    "x": 4,
+    "y": 3
+  },
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/imbrifer"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:lategame/collect_moonstone",
+      "description": "task.integrated_boogaloo.pastel_moonstone.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_pedestal"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 60
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_moonstone"
+    }
+  ],
+  "line_axis": "vertical"
+}

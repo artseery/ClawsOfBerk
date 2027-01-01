@@ -1,0 +1,115 @@
+{
+  "type": "lucky:random",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/antcoin give {playerName} 10"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"Pocket change from the Anternet\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"+10 AntCoins!\", \"color\": \"gold\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.experience_orb.pickup"
+          }
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/antcoin give {playerName} 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"Pocket change from the Anternet\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"+15 AntCoins!\", \"color\": \"gold\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.experience_orb.pickup"
+          }
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/antcoin give {playerName} 20"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"Pocket change from the Anternet\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"+20 AntCoins!\", \"color\": \"gold\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.experience_orb.pickup"
+          }
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/antcoin give {playerName} 25"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"Pocket change from the Anternet\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"+25 AntCoins!\", \"color\": \"gold\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "minecraft:entity.experience_orb.pickup"
+          }
+        }
+      ]
+    }
+  ]
+}

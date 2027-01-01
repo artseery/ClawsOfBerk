@@ -1,0 +1,263 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.hats_holiday.title",
+  "description": "task.integrated_boogaloo.collection.hats_holiday.description",
+  "icon": "hats:santahat",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 501,
+  "position": {
+    "x": 1,
+    "y": 5
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "baseballeaster",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/baseballeaster",
+      "description": "item.hats.baseballeaster",
+      "count": 1
+    },
+    {
+      "id": "baseballhatfestive",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/baseballhatfestive",
+      "description": "item.hats.baseballhatfestive",
+      "count": 1
+    },
+    {
+      "id": "baseballhatjuly",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/baseballhatjuly",
+      "description": "item.hats.baseballhatjuly",
+      "count": 1
+    },
+    {
+      "id": "beanieeaster",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/beanieeaster",
+      "description": "item.hats.beanieeaster",
+      "count": 1
+    },
+    {
+      "id": "beaniefestive",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/beaniefestive",
+      "description": "item.hats.beaniefestive",
+      "count": 1
+    },
+    {
+      "id": "beaniejuly",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/beaniejuly",
+      "description": "item.hats.beaniejuly",
+      "count": 1
+    },
+    {
+      "id": "beaniespooky",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/beaniespooky",
+      "description": "item.hats.beaniespooky",
+      "count": 1
+    },
+    {
+      "id": "candycane",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/candycane",
+      "description": "item.hats.candycane",
+      "count": 1
+    },
+    {
+      "id": "christmascakehat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/christmascakehat",
+      "description": "item.hats.christmascakehat",
+      "count": 1
+    },
+    {
+      "id": "christmastree",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/christmastree",
+      "description": "item.hats.christmastree",
+      "count": 1
+    },
+    {
+      "id": "dangeresquejuly",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/dangeresquejuly",
+      "description": "item.hats.dangeresquejuly",
+      "count": 1
+    },
+    {
+      "id": "easterhead",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/easterhead",
+      "description": "item.hats.easterhead",
+      "count": 1
+    },
+    {
+      "id": "elfhat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/elfhat",
+      "description": "item.hats.elfhat",
+      "count": 1
+    },
+    {
+      "id": "festiveantlers",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/festiveantlers",
+      "description": "item.hats.festiveantlers",
+      "count": 1
+    },
+    {
+      "id": "festiveribbon",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/festiveribbon",
+      "description": "item.hats.festiveribbon",
+      "count": 1
+    },
+    {
+      "id": "fireworks",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/fireworks",
+      "description": "item.hats.fireworks",
+      "count": 1
+    },
+    {
+      "id": "flagjuly",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/flagjuly",
+      "description": "item.hats.flagjuly",
+      "count": 1
+    },
+    {
+      "id": "gnome_clover_wig",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/gnome_clover_wig",
+      "description": "item.hats.gnome_clover_wig",
+      "count": 1
+    },
+    {
+      "id": "gnome_clover_wig_glasses",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/gnome_clover_wig_glasses",
+      "description": "item.hats.gnome_clover_wig_glasses",
+      "count": 1
+    },
+    {
+      "id": "grinchhat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/grinchhat",
+      "description": "item.hats.grinchhat",
+      "count": 1
+    },
+    {
+      "id": "jackohat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/jackohat",
+      "description": "item.hats.jackohat",
+      "count": 1
+    },
+    {
+      "id": "julydouble",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/julydouble",
+      "description": "item.hats.julydouble",
+      "count": 1
+    },
+    {
+      "id": "julysunglasses",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/julysunglasses",
+      "description": "item.hats.julysunglasses",
+      "count": 1
+    },
+    {
+      "id": "julytophat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/julytophat",
+      "description": "item.hats.julytophat",
+      "count": 1
+    },
+    {
+      "id": "mistletoe",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/mistletoe",
+      "description": "item.hats.mistletoe",
+      "count": 1
+    },
+    {
+      "id": "presentsstack",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/presentsstack",
+      "description": "item.hats.presentsstack",
+      "count": 1
+    },
+    {
+      "id": "santaclaus",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/santaclaus",
+      "description": "item.hats.santaclaus",
+      "count": 1
+    },
+    {
+      "id": "santahat",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/santahat",
+      "description": "item.hats.santahat",
+      "count": 1
+    },
+    {
+      "id": "snowmanbaby",
+      "type": "advancement",
+      "target": "integrated_boogaloo:hats/snowmanbaby",
+      "description": "item.hats.snowmanbaby",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1500
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

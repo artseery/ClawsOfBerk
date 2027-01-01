@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_martian.title",
+  "description": "task.integrated_boogaloo.super_serums_martian.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_martian_jonn_jonzz"
+  ],
+  "icon": "integrated_superheroes:syringe_martian_jonn_jonzz",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 81,
+  "position": {
+    "x": 3,
+    "y": 4
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_martian"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_martian",
+      "description": "task.integrated_boogaloo.super_serums_martian.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

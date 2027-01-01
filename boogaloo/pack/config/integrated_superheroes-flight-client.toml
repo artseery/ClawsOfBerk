@@ -1,0 +1,26 @@
+#Flight visuals. The Viltrumite settings cover Omni-Man and every hero in viltrumiteFlightHeroes.
+[flight]
+	#Shake the screen on takeoff and at high speed.
+	screenShake = true
+	#How hard the screen shakes. 1 is the default, 0 is none, 2 is double.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	screenShakeScale = 1.0
+	#Widen the field of view as you speed up.
+	fovEffect = true
+	#How much the field of view widens. 1 is the default, 0 is none, 2 is double.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	fovEffectScale = 1.0
+	#How far the camera leans into turns while a serum hero hovers without Viltrumite flight. 1 is the default, 0 is none, 2 is double.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	heroCameraRoll = 1.0
+	#Iron Man suit flight throttle, 0.1 to 1. Change it in game with the Suit Throttle Up/Down keys.
+	# Default: 1.0
+	# Range: 0.1 ~ 1.0
+	suitThrottle = 1.0
+	#Silver Surfer board gear. Change it in game with the throttle keys or Shift + scroll while riding.
+	# Default: 3
+	# Range: 1 ~ 10
+	surferGear = 3

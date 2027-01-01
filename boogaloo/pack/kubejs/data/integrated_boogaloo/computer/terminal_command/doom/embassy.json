@@ -1,0 +1,25 @@
+{
+  "command": "embassy",
+  "hidden": true,
+  "requires": {
+    "tasks": [
+      "integrated_boogaloo:hit_list/doom_all_six"
+    ]
+  },
+  "once": false,
+  "typing": true,
+  "typing_speed": 40,
+  "output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.doom_embassy.1",
+      "style": "system"
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.doom_embassy.2",
+      "delay": 700
+    }
+  ],
+  "programs": [
+    "integrated_boogaloo:doom_embassy"
+  ]
+}

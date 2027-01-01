@@ -1,0 +1,29 @@
+{
+  "name": "computer.integrated_boogaloo.product.critters.meta_pet.name",
+  "description": "computer.integrated_boogaloo.product.critters.meta_pet.description",
+  "category": "critters",
+  "tags": ["no_deals"],
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 1000
+    }
+  ],
+  "thumbnail": {
+    "item": "inventorypets:pet_meta"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 1,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "inventorypets:pet_meta",
+      "count": 1
+    }
+  ]
+}

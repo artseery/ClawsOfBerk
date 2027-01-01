@@ -1,0 +1,20 @@
+{
+    "forEntity": "minecraft:breeze",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:wind_charge",
+            "velocity": 1.5,
+            "inaccuracy": 1.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.breeze.shoot",
+            "slot": 1
+        }
+    ]
+}

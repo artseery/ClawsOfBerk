@@ -1,0 +1,37 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Fossil hunter's kit!",
+        "color": "gold",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:item",
+      "item": "wan_ancient_beasts:chisel"
+    },
+    {
+      "type": "lucky:item",
+      "item": "wan_ancient_beasts:hang_glider"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "wan_ancient_beasts:walker_egg"
+        },
+        {
+          "type": "lucky:item",
+          "item": "wan_ancient_beasts:glider_egg"
+        }
+      ]
+    }
+  ]
+}

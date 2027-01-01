@@ -1,0 +1,172 @@
+{
+  "carvers": {},
+  "downfall": 0.4,
+  "has_precipitation": true,
+  "effects": {
+    "ambient_sound": "alexscaves:primordial_caves_ambience",
+    "additions_sound": {
+      "sound": "alexscaves:primordial_caves_ambience_additions",
+      "tick_chance": 0.0111
+    },
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "alexscaves:primordial_caves_ambience_mood",
+      "tick_delay": 6000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "alexscaves:primordial_caves_music"
+    },
+    "sky_color": 15845747,
+    "fog_color": 15915104,
+    "water_color": 370073,
+    "water_fog_color": 370073,
+    "grass_color": 11785728,
+    "foliage_color": 10601538
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [
+      "integrated_boogaloo:elythia_primordial_subterranodon_roost"
+    ],
+    [
+      "integrated_boogaloo:elythia_primordial_primordial_caves_lake",
+      "integrated_boogaloo:elythia_primordial_caveman_house"
+    ],
+    [
+      "antarchy:elythia_geology",
+      "integrated_boogaloo:elythia_primordial_ambersol",
+      "integrated_boogaloo:elythia_primordial_rock",
+      "integrated_boogaloo:elythia_primordial_volcano_boulder",
+      "integrated_boogaloo:elythia_primordial_packed_mud_replace_dirt",
+      "integrated_boogaloo:elythia_primordial_moss_replace_grass",
+      "integrated_boogaloo:elythia_primordial_cycad",
+      "antarchy:elythia_ore_coal_upper",
+      "antarchy:elythia_ore_coal_lower",
+      "antarchy:elythia_ore_iron_upper",
+      "antarchy:elythia_ore_iron_middle",
+      "antarchy:elythia_ore_iron_small",
+      "antarchy:elythia_ore_gold",
+      "antarchy:elythia_ore_gold_lower",
+      "antarchy:elythia_ore_redstone",
+      "antarchy:elythia_ore_redstone_lower",
+      "antarchy:elythia_ore_diamond",
+      "antarchy:elythia_ore_diamond_medium",
+      "antarchy:elythia_ore_diamond_large",
+      "antarchy:elythia_ore_diamond_buried",
+      "antarchy:elythia_ore_lapis",
+      "antarchy:elythia_ore_lapis_buried",
+      "minecraft:underwater_magma",
+      "minecraft:disk_sand",
+      "minecraft:disk_clay",
+      "minecraft:disk_gravel",
+      "antarchy:elythia_ore_copper",
+      "integrated_boogaloo:elythia_primordial_caves_grass",
+      "integrated_boogaloo:elythia_primordial_flytrap"
+    ],
+    [
+      "antarchy:elythia_underground",
+      "antarchy:elythia_large_dripstone",
+      "antarchy:elythia_pointed_dripstone"
+    ],
+    [
+      "integrated_boogaloo:elythia_primordial_amber_monolith"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "minecraft:patch_tall_grass_2",
+      "minecraft:trees_plains",
+      "minecraft:flower_plains",
+      "antarchy:elythia_brown_ant_nests",
+      "antarchy:elythia_rainbow_ant_nests",
+      "minecraft:patch_grass_plain",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
+      "antarchy:throwback_nerd_pole",
+      "integrated_boogaloo:elythia_primordial_pewen_tree",
+      "integrated_boogaloo:elythia_primordial_ancient_tree",
+      "integrated_boogaloo:elythia_primordial_giant_ancient_tree",
+      "integrated_boogaloo:elythia_primordial_archaic_vine"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ],
+  "precipitation": "rain",
+  "spawn_costs": {},
+  "creature_spawn_probability": 0.07,
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "minecraft:frog",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 7
+      }
+    ],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [
+      {
+        "type": "alexscaves:trilocaris",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 15
+      }
+    ],
+    "water_creature": [],
+    "alexscaves:cave_creature": [
+      {
+        "type": "alexscaves:subterranodon",
+        "maxCount": 5,
+        "minCount": 3,
+        "weight": 6
+      },
+      {
+        "type": "alexscaves:vallumraptor",
+        "maxCount": 7,
+        "minCount": 6,
+        "weight": 6
+      },
+      {
+        "type": "alexscaves:grottoceratops",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 27
+      },
+      {
+        "type": "alexscaves:tremorsaurus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "alexscaves:relicheirus",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 13
+      },
+      {
+        "type": "alexscaves:atlatitan",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 10
+      }
+    ]
+  },
+  "temperature": 0.95
+}

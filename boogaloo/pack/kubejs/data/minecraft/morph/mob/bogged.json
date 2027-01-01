@@ -1,0 +1,26 @@
+{
+    "forEntity": "minecraft:bogged",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitSunburn"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:arrow",
+            "velocity": 1.6,
+            "inaccuracy": 1.0,
+            "effectId": "minecraft:poison",
+            "effectDuration": 100,
+            "effectAmplifier": 0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.skeleton.shoot",
+            "slot": 1
+        }
+    ]
+}

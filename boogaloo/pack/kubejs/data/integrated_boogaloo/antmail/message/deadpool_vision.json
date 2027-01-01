@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Reboots",
+  "body": "Wait you MADE a Vision. This guy started as Tony's Siri, got a body, picked up Thor's hammer on his first day alive, married a witch, died, came back in a fake sitcom town, then got rebooted as a sad white Windows update. Thats more reboots than DC, and DC reboots when somebody sneezes.\n\nxoxo",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/vision",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

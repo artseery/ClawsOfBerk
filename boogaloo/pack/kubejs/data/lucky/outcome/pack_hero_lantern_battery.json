@@ -1,0 +1,17 @@
+{
+  "type": "lucky:random",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "thematic:willpower_battery",
+      "weight": 3
+    },
+    {
+      "type": "lucky:item",
+      "item": "thematic:fear_battery",
+      "weight": 1
+    }
+  ]
+}

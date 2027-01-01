@@ -1,0 +1,25 @@
+{
+  "name": "Suit Rarity & Stats",
+  "category": "thematic:getting_started",
+  "icon": "thematic:superman",
+  "sort": 10,
+  "priority": 10,
+  "pages": [
+    "Suits have rarities that raise their stats through IVs (Individual Values).\n\nCOMMON (IV 1)\n{#55FF55}UNCOMMON (IV 2)\n{/}{#5555FF}RARE (IV 3)\n{/}{#FF55FF}EPIC (IV 4)\n{/}{#FFAA00}LEGENDARY (IV 5){/}\n\nEvery new suit comes out Rare. Combine duplicates in an anvil to go higher.",
+    {
+      "type": "text",
+      "title": "IV System",
+      "text": "Your suit's stats are calculated based on its base value plus modifiers.\n\nFormula:\nDisplay Value = Base + (IV \\* 2) + Synergy\n\nThis means a Legendary suit (IV 5) will have significantly higher stats than a Common one (IV 1)."
+    },
+    {
+      "type": "text",
+      "title": "Synergy Bonus",
+      "text": "Synergy Bonus = (Teammates with same collection) \\* 2\n\nMax teammates: 5 (+10 stat bonus)\nRange: 64 blocks\n\nThis bonus applies to Attack, Defense, and Utility (not Speed)."
+    },
+    {
+      "type": "text",
+      "title": "Rarity Combining",
+      "text": "Combine two identical suits of the same rarity in an anvil to upgrade:\n\n{#5555FF}RARE{/} + {#5555FF}RARE{/} = {#FF55FF}EPIC{/}\n{#FF55FF}EPIC{/} + {#FF55FF}EPIC{/} = {#FFAA00}LEGENDARY{/}"
+    }
+  ]
+}

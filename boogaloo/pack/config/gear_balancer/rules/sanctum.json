@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "jne_ghosts_tougher",
+      "note": "Apparitions, Banshees and Vessels had 20 to 24 health; doubled so the Sanctum's own mobs are not a free walk",
+      "select": { "entity": ["netherexp:apparition", "netherexp:banshee", "netherexp:vessel"] },
+      "change": [
+        { "attribute": "minecraft:generic.max_health", "op": "scale_base", "value": 2 },
+        { "attribute": "minecraft:generic.attack_damage", "op": "scale_base", "value": 1.5 }
+      ]
+    },
+    {
+      "id": "jne_stampede_tougher",
+      "note": "Stampede 80 health to 160",
+      "select": { "entity": ["netherexp:stampede"] },
+      "change": [
+        { "attribute": "minecraft:generic.max_health", "op": "scale_base", "value": 2 },
+        { "attribute": "minecraft:generic.attack_damage", "op": "scale_base", "value": 1.5 }
+      ]
+    },
+    {
+      "id": "jne_carcass_miniboss",
+      "note": "The Carcass under the Sanctum had 30 health; now a mini-boss at 240 before pack mob scaling",
+      "select": { "entity": ["netherexp:carcass"] },
+      "change": [
+        { "attribute": "minecraft:generic.max_health", "op": "scale_base", "value": 8 },
+        { "attribute": "minecraft:generic.attack_damage", "op": "scale_base", "value": 2.5 },
+        { "attribute": "minecraft:generic.knockback_resistance", "op": "set_base", "value": 0.8 }
+      ]
+    }
+  ]
+}

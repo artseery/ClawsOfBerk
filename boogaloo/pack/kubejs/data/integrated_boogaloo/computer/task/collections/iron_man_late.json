@@ -1,0 +1,132 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.iron_man_late.title",
+  "description": "task.integrated_boogaloo.collection.iron_man_late.description",
+  "icon": "marvel:iron_man_mark_43_chestplate",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 2,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "iron_man_mark_28_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_28_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_28_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_30_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_30_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_30_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_33_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_33_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_33_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_35_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_35_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_35_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_37_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_37_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_37_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_38_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_38_chestplate_component",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_38_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_39_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_39_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_39_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_42_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_42_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_42_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_man_mark_43_chestplate",
+      "type": "item",
+      "target": "marvel:iron_man_mark_43_chestplate",
+      "description": "task.integrated_boogaloo.collection.iron_man_late.iron_man_mark_43_chestplate",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 3000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

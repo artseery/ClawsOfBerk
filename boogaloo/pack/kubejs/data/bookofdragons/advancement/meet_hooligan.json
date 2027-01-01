@@ -1,0 +1,42 @@
+{
+  "parent": "bookofdragons:root",
+  "display": {
+    "icon": {
+      "id": "bda:hooligan_round_shield"
+    },
+    "title": {
+      "translate": "advancements.bookofdragons.meet_hooligan.title"
+    },
+    "description": {
+      "translate": "advancements.bookofdragons.meet_hooligan.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "traded_male": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "bda:hooligan_adult_male"
+        }
+      }
+    },
+    "traded_female": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "bda:hooligan_adult_female"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "traded_male",
+      "traded_female"
+    ]
+  ]
+}

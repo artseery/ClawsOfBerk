@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_deconstruct",
+  "inputs": [
+    {
+      "item": "createcybernetics:brainupgrades_cyberdeck"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "antarchy:titanium_nugget",
+      "count": 24
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "count": 1
+    },
+    {
+      "id": "oritech:silicon",
+      "count": 4
+    },
+    {
+      "id": "antarchy:bluestone",
+      "count": 1
+    }
+  ]
+}

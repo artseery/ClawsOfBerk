@@ -1,0 +1,30 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.start_here_combat_style.title",
+  "description": "task.integrated_boogaloo.start_here_combat_style.description",
+  "showcase": [
+    "@item:minecraft:iron_sword"
+  ],
+  "icon": "minecraft:iron_sword",
+  "program": "integrated_boogaloo:start_here",
+  "category": "integrated_boogaloo:start_here",
+  "sort_order": 17,
+  "position": {
+    "x": -2,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:boogaloo/combat_style",
+      "description": "task.integrated_boogaloo.start_here_combat_style.goal",
+      "count": 1
+    }
+  ],
+  "connects": [
+    "integrated_boogaloo:weather2/first_tornado"
+  ],
+  "line_axis": "horizontal"
+}

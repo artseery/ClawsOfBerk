@@ -1,0 +1,15 @@
+{
+  "name": "Batnoculars",
+  "category": "thematic:gadget",
+  "icon": "thematic:batnoculars",
+  "sort": 2,
+  "pages": [
+    "Right click while holding Batnoculars to look into the distance, similar to a Spyglass.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:batnoculars"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

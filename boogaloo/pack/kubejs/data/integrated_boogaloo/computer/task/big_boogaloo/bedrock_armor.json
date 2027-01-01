@@ -1,0 +1,52 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.boogaloo_bedrock_armor.title",
+  "description": "task.integrated_boogaloo.boogaloo_bedrock_armor.description",
+  "showcase": [
+    "@item:pastel:bedrock_chestplate"
+  ],
+  "icon": "pastel:bedrock_chestplate",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 10,
+  "position": {
+    "x": 3,
+    "y": 1
+  },
+  "shape": "hexagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:big_boogaloo/ultimate_armor",
+    "integrated_boogaloo:big_boogaloo/magic"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:task/bedrock_armor_set",
+      "description": "task.integrated_boogaloo.boogaloo_bedrock_armor.goal",
+      "count": 1,
+      "tag_mode": "all",
+      "sticky": true
+    },
+    {
+      "id": "dust",
+      "type": "item",
+      "target": "pastel:bedrock_dust",
+      "description": "task.integrated_boogaloo.boogaloo_bedrock_armor.dust",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_bottles"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "line_axis": "horizontal"
+}

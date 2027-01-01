@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "You made it!",
+  "body": "Melbot says you just showed up in the Void!! Are you alright? Have a look around before you leave. Stuff that got erased washes up out there, and some of it's really good.\n\nIf you want out, dig down through the bottom. It's a long fall into Limbo. Step into the Eternal Fluid down there and you'll come out back home.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 1,
+    "type": "advancement",
+    "value": "integrated_boogaloo:boogaloo/pruned"
+  }
+}

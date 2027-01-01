@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_truffalo_spires.title",
+  "description": "task.integrated_boogaloo.elythia_truffalo_spires.description",
+  "showcase": [
+    "@item:antarchy:shellstone"
+  ],
+  "icon": "antarchy:shellstone",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 34,
+  "position": {
+    "x": 4,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:truffalo_spires",
+      "description": "task.integrated_boogaloo.elythia_truffalo_spires.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

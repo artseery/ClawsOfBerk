@@ -1,0 +1,20 @@
+{
+    "forEntity": "minecraft:bee",
+    "traits": [
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityMobEffectAttack",
+            "effectId": "minecraft:poison",
+            "duration": 100,
+            "amplifier": 0
+        }
+    ]
+}

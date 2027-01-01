@@ -1,0 +1,44 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_toxic.title",
+  "description": "task.integrated_boogaloo.cavaryn_toxic.description",
+  "showcase": [
+    "@recipe:alexscaves:raygun"
+  ],
+  "icon": "alexscaves:raygun",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 9,
+  "position": {
+    "x": 5,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:toxic_caves",
+      "description": "task.integrated_boogaloo.cavaryn_toxic.goal",
+      "count": 1
+    },
+    {
+      "id": "raygun",
+      "type": "item",
+      "target": "alexscaves:raygun",
+      "description": "task.integrated_boogaloo.cavaryn_toxic.raygun",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cave_toxic_caves"
+    }
+  ]
+}

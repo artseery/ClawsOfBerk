@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "crafted_colored_sapling":  {
+                                                     "trigger":  "databank:has_advancement",
+                                                     "conditions":  {
+                                                                        "advancement":  "pastel:craft_colored_sapling"
+                                                                    }
+                                                 },
+                     "build_complex_pedestal_structure":  {
+                                                              "trigger":  "databank:has_advancement",
+                                                              "conditions":  {
+                                                                                 "advancement":  "pastel:lategame/build_complex_pedestal_structure"
+                                                                             }
+                                                          },
+                     "has_white":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "pastel:white_pigment",
+                                                                                          "pastel:white_sapling",
+                                                                                          "pastel:gray_pigment",
+                                                                                          "pastel:gray_sapling",
+                                                                                          "pastel:light_gray_pigment",
+                                                                                          "pastel:light_gray_sapling"
+                                                                                      ]
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "requirements":  [
+                         [
+                             "crafted_colored_sapling",
+                             "has_white"
+                         ],
+                         [
+                             "build_complex_pedestal_structure",
+                             "has_white"
+                         ]
+                     ]
+}

@@ -1,0 +1,119 @@
+{
+  "entity": "terrible_terror",
+  "weight": 50,
+  "group": {
+    "min": 2,
+    "max": 4
+  },
+  "radius_cap": {
+    "radius": 64,
+    "max": 8
+  },
+  "where": {
+    "coast": {
+      "conditions": [
+        {
+          "dimension": "minecraft:overworld"
+        },
+        {
+          "biome": [
+            "#minecraft:is_beach",
+            "minecraft:stony_shore"
+          ]
+        }
+      ]
+    },
+    "sea_stack": {
+      "weight": 40,
+      "conditions": [
+        {
+          "dimension": "minecraft:overworld"
+        },
+        {
+          "biome": "#minecraft:is_ocean"
+        }
+      ]
+    },
+    "jungle": {
+      "weight": 30,
+      "group": {
+        "min": 2,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "biome": "#bookofdragons:jungles"
+        },
+        {
+          "nearby_block": {
+            "is": "minecraft:water",
+            "radius": 5
+          }
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "elythia_pools": {
+      "weight": 12,
+      "group": {
+        "min": 2,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "dimension": "antarchy:elythia"
+        },
+        {
+          "biome": [
+            "antarchy:glimmering_pools",
+            "antarchy:elythia_ocean",
+            "antarchy:glimmering_falls",
+            "antarchy:elythia_beach",
+            "antarchy:conglomerate_shore",
+            "antarchy:arkrose_strand"
+          ]
+        }
+      ]
+    }
+  },
+  "when": [
+    {
+      "time": "active"
+    }
+  ],
+  "special": [
+    {
+      "poi": {
+        "type": "minecraft:fisherman",
+        "within": 48
+      },
+      "weight": 30,
+      "set": {
+        "group": {
+          "min": 2,
+          "max": 3
+        },
+        "radius_cap": {
+          "radius": 64,
+          "max": 6
+        }
+      }
+    },
+    {
+      "moon": "full",
+      "weight": 30,
+      "set": {
+        "group": {
+          "min": 4,
+          "max": 6
+        },
+        "radius_cap": {
+          "radius": 64,
+          "max": 12
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "chance": 1.75,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"You're the filling. Dig your way out\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"LOADED POTATO\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~ ~-2 ~2 ~3 ~2 minecraft:air replace minecraft:water"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~ ~-1 ~-3 ~3 ~1 minecraft:air replace minecraft:water"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~ ~-1 ~3 ~3 ~1 minecraft:air replace minecraft:water"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~ ~-2 ~2 ~3 ~2 minecraft:air replace minecraft:lava"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~ ~-1 ~-3 ~3 ~1 minecraft:air replace minecraft:lava"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~ ~-1 ~3 ~3 ~1 minecraft:air replace minecraft:lava"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~-1 ~-2 ~2 ~-1 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~4 ~-2 ~2 ~4 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~ ~-3 ~2 ~3 ~-3 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-2 ~ ~3 ~2 ~3 ~3 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-4 ~ ~-1 ~-4 ~3 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~4 ~ ~-1 ~4 ~3 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-4 ~1 ~-2 ~-3 ~2 ~-2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-4 ~1 ~2 ~-3 ~2 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~ ~-2 ~3 ~3 ~-2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~ ~2 ~3 ~3 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~-1 ~-1 ~-3 ~-1 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~4 ~-1 ~-3 ~4 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~-1 ~-1 ~3 ~-1 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~3 ~4 ~-1 ~3 ~4 ~1 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~4 ~1 ~-2 ~4 ~2 ~-2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~4 ~1 ~2 ~4 ~2 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~ ~-2 ~-3 ~ ~-2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~ ~2 ~-3 ~ ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~3 ~-2 ~-3 ~3 ~-2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s run fill ~-3 ~3 ~2 ~-3 ~3 ~2 reimaginingpotatoes:terredepomme replace #minecraft:replaceable"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~4 ~2 ~1 reimaginingpotatoes:terredepomme run setblock ~4 ~2 ~1 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~-4 ~1 ~-1 reimaginingpotatoes:terredepomme run setblock ~-4 ~1 ~-1 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~1 ~1 ~3 reimaginingpotatoes:terredepomme run setblock ~1 ~1 ~3 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~-2 ~2 ~-3 reimaginingpotatoes:terredepomme run setblock ~-2 ~2 ~-3 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~-1 ~4 ~1 reimaginingpotatoes:terredepomme run setblock ~-1 ~4 ~1 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute at @s if block ~2 ~ ~-3 reimaginingpotatoes:terredepomme run setblock ~2 ~ ~-3 reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.slime_block.place"
+      },
+      "volume": 2.0,
+      "pitch": 0.6
+    }
+  ]
+}

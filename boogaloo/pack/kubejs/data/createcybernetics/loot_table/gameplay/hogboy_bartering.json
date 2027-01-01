@@ -1,0 +1,931 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:barter",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "oritech:motor",
+          "weight": 160,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:enderic_lens",
+          "weight": 160,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:magnetic_coil",
+          "weight": 180,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:bluestone_repeater",
+          "weight": 140,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:cut_titanium",
+          "weight": 160,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:silicon_wafer",
+          "weight": 100,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:processing_unit",
+          "weight": 100,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "oritech:small_tank_block",
+          "weight": 120,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:component_synthnerves",
+          "weight": 100,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:titanium_bars",
+          "weight": 100,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:gold_upgrade_template",
+          "weight": 32
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_eyeofdefender",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_eyeofdefender",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_enderjammer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_enderjammer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_matrix",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_matrix",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_neuralcontextualizer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_neuralcontextualizer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_cyberdeck",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_cyberdeck",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_chipwareslots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_chipwareslots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_neuralprocessor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_neuralprocessor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_iceprotocol",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_iceprotocol",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_cybereyes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_cybereyes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_hudlens",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_hudlens",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_hudjack",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_hudjack",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_nightvision",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_nightvision",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_targeting",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_targeting",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_underwatervision",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_underwatervision",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_zoom",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_zoom",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_trajectorycalculator",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:eyeupgrades_trajectorycalculator",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_cyberheart",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_cyberheart",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_coupler",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_coupler",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_creeperheart",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_creeperheart",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_defibrillator",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_defibrillator",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_stemcell",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_stemcell",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_platelets",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:heartupgrades_platelets",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:lungsupgrades_hyperoxygenation",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:lungsupgrades_hyperoxygenation",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:lungsupgrades_oxygen",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:lungsupgrades_oxygen",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_adrenaline",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_adrenaline",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_battery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_battery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_diamondwaferstack",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_diamondwaferstack",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_liverfilter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_liverfilter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_metabolic",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_metabolic",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrade_densebattery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrade_densebattery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_heatengine",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_heatengine",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_linearframe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_linearframe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_bonebattery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_bonebattery",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_boneflex",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_boneflex",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_bonelacing",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_bonelacing",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_capacitorframe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_capacitorframe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_piezo",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_piezo",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_spinalinjector",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_spinalinjector",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_sandevistan",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_sandevistan",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:boneupgrades_cyberskull",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_arterialturbine",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_arterialturbine",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_chromatophores",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_chromatophores",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_synthskin",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_synthskin",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_immuno",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_immuno",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_faceplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_faceplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_netheriteplating",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_netheriteplating",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_solarskin",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_solarskin",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_subdermalarmor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_subdermalarmor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_subdermalspikes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_subdermalspikes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_syntheticsetules",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_syntheticsetules",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_metalplating",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:skinupgrades_metalplating",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:muscleupgrades_synthmuscle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:muscleupgrades_synthmuscle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:muscleupgrades_wiredreflexes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:muscleupgrades_wiredreflexes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightarm_goldplated",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_armcannon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_armcannon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_flywheel",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_flywheel",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_claws",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_claws",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_crafthands",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_crafthands",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_drillfist",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_drillfist",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_firestarter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_firestarter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_pneumaticwrist",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_pneumaticwrist",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_reinforcedknuckles",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_reinforcedknuckles",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftarm_goldplated",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftarm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightleg_goldplated",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_rightleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_metaldetector",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_metaldetector",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_anklebracers",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_anklebracers",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_jumpboost",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_jumpboost",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_propellers",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_propellers",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_spurs",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_spurs",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_ocelotpaws",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:legupgrades_ocelotpaws",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftleg_goldplated",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:basecyberware_leftleg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:armupgrades_arccannon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:organsupgrades_dualisticconverter",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "createcybernetics:brainupgrades_idem",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

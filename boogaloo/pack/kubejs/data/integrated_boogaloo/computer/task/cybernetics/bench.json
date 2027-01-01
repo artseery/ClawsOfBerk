@@ -1,0 +1,53 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_bench.title",
+  "description": "task.integrated_boogaloo.cybernetics_bench.description",
+  "showcase": [
+    "@item:createcybernetics:engineering_table",
+    "@recipe:createcybernetics:engineering_table"
+  ],
+  "icon": "createcybernetics:engineering_table",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 1,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "shape": "hexagon",
+  "requires": [],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "createcybernetics:engineering_table",
+      "description": "task.integrated_boogaloo.cybernetics_bench.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "createcybernetics:organsupgrades_metabolic",
+      "count": 1
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_intro"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_bench"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_harvester"
+    },
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ],
+  "line_axis": "horizontal"
+}

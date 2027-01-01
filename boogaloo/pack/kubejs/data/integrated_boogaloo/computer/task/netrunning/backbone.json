@@ -1,0 +1,34 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_backbone.title",
+  "description": "task.integrated_boogaloo.netrunning_backbone.description",
+  "icon": "createcybernetics:data_cache",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 5,
+  "position": {
+    "x": 3,
+    "y": 1
+  },
+  "availability": "automatic",
+  "shape": "diamond",
+  "requires": [
+    "integrated_boogaloo:netrunning/jack_in"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:netrunner/ssh_rook",
+      "description": "task.integrated_boogaloo.netrunning_backbone.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 2
+    }
+  ],
+  "line_axis": "horizontal"
+}

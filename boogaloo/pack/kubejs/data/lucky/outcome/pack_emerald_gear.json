@@ -1,0 +1,43 @@
+{
+  "type": "lucky:random",
+  "luck": 1,
+  "chance": 0.8,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_mask"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_chestplate"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_leggings"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_boots"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_sword"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_pickaxe"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_axe"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_shovel"
+    },
+    {
+      "type": "lucky:item",
+      "item": "opposing_force:emerald_hoe"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_jack_in.title",
+  "description": "task.integrated_boogaloo.netrunning_jack_in.description",
+  "icon": "createcybernetics:link_cable",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 2,
+  "position": {
+    "x": 1,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:netrunning/kit"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:netrunning/jacked_in",
+      "description": "task.integrated_boogaloo.netrunning_jack_in.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 2
+    }
+  ],
+  "line_axis": "horizontal"
+}

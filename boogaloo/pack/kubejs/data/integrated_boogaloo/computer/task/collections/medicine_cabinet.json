@@ -1,0 +1,77 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.medicine_cabinet.title",
+  "description": "task.integrated_boogaloo.collection.medicine_cabinet.description",
+  "icon": "integrated_superheroes:syringe_super_soldier_steve_rogers",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 900,
+  "position": {
+    "x": 0,
+    "y": 9
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:super_serums/spider",
+    "integrated_boogaloo:super_serums/super_soldier",
+    "integrated_boogaloo:super_serums/panther",
+    "integrated_boogaloo:super_serums/daredevil",
+    "integrated_boogaloo:super_serums/squirrel_girl",
+    "integrated_boogaloo:super_serums/hulk",
+    "integrated_boogaloo:super_serums/iceman",
+    "integrated_boogaloo:super_serums/cyclops",
+    "integrated_boogaloo:super_serums/quicksilver",
+    "integrated_boogaloo:super_serums/kitty_pryde",
+    "integrated_boogaloo:super_serums/colossus",
+    "integrated_boogaloo:super_serums/storm",
+    "integrated_boogaloo:super_serums/magneto",
+    "integrated_boogaloo:super_serums/scarlet_witch",
+    "integrated_boogaloo:super_serums/wolverine",
+    "integrated_boogaloo:super_serums/deadpool",
+    "integrated_boogaloo:super_serums/human_torch",
+    "integrated_boogaloo:super_serums/invisible_woman",
+    "integrated_boogaloo:super_serums/mr_fantastic",
+    "integrated_boogaloo:super_serums/the_thing",
+    "integrated_boogaloo:super_serums/binary",
+    "integrated_boogaloo:super_serums/viltrumite",
+    "integrated_boogaloo:super_serums/jubilee",
+    "integrated_boogaloo:super_serums/gambit",
+    "integrated_boogaloo:super_serums/rogue",
+    "integrated_boogaloo:super_serums/kryptonian",
+    "integrated_boogaloo:super_serums/martian",
+    "integrated_boogaloo:super_serums/shazam",
+    "integrated_boogaloo:super_serums/atlantean",
+    "integrated_boogaloo:super_serums/amazon",
+    "integrated_boogaloo:super_serums/sonic",
+    "integrated_boogaloo:super_serums/compound_v",
+    "integrated_boogaloo:super_serums/groot",
+    "integrated_boogaloo:super_serums/juggernaut",
+    "integrated_boogaloo:super_serums/ghost_rider",
+    "integrated_boogaloo:super_serums/beast",
+    "integrated_boogaloo:super_serums/jean_grey",
+    "integrated_boogaloo:super_serums/nightcrawler",
+    "integrated_boogaloo:super_serums/angel",
+    "integrated_boogaloo:super_serums/professor_x",
+    "integrated_boogaloo:super_serums/silver_surfer",
+    "integrated_boogaloo:super_serums/swamp_thing"
+  ],
+  "objectives": [],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 3000
+    },
+    {
+      "type": "item",
+      "item": "antarchy:rainbow_sugar",
+      "count": 1
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:prestige",
+      "mode": "choice"
+    }
+  ]
+}

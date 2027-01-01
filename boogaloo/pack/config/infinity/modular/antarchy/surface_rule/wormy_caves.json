@@ -1,0 +1,102 @@
+{
+	"biomes": [
+		"antarchy:wormy_caves"
+	],
+	"rule": {
+		"type": "minecraft:sequence",
+		"sequence": [
+			{
+				"type": "minecraft:sequence",
+				"sequence": [
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": false
+						},
+						"then_run": {
+							"if_true": {
+								"type": "minecraft:noise_threshold",
+								"min_threshold": -0.28,
+								"noise": "antarchy:surface_blend",
+								"max_threshold": 0.18
+							},
+							"then_run": {
+								"type": "minecraft:block",
+								"result_state": {
+									"Name": "minecraft:mud"
+								}
+							},
+							"type": "minecraft:condition"
+						},
+						"type": "minecraft:condition"
+					},
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": true
+						},
+						"then_run": {
+							"type": "minecraft:block",
+							"result_state": {
+								"Name": "antarchy:loam"
+							}
+						},
+						"type": "minecraft:condition"
+					}
+				]
+			},
+			{
+				"type": "minecraft:sequence",
+				"sequence": [
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": false
+						},
+						"then_run": {
+							"if_true": {
+								"type": "minecraft:noise_threshold",
+								"min_threshold": -0.28,
+								"noise": "antarchy:surface_blend",
+								"max_threshold": 0.18
+							},
+							"then_run": {
+								"type": "minecraft:block",
+								"result_state": {
+									"Name": "minecraft:mud"
+								}
+							},
+							"type": "minecraft:condition"
+						},
+						"type": "minecraft:condition"
+					},
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": true
+						},
+						"then_run": {
+							"type": "minecraft:block",
+							"result_state": {
+								"Name": "antarchy:loam"
+							}
+						},
+						"type": "minecraft:condition"
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:apocalypse"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_leggings"
+  },
+  "ingredients": [
+    {
+      "item": "antarchy:queen_scale"
+    },
+    {
+      "item": "antarchy:primordial_scute"
+    },
+    {
+      "item": "marvel:x_genes"
+    },
+    {
+      "item": "infinity:black_matter"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_leggings",
+    "components": {
+      "integrated_superheroes:suit": "thematic:apocalypse"
+    }
+  }
+}

@@ -1,0 +1,1261 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.eggs_overworld.title",
+  "description": "task.integrated_boogaloo.collection.eggs_overworld.description",
+  "icon": "minecraft:creeper_spawn_egg",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 400,
+  "position": {
+    "x": 0,
+    "y": 4
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "spawn_egg_deep_one",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_deep_one",
+      "description": "item.alexscaves.spawn_egg_deep_one",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_deep_one_knight",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_deep_one_knight",
+      "description": "item.alexscaves.spawn_egg_deep_one_knight",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_deep_one_mage",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_deep_one_mage",
+      "description": "item.alexscaves.spawn_egg_deep_one_mage",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_gossamer_worm",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_gossamer_worm",
+      "description": "item.alexscaves.spawn_egg_gossamer_worm",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_hullbreaker",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_hullbreaker",
+      "description": "item.alexscaves.spawn_egg_hullbreaker",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_lanternfish",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_lanternfish",
+      "description": "item.alexscaves.spawn_egg_lanternfish",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_mine_guardian",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_mine_guardian",
+      "description": "item.alexscaves.spawn_egg_mine_guardian",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_sea_pig",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_sea_pig",
+      "description": "item.alexscaves.spawn_egg_sea_pig",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_tripodfish",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_tripodfish",
+      "description": "item.alexscaves.spawn_egg_tripodfish",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "brown_ant_spawn_egg",
+      "type": "item",
+      "target": "antarchy:brown_ant_spawn_egg",
+      "description": "item.antarchy.brown_ant_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "easter_bunny_spawn_egg",
+      "type": "item",
+      "target": "antarchy:easter_bunny_spawn_egg",
+      "description": "item.antarchy.easter_bunny_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "kraken_spawn_egg",
+      "type": "item",
+      "target": "antarchy:kraken_spawn_egg",
+      "description": "item.antarchy.kraken_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "rainbow_ant_spawn_egg",
+      "type": "item",
+      "target": "antarchy:rainbow_ant_spawn_egg",
+      "description": "item.antarchy.rainbow_ant_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "backup_dancer_spawn_egg",
+      "type": "item",
+      "target": "electric_boogaloo:backup_dancer_spawn_egg",
+      "description": "item.electric_boogaloo.backup_dancer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "electric_boogaloo_spawn_egg",
+      "type": "item",
+      "target": "electric_boogaloo:electric_boogaloo_spawn_egg",
+      "description": "item.electric_boogaloo.electric_boogaloo_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "guard_spawn_egg",
+      "type": "item",
+      "target": "guardvillagers:guard_spawn_egg",
+      "description": "item.guardvillagers.guard_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "illusioner_spawn_egg",
+      "type": "item",
+      "target": "guardvillagers:illusioner_spawn_egg",
+      "description": "item.guardvillagers.illusioner_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_cockatrice",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_cockatrice",
+      "description": "item.iceandfire.spawn_egg_cockatrice",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_fire_dragon",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_fire_dragon",
+      "description": "item.iceandfire.spawn_egg_fire_dragon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_ghost",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_ghost",
+      "description": "item.iceandfire.spawn_egg_ghost",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_gorgon",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_gorgon",
+      "description": "item.iceandfire.spawn_egg_gorgon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_ice_dragon",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_ice_dragon",
+      "description": "item.iceandfire.spawn_egg_ice_dragon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_lightning_dragon",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_lightning_dragon",
+      "description": "item.iceandfire.spawn_egg_lightning_dragon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_siren",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_siren",
+      "description": "item.iceandfire.spawn_egg_siren",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "baron_zemo_spawn_egg",
+      "type": "item",
+      "target": "marvel:baron_zemo_spawn_egg",
+      "description": "item.marvel.baron_zemo_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hydra_agent_spawn_egg",
+      "type": "item",
+      "target": "marvel:hydra_agent_spawn_egg",
+      "description": "item.marvel.hydra_agent_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "red_skull_spawn_egg",
+      "type": "item",
+      "target": "marvel:red_skull_spawn_egg",
+      "description": "item.marvel.red_skull_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "winter_soldier_spawn_egg",
+      "type": "item",
+      "target": "marvel:winter_soldier_spawn_egg",
+      "description": "item.marvel.winter_soldier_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "allay_spawn_egg",
+      "type": "item",
+      "target": "minecraft:allay_spawn_egg",
+      "description": "item.minecraft.allay_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "armadillo_spawn_egg",
+      "type": "item",
+      "target": "minecraft:armadillo_spawn_egg",
+      "description": "item.minecraft.armadillo_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "axolotl_spawn_egg",
+      "type": "item",
+      "target": "minecraft:axolotl_spawn_egg",
+      "description": "item.minecraft.axolotl_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bat_spawn_egg",
+      "type": "item",
+      "target": "minecraft:bat_spawn_egg",
+      "description": "item.minecraft.bat_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bee_spawn_egg",
+      "type": "item",
+      "target": "minecraft:bee_spawn_egg",
+      "description": "item.minecraft.bee_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bogged_spawn_egg",
+      "type": "item",
+      "target": "minecraft:bogged_spawn_egg",
+      "description": "item.minecraft.bogged_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "breeze_spawn_egg",
+      "type": "item",
+      "target": "minecraft:breeze_spawn_egg",
+      "description": "item.minecraft.breeze_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "camel_husk_spawn_egg",
+      "type": "item",
+      "target": "minecraft:camel_husk_spawn_egg",
+      "description": "item.minecraft.camel_husk_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "camel_spawn_egg",
+      "type": "item",
+      "target": "minecraft:camel_spawn_egg",
+      "description": "item.minecraft.camel_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cat_spawn_egg",
+      "type": "item",
+      "target": "minecraft:cat_spawn_egg",
+      "description": "item.minecraft.cat_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cave_spider_spawn_egg",
+      "type": "item",
+      "target": "minecraft:cave_spider_spawn_egg",
+      "description": "item.minecraft.cave_spider_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chicken_spawn_egg",
+      "type": "item",
+      "target": "minecraft:chicken_spawn_egg",
+      "description": "item.minecraft.chicken_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cod_spawn_egg",
+      "type": "item",
+      "target": "minecraft:cod_spawn_egg",
+      "description": "item.minecraft.cod_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "copper_golem_spawn_egg",
+      "type": "item",
+      "target": "minecraft:copper_golem_spawn_egg",
+      "description": "item.minecraft.copper_golem_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cow_spawn_egg",
+      "type": "item",
+      "target": "minecraft:cow_spawn_egg",
+      "description": "item.minecraft.cow_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "creaking_spawn_egg",
+      "type": "item",
+      "target": "minecraft:creaking_spawn_egg",
+      "description": "item.minecraft.creaking_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "creeper_spawn_egg",
+      "type": "item",
+      "target": "minecraft:creeper_spawn_egg",
+      "description": "item.minecraft.creeper_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "dolphin_spawn_egg",
+      "type": "item",
+      "target": "minecraft:dolphin_spawn_egg",
+      "description": "item.minecraft.dolphin_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "donkey_spawn_egg",
+      "type": "item",
+      "target": "minecraft:donkey_spawn_egg",
+      "description": "item.minecraft.donkey_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "drowned_spawn_egg",
+      "type": "item",
+      "target": "minecraft:drowned_spawn_egg",
+      "description": "item.minecraft.drowned_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "elder_guardian_spawn_egg",
+      "type": "item",
+      "target": "minecraft:elder_guardian_spawn_egg",
+      "description": "item.minecraft.elder_guardian_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "evoker_spawn_egg",
+      "type": "item",
+      "target": "minecraft:evoker_spawn_egg",
+      "description": "item.minecraft.evoker_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "fox_spawn_egg",
+      "type": "item",
+      "target": "minecraft:fox_spawn_egg",
+      "description": "item.minecraft.fox_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "frog_spawn_egg",
+      "type": "item",
+      "target": "minecraft:frog_spawn_egg",
+      "description": "item.minecraft.frog_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "glow_squid_spawn_egg",
+      "type": "item",
+      "target": "minecraft:glow_squid_spawn_egg",
+      "description": "item.minecraft.glow_squid_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "goat_spawn_egg",
+      "type": "item",
+      "target": "minecraft:goat_spawn_egg",
+      "description": "item.minecraft.goat_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "guardian_spawn_egg",
+      "type": "item",
+      "target": "minecraft:guardian_spawn_egg",
+      "description": "item.minecraft.guardian_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "horse_spawn_egg",
+      "type": "item",
+      "target": "minecraft:horse_spawn_egg",
+      "description": "item.minecraft.horse_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "husk_spawn_egg",
+      "type": "item",
+      "target": "minecraft:husk_spawn_egg",
+      "description": "item.minecraft.husk_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "iron_golem_spawn_egg",
+      "type": "item",
+      "target": "minecraft:iron_golem_spawn_egg",
+      "description": "item.minecraft.iron_golem_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "llama_spawn_egg",
+      "type": "item",
+      "target": "minecraft:llama_spawn_egg",
+      "description": "item.minecraft.llama_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mooshroom_spawn_egg",
+      "type": "item",
+      "target": "minecraft:mooshroom_spawn_egg",
+      "description": "item.minecraft.mooshroom_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mule_spawn_egg",
+      "type": "item",
+      "target": "minecraft:mule_spawn_egg",
+      "description": "item.minecraft.mule_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "nautilus_spawn_egg",
+      "type": "item",
+      "target": "minecraft:nautilus_spawn_egg",
+      "description": "item.minecraft.nautilus_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ocelot_spawn_egg",
+      "type": "item",
+      "target": "minecraft:ocelot_spawn_egg",
+      "description": "item.minecraft.ocelot_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "panda_spawn_egg",
+      "type": "item",
+      "target": "minecraft:panda_spawn_egg",
+      "description": "item.minecraft.panda_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "parched_spawn_egg",
+      "type": "item",
+      "target": "minecraft:parched_spawn_egg",
+      "description": "item.minecraft.parched_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "parrot_spawn_egg",
+      "type": "item",
+      "target": "minecraft:parrot_spawn_egg",
+      "description": "item.minecraft.parrot_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "phantom_spawn_egg",
+      "type": "item",
+      "target": "minecraft:phantom_spawn_egg",
+      "description": "item.minecraft.phantom_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pig_spawn_egg",
+      "type": "item",
+      "target": "minecraft:pig_spawn_egg",
+      "description": "item.minecraft.pig_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pillager_spawn_egg",
+      "type": "item",
+      "target": "minecraft:pillager_spawn_egg",
+      "description": "item.minecraft.pillager_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "polar_bear_spawn_egg",
+      "type": "item",
+      "target": "minecraft:polar_bear_spawn_egg",
+      "description": "item.minecraft.polar_bear_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "pufferfish_spawn_egg",
+      "type": "item",
+      "target": "minecraft:pufferfish_spawn_egg",
+      "description": "item.minecraft.pufferfish_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "rabbit_spawn_egg",
+      "type": "item",
+      "target": "minecraft:rabbit_spawn_egg",
+      "description": "item.minecraft.rabbit_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ravager_spawn_egg",
+      "type": "item",
+      "target": "minecraft:ravager_spawn_egg",
+      "description": "item.minecraft.ravager_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "salmon_spawn_egg",
+      "type": "item",
+      "target": "minecraft:salmon_spawn_egg",
+      "description": "item.minecraft.salmon_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sheep_spawn_egg",
+      "type": "item",
+      "target": "minecraft:sheep_spawn_egg",
+      "description": "item.minecraft.sheep_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "silverfish_spawn_egg",
+      "type": "item",
+      "target": "minecraft:silverfish_spawn_egg",
+      "description": "item.minecraft.silverfish_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "skeleton_horse_spawn_egg",
+      "type": "item",
+      "target": "minecraft:skeleton_horse_spawn_egg",
+      "description": "item.minecraft.skeleton_horse_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "skeleton_spawn_egg",
+      "type": "item",
+      "target": "minecraft:skeleton_spawn_egg",
+      "description": "item.minecraft.skeleton_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "slime_spawn_egg",
+      "type": "item",
+      "target": "minecraft:slime_spawn_egg",
+      "description": "item.minecraft.slime_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sniffer_spawn_egg",
+      "type": "item",
+      "target": "minecraft:sniffer_spawn_egg",
+      "description": "item.minecraft.sniffer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "snow_golem_spawn_egg",
+      "type": "item",
+      "target": "minecraft:snow_golem_spawn_egg",
+      "description": "item.minecraft.snow_golem_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spider_spawn_egg",
+      "type": "item",
+      "target": "minecraft:spider_spawn_egg",
+      "description": "item.minecraft.spider_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "squid_spawn_egg",
+      "type": "item",
+      "target": "minecraft:squid_spawn_egg",
+      "description": "item.minecraft.squid_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "stray_spawn_egg",
+      "type": "item",
+      "target": "minecraft:stray_spawn_egg",
+      "description": "item.minecraft.stray_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sulfur_cube_spawn_egg",
+      "type": "item",
+      "target": "minecraft:sulfur_cube_spawn_egg",
+      "description": "item.minecraft.sulfur_cube_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "tadpole_spawn_egg",
+      "type": "item",
+      "target": "minecraft:tadpole_spawn_egg",
+      "description": "item.minecraft.tadpole_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "trader_llama_spawn_egg",
+      "type": "item",
+      "target": "minecraft:trader_llama_spawn_egg",
+      "description": "item.minecraft.trader_llama_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "tropical_fish_spawn_egg",
+      "type": "item",
+      "target": "minecraft:tropical_fish_spawn_egg",
+      "description": "item.minecraft.tropical_fish_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "turtle_spawn_egg",
+      "type": "item",
+      "target": "minecraft:turtle_spawn_egg",
+      "description": "item.minecraft.turtle_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "vex_spawn_egg",
+      "type": "item",
+      "target": "minecraft:vex_spawn_egg",
+      "description": "item.minecraft.vex_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "villager_spawn_egg",
+      "type": "item",
+      "target": "minecraft:villager_spawn_egg",
+      "description": "item.minecraft.villager_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "vindicator_spawn_egg",
+      "type": "item",
+      "target": "minecraft:vindicator_spawn_egg",
+      "description": "item.minecraft.vindicator_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "wandering_trader_spawn_egg",
+      "type": "item",
+      "target": "minecraft:wandering_trader_spawn_egg",
+      "description": "item.minecraft.wandering_trader_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "warden_spawn_egg",
+      "type": "item",
+      "target": "minecraft:warden_spawn_egg",
+      "description": "item.minecraft.warden_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "witch_spawn_egg",
+      "type": "item",
+      "target": "minecraft:witch_spawn_egg",
+      "description": "item.minecraft.witch_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "wolf_spawn_egg",
+      "type": "item",
+      "target": "minecraft:wolf_spawn_egg",
+      "description": "item.minecraft.wolf_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "zombie_horse_spawn_egg",
+      "type": "item",
+      "target": "minecraft:zombie_horse_spawn_egg",
+      "description": "item.minecraft.zombie_horse_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "zombie_nautilus_spawn_egg",
+      "type": "item",
+      "target": "minecraft:zombie_nautilus_spawn_egg",
+      "description": "item.minecraft.zombie_nautilus_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "zombie_spawn_egg",
+      "type": "item",
+      "target": "minecraft:zombie_spawn_egg",
+      "description": "item.minecraft.zombie_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "zombie_villager_spawn_egg",
+      "type": "item",
+      "target": "minecraft:zombie_villager_spawn_egg",
+      "description": "item.minecraft.zombie_villager_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "creeper_minion_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:creeper_minion_spawn_egg",
+      "description": "item.mutantmonsters.creeper_minion_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mutant_creeper_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:mutant_creeper_spawn_egg",
+      "description": "item.mutantmonsters.mutant_creeper_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mutant_enderman_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:mutant_enderman_spawn_egg",
+      "description": "item.mutantmonsters.mutant_enderman_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mutant_skeleton_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:mutant_skeleton_spawn_egg",
+      "description": "item.mutantmonsters.mutant_skeleton_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mutant_snow_golem_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:mutant_snow_golem_spawn_egg",
+      "description": "item.mutantmonsters.mutant_snow_golem_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mutant_zombie_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:mutant_zombie_spawn_egg",
+      "description": "item.mutantmonsters.mutant_zombie_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spider_pig_spawn_egg",
+      "type": "item",
+      "target": "mutantmonsters:spider_pig_spawn_egg",
+      "description": "item.mutantmonsters.spider_pig_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "kindling_spawn_egg",
+      "type": "item",
+      "target": "pastel:kindling_spawn_egg",
+      "description": "item.pastel.kindling_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "adjudicator_spawn_egg",
+      "type": "item",
+      "target": "scguns:adjudicator_spawn_egg",
+      "description": "item.scguns.adjudicator_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "blunderer_spawn_egg",
+      "type": "item",
+      "target": "scguns:blunderer_spawn_egg",
+      "description": "item.scguns.blunderer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cog_knight_spawn_egg",
+      "type": "item",
+      "target": "scguns:cog_knight_spawn_egg",
+      "description": "item.scguns.cog_knight_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "cog_minion_spawn_egg",
+      "type": "item",
+      "target": "scguns:cog_minion_spawn_egg",
+      "description": "item.scguns.cog_minion_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "dissident_spawn_egg",
+      "type": "item",
+      "target": "scguns:dissident_spawn_egg",
+      "description": "item.scguns.dissident_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "finforcer_spawn_egg",
+      "type": "item",
+      "target": "scguns:finforcer_spawn_egg",
+      "description": "item.scguns.finforcer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hive_spawn_egg",
+      "type": "item",
+      "target": "scguns:hive_spawn_egg",
+      "description": "item.scguns.hive_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mother_ghast_spawn_egg",
+      "type": "item",
+      "target": "scguns:mother_ghast_spawn_egg",
+      "description": "item.scguns.mother_ghast_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "praetor_spawn_egg",
+      "type": "item",
+      "target": "scguns:praetor_spawn_egg",
+      "description": "item.scguns.praetor_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "redcoat_spawn_egg",
+      "type": "item",
+      "target": "scguns:redcoat_spawn_egg",
+      "description": "item.scguns.redcoat_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "scamp_tank_spawn_egg",
+      "type": "item",
+      "target": "scguns:scamp_tank_spawn_egg",
+      "description": "item.scguns.scamp_tank_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "scampler_spawn_egg",
+      "type": "item",
+      "target": "scguns:scampler_spawn_egg",
+      "description": "item.scguns.scampler_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "signal_beacon_spawn_egg",
+      "type": "item",
+      "target": "scguns:signal_beacon_spawn_egg",
+      "description": "item.scguns.signal_beacon_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sky_carrier_spawn_egg",
+      "type": "item",
+      "target": "scguns:sky_carrier_spawn_egg",
+      "description": "item.scguns.sky_carrier_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "subjugator_spawn_egg",
+      "type": "item",
+      "target": "scguns:subjugator_spawn_egg",
+      "description": "item.scguns.subjugator_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sulfurhead_spawn_egg",
+      "type": "item",
+      "target": "scguns:sulfurhead_spawn_egg",
+      "description": "item.scguns.sulfurhead_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "supply_scamp_spawn_egg",
+      "type": "item",
+      "target": "scguns:supply_scamp_spawn_egg",
+      "description": "item.scguns.supply_scamp_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "swarm_spawn_egg",
+      "type": "item",
+      "target": "scguns:swarm_spawn_egg",
+      "description": "item.scguns.swarm_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "the_merchant_spawn_egg",
+      "type": "item",
+      "target": "scguns:the_merchant_spawn_egg",
+      "description": "item.scguns.the_merchant_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "trauma_unit_spawn_egg",
+      "type": "item",
+      "target": "scguns:trauma_unit_spawn_egg",
+      "description": "item.scguns.trauma_unit_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "viventrum_spawn_egg",
+      "type": "item",
+      "target": "scguns:viventrum_spawn_egg",
+      "description": "item.scguns.viventrum_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "plunderer_spawn_egg",
+      "type": "item",
+      "target": "supplementaries:plunderer_spawn_egg",
+      "description": "item.supplementaries.plunderer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "paleontologist_spawn_egg",
+      "type": "item",
+      "target": "wan_ancient_beasts:paleontologist_spawn_egg",
+      "description": "item.wan_ancient_beasts.paleontologist_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "raider_spawn_egg",
+      "type": "item",
+      "target": "wan_ancient_beasts:raider_spawn_egg",
+      "description": "item.wan_ancient_beasts.raider_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "tamer_spawn_egg",
+      "type": "item",
+      "target": "wan_ancient_beasts:tamer_spawn_egg",
+      "description": "item.wan_ancient_beasts.tamer_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "alder_ent_spawn_egg",
+      "type": "item",
+      "target": "witchery:alder_ent_spawn_egg",
+      "description": "item.witchery.alder_ent_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "baba_yaga_spawn_egg",
+      "type": "item",
+      "target": "witchery:baba_yaga_spawn_egg",
+      "description": "item.witchery.baba_yaga_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "banshee_spawn_egg",
+      "type": "item",
+      "target": "witchery:banshee_spawn_egg",
+      "description": "item.witchery.banshee_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "coven_witch_spawn_egg",
+      "type": "item",
+      "target": "witchery:coven_witch_spawn_egg",
+      "description": "item.witchery.coven_witch_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "death_spawn_egg",
+      "type": "item",
+      "target": "witchery:death_spawn_egg",
+      "description": "item.witchery.death_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "elle_spawn_egg",
+      "type": "item",
+      "target": "witchery:elle_spawn_egg",
+      "description": "item.witchery.elle_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hawthorn_ent_spawn_egg",
+      "type": "item",
+      "target": "witchery:hawthorn_ent_spawn_egg",
+      "description": "item.witchery.hawthorn_ent_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hobgoblin_spawn_egg",
+      "type": "item",
+      "target": "witchery:hobgoblin_spawn_egg",
+      "description": "item.witchery.hobgoblin_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "horned_huntsman_spawn_egg",
+      "type": "item",
+      "target": "witchery:horned_huntsman_spawn_egg",
+      "description": "item.witchery.horned_huntsman_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "lilith_spawn_egg",
+      "type": "item",
+      "target": "witchery:lilith_spawn_egg",
+      "description": "item.witchery.lilith_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mandrake_spawn_egg",
+      "type": "item",
+      "target": "witchery:mandrake_spawn_egg",
+      "description": "item.witchery.mandrake_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "owl_spawn_egg",
+      "type": "item",
+      "target": "witchery:owl_spawn_egg",
+      "description": "item.witchery.owl_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "rowan_ent_spawn_egg",
+      "type": "item",
+      "target": "witchery:rowan_ent_spawn_egg",
+      "description": "item.witchery.rowan_ent_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spectral_pig_spawn_egg",
+      "type": "item",
+      "target": "witchery:spectral_pig_spawn_egg",
+      "description": "item.witchery.spectral_pig_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spectre_spawn_egg",
+      "type": "item",
+      "target": "witchery:spectre_spawn_egg",
+      "description": "item.witchery.spectre_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "vampire_spawn_egg",
+      "type": "item",
+      "target": "witchery:vampire_spawn_egg",
+      "description": "item.witchery.vampire_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "werewolf_spawn_egg",
+      "type": "item",
+      "target": "witchery:werewolf_spawn_egg",
+      "description": "item.witchery.werewolf_spawn_egg",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 8000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "render_mob_from_spawn_egg": false
+}

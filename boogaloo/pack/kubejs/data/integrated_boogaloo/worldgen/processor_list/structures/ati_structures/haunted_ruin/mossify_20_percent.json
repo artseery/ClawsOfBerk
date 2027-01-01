@@ -1,0 +1,553 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "block": "minecraft:cobblestone",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:mossy_cobblestone"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.35,
+      "output_block": "supplementaries:urn"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:decorated_pot",
+      "probability": 0.045,
+      "output_block": "lucky:lucky_block"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:flower_pot",
+      "probability": 0.12,
+      "output_blocks": [
+        "supplementaries:urn",
+        "supplementaries:jar"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stone_pressure_plate",
+      "probability": 0.2,
+      "output_blocks": [
+        "securitycraft:mine",
+        "securitycraft:bouncing_betty"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oak_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:dark_oak_pressure_plate",
+      "probability": 0.25,
+      "output_block": "witchery:bear_trap"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:hay_block",
+      "probability": 0.04,
+      "output_blocks": [
+        "refurbished_furniture:red_trampoline",
+        "refurbished_furniture:yellow_trampoline",
+        "refurbished_furniture:lime_trampoline"
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stone",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate",
+      "probability": 0.003,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cobbled_deepslate",
+      "probability": 0.002,
+      "output_block": "randomium:randomium_ore_deepslate"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:candle",
+      "probability": 0.25,
+      "output_block": "supplementaries:candle_holder"
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "0"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "south"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "1"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "south"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "2"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "west"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "3"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "west"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "4"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "west"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "5"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "west"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "6"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "north"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "7"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "north"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "8"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "north"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "9"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "north"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "10"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "east"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "11"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "east"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "12"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "east"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "13"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "east"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "14"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "south"
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_blockstate_match",
+            "block_state": {
+              "Name": "minecraft:skeleton_skull",
+              "Properties": {
+                "rotation": "15"
+              }
+            },
+            "probability": 0.5
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "netherexp:burning_skull_block",
+            "Properties": {
+              "facing": "south"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:bone_block",
+      "probability": 1.0,
+      "output_block": "netherexp:stacked_bones"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:campfire",
+      "probability": 0.5,
+      "output_block": "netherexp:treacherous_campfire"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lantern",
+      "probability": 0.5,
+      "output_block": "netherexp:treacherous_lantern"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:soul_lantern",
+      "probability": 0.5,
+      "output_block": "netherexp:treacherous_lantern"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cobblestone",
+      "probability": 0.2,
+      "output_block": "minecraft:mossy_cobblestone"
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_planks",
+      "output_block": "witchery:hawthorn_planks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_stairs",
+      "output_block": "witchery:hawthorn_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_slab",
+      "output_block": "witchery:hawthorn_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_fence",
+      "output_block": "witchery:hawthorn_fence",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_fence_gate",
+      "output_block": "witchery:hawthorn_fence_gate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_trapdoor",
+      "output_block": "witchery:hawthorn_trapdoor",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_door",
+      "output_block": "witchery:hawthorn_door",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_log",
+      "output_block": "witchery:hawthorn_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_wood",
+      "output_block": "witchery:hawthorn_wood",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_button",
+      "output_block": "witchery:hawthorn_button",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:spruce_pressure_plate",
+      "output_block": "witchery:hawthorn_pressure_plate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_spruce_log",
+      "output_block": "witchery:stripped_hawthorn_log",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:stripped_spruce_wood",
+      "output_block": "witchery:stripped_hawthorn_wood",
+      "probability": 1.0
+    }
+  ]
+}

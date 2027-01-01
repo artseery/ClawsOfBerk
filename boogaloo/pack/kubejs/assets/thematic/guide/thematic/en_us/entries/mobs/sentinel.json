@@ -1,0 +1,21 @@
+{
+  "name": "Sentinel",
+  "category": "thematic:mobs",
+  "icon": "thematic:mutant_gene",
+  "sort": 3,
+  "priority": 10,
+  "pages": [
+    "{#0000EE}HEALTH POINTS:{/} 500\n{#0000EE}SPAWN CONDITIONS:{/}\n[Abandoned Street](thematic:structures/abandoned_street)\n{#0000EE}BEHAVIOR:{/} Hostile\n{#0000EE}ATTACK RANGE:{/} 25 Blocks\n{#0000EE}DROPS:{/}\n[{#AA00AA}1 to 3 Processing Units](tip:35% chance to drop.){/}\n[{#AA00AA}1 to 2 Advanced Computing Engines](tip:5% chance to drop.){/}\n[{#AA00AA}4 to 9 Redstone](tip:100% chance to drop.){/}\n[{#AA00AA}1 X-Genes](tip:15% chance to drop.){/}\n{#0000EE}ATTACKS:{/}\n[{#AA00AA}Electric Orb](tip:Shoots an electric orb that homes in on enemies, stunning on hit.)\n[{/}{#AA00AA}Ground Slam](tip:Slams his fists into the ground when approached, dealing AOE damage.)\n[{/}{#AA00AA}Sweeping Laser](tip:Shoots a laser out in front of him, dealing AOE damage.){/}",
+    {
+      "type": "figure",
+      "name": "Sentinel",
+      "text": " ",
+      "entity": "thematic:sentinel"
+    },
+    {
+      "type": "spotlight",
+      "item": "marvel:x_genes",
+      "text": "Sentinels sometimes drop X-Genes."
+    }
+  ]
+}

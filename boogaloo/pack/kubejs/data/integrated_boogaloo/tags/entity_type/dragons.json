@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "iceandfire:fire_dragon",
+    "iceandfire:ice_dragon",
+    "iceandfire:lightning_dragon",
+    "antarchy:nightmare",
+    { "id": "#bookofdragons:dragons", "required": false },
+    { "id": "bda:dragon", "required": false },
+    { "id": "bda:deadly_nadder", "required": false },
+    { "id": "bda:gronckle", "required": false },
+    { "id": "bda:red_death", "required": false }
+  ]
+}

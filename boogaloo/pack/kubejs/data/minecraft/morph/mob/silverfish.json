@@ -1,0 +1,14 @@
+{
+    "forEntity": "minecraft:silverfish",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityHideInBlock",
+            "durationTicks": 200,
+            "cooldown": 600,
+            "slot": 1
+        }
+    ]
+}

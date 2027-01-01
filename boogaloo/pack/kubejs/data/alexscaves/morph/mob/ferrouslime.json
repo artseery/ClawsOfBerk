@@ -1,0 +1,36 @@
+{
+    "forEntity": "alexscaves:ferrouslime",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "alexscaves:magnetizing"
+            ]
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 2.0,
+            "damage": 20.0,
+            "knockback": 0.4,
+            "cooldown": 60,
+            "soundEventId": "alexscaves:ferrouslime_combine",
+            "slot": 1
+        }
+    ]
+}

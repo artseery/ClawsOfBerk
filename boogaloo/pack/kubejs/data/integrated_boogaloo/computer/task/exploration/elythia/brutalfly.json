@@ -1,0 +1,78 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_brutalfly.title",
+  "description": "task.integrated_boogaloo.elythia_brutalfly.description",
+  "showcase": [
+    "@entity:antarchy:brutalfly"
+  ],
+  "icon": "antarchy:brutalfly_spawn_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 23,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:brutalfly",
+      "description": "task.integrated_boogaloo.elythia_brutalfly.goal",
+      "count": 1
+    },
+    {
+      "id": "wing",
+      "type": "item",
+      "target": "antarchy:brutalfly_wing",
+      "description": "task.integrated_boogaloo.elythia_brutalfly.wing",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "archive",
+      "entry": "antarchy:brutalfly"
+    }
+  ]
+}

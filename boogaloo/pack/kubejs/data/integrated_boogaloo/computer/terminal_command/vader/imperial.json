@@ -1,0 +1,25 @@
+{
+  "command": "imperial",
+  "hidden": true,
+  "requires": {
+    "tasks": [
+      "integrated_boogaloo:hit_list/vader_intercept"
+    ]
+  },
+  "once": false,
+  "typing": true,
+  "typing_speed": 40,
+  "output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.vader_imperial.1",
+      "style": "system"
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.vader_imperial.2",
+      "delay": 700
+    }
+  ],
+  "programs": [
+    "integrated_boogaloo:vader_offer"
+  ]
+}

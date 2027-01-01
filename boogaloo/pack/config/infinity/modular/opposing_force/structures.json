@@ -1,0 +1,37 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "opposing_force:motif_mega",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "opposing_force:motif_mega"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "opposing_force:motif_ruin",
+			"data": {
+				"step": "underground_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"type": "opposing_force:motif",
+								"weight": 1,
+								"minCount": 1,
+								"maxCount": 2
+							}
+						]
+					}
+				},
+				"id": "opposing_force:motif_ruin"
+			}
+		}
+	]
+}

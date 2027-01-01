@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_compile.title",
+  "description": "task.integrated_boogaloo.netrunning_compile.description",
+  "icon": "createcybernetics:quickhack_shard",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 3,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:netrunning/jack_in"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:netrunner/compile",
+      "description": "task.integrated_boogaloo.netrunning_compile.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "createcybernetics:quickhack_shard",
+      "count": 3
+    }
+  ],
+  "line_axis": "horizontal"
+}

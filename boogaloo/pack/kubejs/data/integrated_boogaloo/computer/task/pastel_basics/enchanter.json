@@ -1,0 +1,46 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_enchanter.title",
+  "description": "task.integrated_boogaloo.pastel_enchanter.description",
+  "showcase": [
+    "@item:pastel:enchanter",
+    "@recipe:pastel:enchanter"
+  ],
+  "icon": "pastel:enchanter",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 16,
+  "position": {
+    "x": 8,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/liquid_crystal"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:midgame/build_enchanting_structure",
+      "description": "task.integrated_boogaloo.pastel_enchanter.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:experience_bottle",
+      "count": 16
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_enchanter"
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_enchanter"
+    }
+  ],
+  "line_axis": "vertical"
+}

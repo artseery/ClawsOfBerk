@@ -1,0 +1,65 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_tigers_eye.title",
+  "description": "task.integrated_boogaloo.pastel_tigers_eye.description",
+  "showcase": [
+    "@recipe:antarchy:amber_moss_block"
+  ],
+  "icon": "antarchy:tigers_eye",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 3,
+  "position": {
+    "x": 2,
+    "y": -1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/first_pedestal"
+  ],
+  "objectives": [
+    {
+      "id": "gem",
+      "type": "advancement",
+      "target": "integrated_boogaloo:color/tigers_eye",
+      "description": "task.integrated_boogaloo.pastel_tigers_eye.gem",
+      "count": 1
+    },
+    {
+      "id": "moss",
+      "type": "item",
+      "target": "antarchy:amber_moss_block",
+      "description": "task.integrated_boogaloo.pastel_tigers_eye.moss",
+      "count": 2,
+      "optional": true
+    },
+    {
+      "id": "citrine",
+      "type": "item",
+      "target": "pastel:citrine_shard",
+      "description": "task.integrated_boogaloo.pastel_tigers_eye.citrine",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:fermented_spider_eye",
+      "count": 4
+    },
+    {
+      "type": "antcoins",
+      "amount": 10
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_tigers_eye"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_ant_worlds"
+    }
+  ],
+  "line_axis": "horizontal"
+}

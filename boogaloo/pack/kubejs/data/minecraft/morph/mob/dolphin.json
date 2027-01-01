@@ -1,0 +1,22 @@
+{
+    "forEntity": "minecraft:dolphin",
+    "traits": [
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 4.0,
+            "landMultiplier": 0.1
+        },
+        {
+            "type": "traitMoistSkin"
+        },
+        {
+            "type": "abilitySelfBuff",
+            "effectId": "minecraft:dolphins_grace",
+            "amplifier": 0,
+            "durationTicks": 200,
+            "cooldown": 600,
+            "soundEventId": "minecraft:entity.dolphin.play",
+            "slot": 1
+        }
+    ]
+}

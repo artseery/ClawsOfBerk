@@ -1,0 +1,53 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_tame_speed_stinger.title",
+  "description": "task.integrated_boogaloo.dragon_academy_tame_speed_stinger.description",
+  "showcase": [
+    "@entity:bookofdragons:speed_stinger"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 438,
+  "position": {
+    "x": 8,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/forbidden_friendship"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/tamed_speed_stinger",
+      "description": "task.integrated_boogaloo.dragon_academy_tame_speed_stinger.goal",
+      "count": 1
+    },
+    {
+      "id": "bond",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/bonded_speed_stinger",
+      "description": "task.integrated_boogaloo.dragon_academy_tame_speed_stinger.bond",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 250
+    },
+    {
+      "type": "item",
+      "item": "minecraft:salmon",
+      "count": 32
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:bda_speed_stinger"
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon_entity": "bookofdragons:speed_stinger"
+}

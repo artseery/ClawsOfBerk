@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Prep time",
+  "body": "You made a Batman suit. Ground rules. You brood on rooftops now, you keep a folder on how to take down every one of your friends, and you always carry shark repellent.\n\nAlso you're an orphan now.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/suit_batman",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 0.3,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} subtitle {\"text\": \"You'll be back in a bit\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} title {\"text\": \"SPEED FORCE\", \"color\": \"yellow\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run particle minecraft:electric_spark ~ ~1 ~ 1 1 1 0.5 120"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 1 1.6"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded as {playerName} run thematic dev pocket enter thematic:speed_force",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute as {playerName} run thematic dev pocket exit",
+      "delay": 620
+    }
+  ]
+}

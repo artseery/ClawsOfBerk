@@ -1,0 +1,14 @@
+{
+    "forEntity": "createcybernetics:pigstrom",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 45.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.knockback_resistance": 0.15
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        }
+    ]
+}

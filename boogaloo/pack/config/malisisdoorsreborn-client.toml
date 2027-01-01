@@ -1,0 +1,7 @@
+[general]
+	#Show colour-coded door placement previews.
+	placementHighlight = true
+	#Large door rendering distance in blocks.
+	# Default: 192
+	# Range: 16 ~ 512
+	largeDoorRenderDistance = 192

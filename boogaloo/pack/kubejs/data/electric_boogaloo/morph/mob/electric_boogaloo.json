@@ -1,0 +1,37 @@
+{
+    "forEntity": "electric_boogaloo:electric_boogaloo",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 0.45
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "slot": 1,
+            "radius": 4.5,
+            "damage": 50.0,
+            "knockback": 1.3,
+            "cooldown": 100,
+            "soundEventId": "minecraft:entity.lightning_bolt.impact"
+        },
+        {
+            "type": "abilitySelfBuff",
+            "slot": 2,
+            "effectId": "minecraft:speed",
+            "amplifier": 1,
+            "durationTicks": 160,
+            "cooldown": 600,
+            "soundEventId": "minecraft:entity.lightning_bolt.thunder"
+        },
+        {
+            "type": "abilityDance",
+            "slot": 3,
+            "cooldown": 40,
+            "soundEventId": "minecraft:block.note_block.bell"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "That wasn't me",
+  "body": "I didn't send the armor one. I'd never ask for your armor, I can't even lift armor. Melbot printed red pages all night and he won't look at me. I've unplugged him twice and he keeps getting plugged back in.\n\nWhatever's in him came out of that Stone. Type trace into your Terminal and see where it's hiding. Do it at a Server Tower if you can.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:ultron_spoof_trayaurus",
+    "delay_minutes": 20
+  },
+  "conditions": {
+    "not_advancements": [
+      "integrated_boogaloo:ultron/purged"
+    ]
+  }
+}

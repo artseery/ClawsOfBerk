@@ -1,0 +1,48 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.witchery_tarot.title",
+  "description": "task.integrated_boogaloo.witchery_tarot.description",
+  "showcase": [
+    "@recipe:witchery:tarot_deck"
+  ],
+  "icon": "witchery:tarot_deck",
+  "program": "integrated_boogaloo:witchcraft",
+  "category": "integrated_boogaloo:witchcraft",
+  "sort_order": 6,
+  "position": {
+    "x": 3,
+    "y": -1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:witchery_basics/attunement"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "witchery:tarot",
+      "description": "task.integrated_boogaloo.witchery_tarot.goal",
+      "count": 1
+    },
+    {
+      "id": "stone",
+      "type": "item",
+      "target": "witchery:attuned_stone",
+      "description": "task.integrated_boogaloo.witchery_tarot.stone",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:witchery_tarot"
+    }
+  ],
+  "line_axis": "vertical"
+}

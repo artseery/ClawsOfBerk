@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "bench",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "thematic:gadget_batarang"
+    },
+    "C": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "ICI",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "thematic:gadget_bench"
+  },
+  "show_notification": true
+}

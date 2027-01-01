@@ -1,0 +1,14 @@
+{
+  "name": "Food Items",
+  "category": "thematic:getting_started",
+  "icon": "thematic:chimichanga",
+  "sort": 7,
+  "priority": 10,
+  "pages": [
+    "The Chimichanga gives a helpful effect when eaten.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:chimichanga"
+    }
+  ]
+}

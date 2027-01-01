@@ -1,0 +1,2433 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#scguns:heavy_weapon",
+      "required": false
+    },
+    {
+      "id": "alexscaves:dinosaur_train",
+      "required": false
+    },
+    {
+      "id": "alexscaves:heavy_bone",
+      "required": false
+    },
+    {
+      "id": "alexscaves:heavyweight",
+      "required": false
+    },
+    {
+      "id": "alexscaves:pewen_boat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:pewen_chest_boat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:primitive_club",
+      "required": false
+    },
+    {
+      "id": "alexscaves:quarry_smasher",
+      "required": false
+    },
+    {
+      "id": "alexscaves:submarine",
+      "required": false
+    },
+    {
+      "id": "alexscaves:thornwood_boat",
+      "required": false
+    },
+    {
+      "id": "alexscaves:thornwood_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:diamond_minecart",
+      "required": false
+    },
+    {
+      "id": "antarchy:giant_frying_pan",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_black",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_blue",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_brown",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_cyan",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_gray",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_green",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_light_blue",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_light_gray",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_lime",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_magenta",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_orange",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_pink",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_purple",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_red",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_white",
+      "required": false
+    },
+    {
+      "id": "antarchy:hoverboard_yellow",
+      "required": false
+    },
+    {
+      "id": "antarchy:nadir_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:nadir_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:ouranwood_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:ouranwood_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:peach_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:peach_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:truffalo_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:truffalo_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:ultimate_mace",
+      "required": false
+    },
+    {
+      "id": "celestisynth:large_axe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:cyclops_skull",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_skull_fire",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_skull_ice",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_skull_lightning",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_copper_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_copper_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_copper_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_copper_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_diamond_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_diamond_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_diamond_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_diamond_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_gold_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_gold_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_gold_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_gold_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_iron_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_iron_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_iron_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_iron_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_netherite_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_netherite_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_netherite_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_netherite_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_silver_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_silver_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_silver_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_silver_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:hydra_skull",
+      "required": false
+    },
+    {
+      "id": "iceandfire:seaserpent_skull",
+      "required": false
+    },
+    {
+      "id": "iceandfire:stone_statue",
+      "required": false
+    },
+    {
+      "id": "iceandfire:troll_skull",
+      "required": false
+    },
+    {
+      "id": "infinity:altar",
+      "required": false
+    },
+    {
+      "id": "infinity:cosmic_altar",
+      "required": false
+    },
+    {
+      "id": "marvel:mining_drill",
+      "required": false
+    },
+    {
+      "id": "minecraft:pale_oak_boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:pale_oak_chest_boat",
+      "required": false
+    },
+    {
+      "id": "mts:mts.enginebench",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.aa_base",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.aa_turret_37",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.aa_turret_762",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_blackstripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_festive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_orange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_police",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_skyblue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell206_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell47g",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell47g_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell47g_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.bell47g_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_blackred",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_blackredstripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_orangebrown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.comanche_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_blackred",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_extravagant",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_silver",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.e500_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.engineallison250",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.engineamci4",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginebristolmercury",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginedetroitdiesel",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginefordfe428",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginefranklin0335",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginelycomingo360",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginemercedesm102",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginepw610f",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.enginequad",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.firetruck",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_bluestripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_extravagant",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_lime",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_orange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_police",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_redstripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_silver",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_whitestripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.fordmustang69_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.ft17_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.ft17_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.ft17_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.ft17_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_blackwhite",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_cream",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.gmcbrig_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.instrument_aircraft_enginetemp",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.instrument_car_enginetemp_c",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.instrument_car_enginetemp_f",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_acacia",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_bamboo",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_birch",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_cherry",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_crimson",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_darkoak",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_jungle",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_mangrove",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_oak",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_spruce",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_warped",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_beige",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_extravagant",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_police",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_police2",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_silver",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.merc230_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mirrorornament_anvil",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzl37los",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzl37los_arctic",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzl37los_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzl37los_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzl37los_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzlp11",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzlp11_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzlp11_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.pzlp11_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_orange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.quad_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_gold",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_olive",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_orange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_tan",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_yellowwhite",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_blackorange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_blackred",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_blackyellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_bluered",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_bluestripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_brown",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_butter",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_coffee",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.skyhawk_red2",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.trimotor_black",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.trimotor_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.trimotor_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.trimotor_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_blackred",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_blackyellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_blue",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_bluestripe",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_cow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_gray",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_green",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_orange",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_police",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_red",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_redsnail",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_redyellow",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_white",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_winged",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.vulcanair_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_jadegreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_joepeach",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_lightyellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_mint",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_pinkish",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_police",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_purple",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_skyblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.cagouille_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_bluestriped",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_extravagant",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_lime",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_orange",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_skyblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.camaro_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.enginecamarov8",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.engineecoline",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.engineescargoti6",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.enginevwbus",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_joepeach",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_lightyellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_mascar",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_mint",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_skyblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.escargot_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_jadegreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_lightblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_purple",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_desertglow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_jadegreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_joepeach",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_lightblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_mint",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_police",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_purple",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_royal",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_taxi",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.luxorama_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_beige",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_green",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_olive",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_red",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_silver",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.stationmerc_yellow",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:aspen_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:aspen_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cedar_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cedar_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:coconut_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:coconut_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cypress_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cypress_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:fir_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:fir_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:ghaf_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:ghaf_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:joshua_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:joshua_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:larch_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:larch_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mahogany_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mahogany_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:maple_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:maple_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:olive_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:olive_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:palo_verde_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:palo_verde_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:redwood_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:redwood_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:saxaul_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:saxaul_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:sugi_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:sugi_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:willow_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:willow_chest_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:wisteria_boat",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:wisteria_chest_boat",
+      "required": false
+    },
+    {
+      "id": "netherexp:cirripedia_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:ghoul_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:obfuscated_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:occult_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:ossified_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:phase_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:sealed_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:trample_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:treacherous_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "netherexp:wretched_gargoyle_statue",
+      "required": false
+    },
+    {
+      "id": "oritech:accelerator_controller",
+      "required": false
+    },
+    {
+      "id": "oritech:accelerator_motor",
+      "required": false
+    },
+    {
+      "id": "oritech:accelerator_ring",
+      "required": false
+    },
+    {
+      "id": "oritech:accelerator_sensor",
+      "required": false
+    },
+    {
+      "id": "oritech:assembler_block",
+      "required": false
+    },
+    {
+      "id": "oritech:atomic_forge_block",
+      "required": false
+    },
+    {
+      "id": "oritech:augment_application_block",
+      "required": false
+    },
+    {
+      "id": "oritech:basic_generator_block",
+      "required": false
+    },
+    {
+      "id": "oritech:big_solar_panel_block",
+      "required": false
+    },
+    {
+      "id": "oritech:bio_generator_block",
+      "required": false
+    },
+    {
+      "id": "oritech:black_hole_block",
+      "required": false
+    },
+    {
+      "id": "oritech:carbon_plating_block",
+      "required": false
+    },
+    {
+      "id": "oritech:centrifuge_block",
+      "required": false
+    },
+    {
+      "id": "oritech:chainsaw",
+      "required": false
+    },
+    {
+      "id": "oritech:charger_block",
+      "required": false
+    },
+    {
+      "id": "oritech:cooler_block",
+      "required": false
+    },
+    {
+      "id": "oritech:deep_drill_block",
+      "required": false
+    },
+    {
+      "id": "oritech:destroyer_block",
+      "required": false
+    },
+    {
+      "id": "oritech:drone_port_block",
+      "required": false
+    },
+    {
+      "id": "oritech:electric_mace",
+      "required": false
+    },
+    {
+      "id": "oritech:enchanter_block",
+      "required": false
+    },
+    {
+      "id": "oritech:enchantment_catalyst_block",
+      "required": false
+    },
+    {
+      "id": "oritech:energy_pipe_duct_block",
+      "required": false
+    },
+    {
+      "id": "oritech:fertilizer_block",
+      "required": false
+    },
+    {
+      "id": "oritech:fluid_pipe_duct_block",
+      "required": false
+    },
+    {
+      "id": "oritech:foundry_block",
+      "required": false
+    },
+    {
+      "id": "oritech:fragment_forge_block",
+      "required": false
+    },
+    {
+      "id": "oritech:fuel_generator_block",
+      "required": false
+    },
+    {
+      "id": "oritech:hand_drill",
+      "required": false
+    },
+    {
+      "id": "oritech:industrial_glass_block",
+      "required": false
+    },
+    {
+      "id": "oritech:iron_plating_block",
+      "required": false
+    },
+    {
+      "id": "oritech:item_filter_block",
+      "required": false
+    },
+    {
+      "id": "oritech:item_pipe_duct_block",
+      "required": false
+    },
+    {
+      "id": "oritech:laser_arm_block",
+      "required": false
+    },
+    {
+      "id": "oritech:lava_generator_block",
+      "required": false
+    },
+    {
+      "id": "oritech:low_yield_nuke",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_1",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_2",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_3",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_4",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_5",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_6",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_core_7",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_frame_block",
+      "required": false
+    },
+    {
+      "id": "oritech:machine_plating_block",
+      "required": false
+    },
+    {
+      "id": "oritech:metal_beam_block",
+      "required": false
+    },
+    {
+      "id": "oritech:metal_girder_block",
+      "required": false
+    },
+    {
+      "id": "oritech:nickel_plating_block",
+      "required": false
+    },
+    {
+      "id": "oritech:nuke",
+      "required": false
+    },
+    {
+      "id": "oritech:particle_collector_block",
+      "required": false
+    },
+    {
+      "id": "oritech:pipe_booster_block",
+      "required": false
+    },
+    {
+      "id": "oritech:placer_block",
+      "required": false
+    },
+    {
+      "id": "oritech:power_pole_block",
+      "required": false
+    },
+    {
+      "id": "oritech:powered_furnace_block",
+      "required": false
+    },
+    {
+      "id": "oritech:pulverizer_block",
+      "required": false
+    },
+    {
+      "id": "oritech:pump_block",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_absorber_port",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_condenser",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_controller",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_double_rod",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_energy_port",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_fuel_port",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_heat_pipe",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_quad_rod",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_redstone_port",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_reflector",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_rod",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_vent",
+      "required": false
+    },
+    {
+      "id": "oritech:reactor_wall",
+      "required": false
+    },
+    {
+      "id": "oritech:refinery_block",
+      "required": false
+    },
+    {
+      "id": "oritech:refinery_module_block",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_coal",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_copper",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_diamond",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_emerald",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_gold",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_iron",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_lapis",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_nickel",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_platinum",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_redstone",
+      "required": false
+    },
+    {
+      "id": "oritech:resource_node_uranium",
+      "required": false
+    },
+    {
+      "id": "oritech:shrinker_block",
+      "required": false
+    },
+    {
+      "id": "oritech:spawner_cage_block",
+      "required": false
+    },
+    {
+      "id": "oritech:spawner_controller_block",
+      "required": false
+    },
+    {
+      "id": "oritech:steam_engine_block",
+      "required": false
+    },
+    {
+      "id": "oritech:superconductor_duct_block",
+      "required": false
+    },
+    {
+      "id": "oritech:tainted_refinery_block",
+      "required": false
+    },
+    {
+      "id": "oritech:treefeller_block",
+      "required": false
+    },
+    {
+      "id": "oritech:wither_crop_block",
+      "required": false
+    },
+    {
+      "id": "pastel:bedrock_anvil",
+      "required": false
+    },
+    {
+      "id": "pastel:courier_statue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_acacia",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_birch",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_cherry",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_dark_oak",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_jungle",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_mangrove",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_oak",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannon_boat_spruce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:dispenser_minecart",
+      "required": false
+    },
+    {
+      "id": "supplementaries:jar_boat",
+      "required": false
+    },
+    {
+      "id": "supplementaries:statue",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:charger_skull",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:ginkgo_boat",
+      "required": false
+    },
+    {
+      "id": "wan_ancient_beasts:ginkgo_chest_boat",
+      "required": false
+    },
+    {
+      "id": "weeping_angels:coffin",
+      "required": false
+    },
+    {
+      "id": "weeping_angels:statue",
+      "required": false
+    },
+    {
+      "id": "witchery:alder_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:alder_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:altar",
+      "required": false
+    },
+    {
+      "id": "witchery:cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:cauldron_no_logs",
+      "required": false
+    },
+    {
+      "id": "witchery:coffin",
+      "required": false
+    },
+    {
+      "id": "witchery:copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:deepslate_altar_block",
+      "required": false
+    },
+    {
+      "id": "witchery:distillery",
+      "required": false
+    },
+    {
+      "id": "witchery:exposed_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:exposed_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:exposed_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:hawthorn_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:hawthorn_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:icon_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:iron_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:iron_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:iron_witches_oven_fume_extension_component",
+      "required": false
+    },
+    {
+      "id": "witchery:oxidized_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:oxidized_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:oxidized_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:rowan_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:rowan_chest_boat",
+      "required": false
+    },
+    {
+      "id": "witchery:statue_of_hobgoblin_patron",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_exposed_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_exposed_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_exposed_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_oxidized_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_oxidized_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_oxidized_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_weathered_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_weathered_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:waxed_weathered_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:weathered_copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:weathered_copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:weathered_copper_witches_oven_fume_extension",
+      "required": false
+    },
+    {
+      "id": "witchery:werewolf_altar",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.mc172_poplar",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_american",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_netherite",
+      "required": false
+    },
+    {
+      "id": "mts:mtsofficialpack.scout_purple",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_butter",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_cherryred",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_cream",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_green",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_lightblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_orange",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_police",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.crocodile_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.enginecroci4",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.enginehighwaymanv8",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_cherry",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_jadegreenstripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_lime",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_limestripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_mint",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_redstripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_salmonstripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_seagreenstripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_yellow",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.highwayman_yellowstripe",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_black",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_blacksecondary",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_blue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_brown",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_butter",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_cherryred",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_cream",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_gray",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_graysecondary",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_green",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_jadegreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_lightblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_lime",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_limesecondary",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_machine",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_maroon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_maroonlight",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_mintgreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_orange",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_orangesecondary",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_pink",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_purple",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_salmon",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_seagreen",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_skyblue",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_white",
+      "required": false
+    },
+    {
+      "id": "mts:oamp.vwbus_yellow",
+      "required": false
+    }
+  ]
+}

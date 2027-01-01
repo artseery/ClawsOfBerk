@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_toxifin.title",
+  "description": "task.integrated_boogaloo.potato_toxifin.description",
+  "showcase": [
+    "@entity:reimaginingpotatoes:toxifin"
+  ],
+  "icon": "reimaginingpotatoes:toxic_beam",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 7,
+  "position": {
+    "x": 2,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "stat",
+      "target": "reimaginingpotatoes:toxifin",
+      "stat_type": "entity_killed",
+      "description": "task.integrated_boogaloo.potato_toxifin.goal",
+      "count": 1
+    },
+    {
+      "id": "beam",
+      "type": "item",
+      "target": "reimaginingpotatoes:toxic_beam",
+      "description": "task.integrated_boogaloo.potato_toxifin.beam",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

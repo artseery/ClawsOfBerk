@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_angel.title",
+  "description": "task.integrated_boogaloo.super_serums_angel.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_winged_mutation_warren_worthington"
+  ],
+  "icon": "integrated_superheroes:syringe_winged_mutation_warren_worthington",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 46,
+  "position": {
+    "x": 18,
+    "y": 1
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_angel"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_angel",
+      "description": "task.integrated_boogaloo.super_serums_angel.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ]
+}

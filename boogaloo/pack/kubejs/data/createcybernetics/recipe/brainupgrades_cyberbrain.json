@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "N": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "1": {
+      "item": "createcybernetics:frontal_lobe"
+    },
+    "2": {
+      "item": "createcybernetics:parietal_lobe"
+    },
+    "3": {
+      "item": "createcybernetics:occipital_lobe"
+    },
+    "4": {
+      "item": "createcybernetics:temporal_lobe"
+    },
+    "5": {
+      "item": "createcybernetics:cerebellum"
+    },
+    "X": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "a": {
+      "item": "oritech:super_ai_chip"
+    }
+  },
+  "pattern": [
+    " aNN ",
+    "NX2XN",
+    "N1S3N",
+    "NX4XN",
+    "  X5X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:brainupgrades_cyberbrain"
+  }
+}

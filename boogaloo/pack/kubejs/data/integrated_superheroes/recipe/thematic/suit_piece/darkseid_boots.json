@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darkseid"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_boots"
+  },
+  "ingredients": [
+    {
+      "item": "oritech:ion_thruster"
+    },
+    {
+      "item": "oritech:ion_thruster"
+    },
+    {
+      "item": "antarchy:temporal_tuner"
+    },
+    {
+      "item": "antarchy:king_scale"
+    },
+    {
+      "item": "oritech:prometheum_ingot"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darkseid"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.8,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} subtitle {\"text\": \"Somebody dug a tunnel\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} title {\"text\": \"JAILBREAK\", \"color\": \"red\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run playsound minecraft:block.bell.use master @a ~ ~ ~ 2 0.6"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run particle minecraft:campfire_cosy_smoke ~ ~ ~ 1.5 0.5 1.5 0.01 30"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:prisoner ~2 ~ ~",
+      "delay": 20
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:prisoner_knife ~-2 ~ ~1",
+      "delay": 25
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:prisoner_crowbar ~ ~ ~-2",
+      "delay": 30
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:prisoner_strong_crowbar ~1 ~ ~2",
+      "delay": 45
+    }
+  ]
+}

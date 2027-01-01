@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "witchery"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "thematic:fear_shard"
+    },
+    "L": {
+      "item": "thematic:sinestro_corps_logo"
+    },
+    "A": {
+      "item": "witchery:condensed_fear"
+    },
+    "B": {
+      "item": "thematic:fear_battery"
+    }
+  },
+  "pattern": [
+    "SLS",
+    "ABA",
+    "S S"
+  ],
+  "result": {
+    "id": "thematic:yellow_ring"
+  }
+}

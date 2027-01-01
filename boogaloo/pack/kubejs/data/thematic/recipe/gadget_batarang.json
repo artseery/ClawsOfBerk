@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "gadget",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "D": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "pattern": [
+    "IDI",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "thematic:gadget_batarang"
+  },
+  "show_notification": true
+}

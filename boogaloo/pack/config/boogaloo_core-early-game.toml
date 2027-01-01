@@ -1,0 +1,22 @@
+[safe_zone]
+	#Ice and Fire dragon roosts and caves in the Overworld never generate within this many blocks of world spawn.
+	#Only affects new chunks. Ice and Fire's own dangerousDistanceLimit still applies to everything else it covers.
+	# Default: 2500
+	# Range: 0 ~ 30000000
+	dragonLairDistance = 2500
+
+[new_player_damage]
+	#Regular Overworld mobs hit new players for less, climbing to full damage over this many hours of active play.
+	#Phantom Zone Escapees don't come for a player until then either. This replaces escapeeArmorScore.
+	#0 turns both off. The mobDamageRampHours gamerule overrides this in a world where it's 0 or more.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	rampHours = 6.0
+	#Share of full damage a brand new player takes. Melee hits never start below the mob's own unscaled damage.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	startingShare = 0.5
+	#Minutes of progress lost per death, until the player reaches full damage.
+	# Default: 30
+	# Range: 0 ~ 100000
+	minutesLostPerDeath = 30

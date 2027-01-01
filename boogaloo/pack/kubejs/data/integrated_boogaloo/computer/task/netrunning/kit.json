@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_kit.title",
+  "description": "task.integrated_boogaloo.netrunning_kit.description",
+  "icon": "antos:floppy_disk",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 1,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "shape": "hexagon",
+  "requires": [],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "disk_installed",
+      "target": "integrated_boogaloo:netrunner_kit",
+      "description": "task.integrated_boogaloo.netrunning_kit.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_netrunning"
+    },
+    {
+      "type": "antcoins",
+      "amount": 25
+    }
+  ],
+  "line_axis": "horizontal"
+}

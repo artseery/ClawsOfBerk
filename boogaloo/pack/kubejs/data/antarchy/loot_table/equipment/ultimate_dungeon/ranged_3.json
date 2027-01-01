@@ -1,0 +1,817 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:nightmare_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:primordial_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 2,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:blood_crystal_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_red_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_red_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_red_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_red_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_blue_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_blue_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_blue_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_blue_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_green_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_green_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_green_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_green_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_bronze_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_bronze_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_bronze_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_bronze_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_white_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_white_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_white_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_white_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_black_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_black_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_black_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:armor_black_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_helmet",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_chestplate",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_leggings",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_boots",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {
+                    "type": "minecraft:uniform",
+                    "min": 18,
+                    "max": 25
+                  },
+                  "options": "#minecraft:on_random_loot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_bow",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

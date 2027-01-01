@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_conglomerate_shore.title",
+  "description": "task.integrated_boogaloo.elythia_conglomerate_shore.description",
+  "showcase": [
+    "@item:antarchy:conglomerate"
+  ],
+  "icon": "antarchy:conglomerate",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 37,
+  "position": {
+    "x": 5,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:conglomerate_shore",
+      "description": "task.integrated_boogaloo.elythia_conglomerate_shore.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

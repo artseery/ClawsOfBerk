@@ -1,0 +1,32 @@
+{
+  "type": "lucky:group",
+  "luck": 0,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Keycard jackpot!",
+        "color": "dark_aqua",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:item",
+      "item": "securitycraft:keycard_reader"
+    },
+    {
+      "type": "lucky:item",
+      "item": "securitycraft:keycard_lv1"
+    },
+    {
+      "type": "lucky:item",
+      "item": "securitycraft:keycard_lv2"
+    },
+    {
+      "type": "lucky:item",
+      "item": "securitycraft:keycard_lv3"
+    }
+  ]
+}

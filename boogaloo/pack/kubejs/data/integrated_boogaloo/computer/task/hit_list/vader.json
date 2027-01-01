@@ -1,0 +1,79 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_vader.title",
+  "description": "task.integrated_boogaloo.hit_list_vader.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 730,
+  "position": {
+    "x": 3,
+    "y": 7
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "defeat",
+      "type": "advancement",
+      "target": "integrated_superheroes:villains/vader",
+      "description": "task.integrated_boogaloo.hit_list_vader.defeat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 1500
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            },
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 30
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/vader_offer"
+  ],
+  "shape": "octagon",
+  "icon_entity": "thematic:villain_vader",
+  "showcase": [
+    "@entity:thematic:villain_vader",
+    "@item:integrated_superheroes:bleeding_kyber_crystal"
+  ]
+}

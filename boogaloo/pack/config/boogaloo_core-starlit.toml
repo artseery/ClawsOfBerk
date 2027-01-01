@@ -1,0 +1,196 @@
+#Main-hand stats for Starlit Factory weapons. Attack damage is the total shown in the tooltip.
+#Celestial damage multiplies every Celestisynth skill hit (Celestisynth's celestial_damage attribute, base 1).
+[weapons]
+
+	[weapons.celestisynth_aquaflora]
+		# Default: 250.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 250.0
+		# Default: 12.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 12.0
+
+	[weapons.celestisynth_crescentia]
+		# Default: 275.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 275.0
+		# Default: 13.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 13.0
+
+	[weapons.celestisynth_breezebreaker]
+		# Default: 275.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 275.0
+		# Default: 13.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 13.0
+
+	[weapons.celestisynth_frostbound]
+		# Default: 300.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 300.0
+		# Default: 14.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 14.0
+
+	[weapons.celestisynth_solaris]
+		# Default: 320.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 320.0
+		# Default: 15.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 15.0
+
+	[weapons.celestisynth_rainfall_serenity]
+		# Default: -1.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = -1.0
+		# Default: 15.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 15.0
+
+	[weapons.celestisynth_poltergeist]
+		# Default: 350.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 350.0
+		# Default: 16.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 16.0
+
+	[weapons.celestisynth_keres]
+		# Default: 400.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 400.0
+		# Default: 18.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = 18.0
+
+	[weapons.marvel_mjolnir]
+		# Default: 450.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 450.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = -1.0
+
+	[weapons.marvel_stormbreaker]
+		# Default: 450.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 450.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = -1.0
+
+	[weapons.infinity_gauntlet_single_uru_sword]
+		# Default: 300.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 300.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = -1.0
+
+	[weapons.infinity_gauntlet_dual_uru_sword]
+		# Default: 380.0
+		# Range: -1.0 ~ 100000.0
+		attack_damage = 380.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		celestial_damage = -1.0
+
+#Tamed Antarchy Glimmers shed Pastel stardust now and then.
+[glimmer_stardust]
+	#Average ticks between drops per tamed Glimmer (9000 = 7.5 minutes). 0 disables.
+	# Default: 9000
+	# Range: 0 ~ 1000000
+	average_ticks = 9000
+	night_only = false
+
+#Per-piece armor and toughness for the Starlit Factory armor sets. Royal gear (36 total) stays the highest.
+[armor]
+
+	[armor.solar_crystal]
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		toughness = 4.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1024.0
+		helmet_armor = 5.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1024.0
+		chestplate_armor = 12.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1024.0
+		leggings_armor = 10.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1024.0
+		boots_armor = 5.0
+
+	[armor.lunar_stone]
+		# Default: 4.5
+		# Range: 0.0 ~ 1024.0
+		toughness = 4.5
+		# Default: 6.0
+		# Range: 0.0 ~ 1024.0
+		helmet_armor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1024.0
+		chestplate_armor = 12.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1024.0
+		leggings_armor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1024.0
+		boots_armor = 6.0
+
+	[armor.uru]
+		# Default: 5.0
+		# Range: 0.0 ~ 1024.0
+		toughness = 5.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1024.0
+		helmet_armor = 6.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1024.0
+		chestplate_armor = 12.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1024.0
+		leggings_armor = 10.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1024.0
+		boots_armor = 6.0
+
+#Keres hits add a share of the target's max health. Celestisynth scales that share with attack damage
+#and celestial damage, which at Starlit stats is several times the target's health. These are the real shares.
+[keres]
+	#Share of max health added per Keres slash, including those from the Hellbane Sequence.
+	# Default: 0.0025
+	# Range: 0.0 ~ 1.0
+	slash_max_health = 0.0025
+	#Share of max health added by Carnage Incarnate.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	rend_max_health = 0.15
+	#Multiplies the whole damage of each Keres slash, including those from the Hellbane Sequence. Healing is unchanged.
+	# Default: 0.6
+	# Range: 0.0 ~ 100.0
+	slash_damage_multiplier = 0.6
+	#Multiplies the whole damage of Carnage Incarnate. Healing is unchanged.
+	# Default: 0.4
+	# Range: 0.0 ~ 100.0
+	rend_damage_multiplier = 0.4
+
+[shields]
+	# Default: 100.0
+	# Range: 0.0 ~ 100000.0
+	vibranium = 100.0
+	# Default: 150.0
+	# Range: 0.0 ~ 100000.0
+	proto_adamantium = 150.0
+
+#Rainfall Serenity's arrows ignore attack and celestial damage and hit for about 6 (splash 2).
+#Every hit from them (direct, splash, Quasar rain, bounces, turret) is multiplied by this.
+[rainfall_serenity_arrows]
+	# Default: 25.0
+	# Range: 1.0 ~ 10000.0
+	damage_multiplier = 25.0

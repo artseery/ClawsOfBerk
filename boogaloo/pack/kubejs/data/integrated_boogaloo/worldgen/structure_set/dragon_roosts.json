@@ -1,0 +1,42 @@
+{
+  "structures": [
+    {
+      "structure": "bookofdragons:roost_cliff",
+      "weight": 2
+    },
+    {
+      "structure": "bookofdragons:roost_cave",
+      "weight": 2
+    },
+    {
+      "structure": "bookofdragons:roost_barrens",
+      "weight": 2
+    },
+    {
+      "structure": "bookofdragons:roost_glade",
+      "weight": 2
+    },
+    {
+      "structure": "bookofdragons:roost_wetland",
+      "weight": 2
+    },
+    {
+      "structure": "iceandfire:fire_dragon_roost",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:ice_dragon_roost",
+      "weight": 1
+    },
+    {
+      "structure": "iceandfire:lightning_dragon_roost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 30,
+    "separation": 12,
+    "salt": 1640215812
+  }
+}

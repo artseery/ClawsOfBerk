@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "arrived": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "integrated_superheroes:the_void"
+      }
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "netherexp:chapel",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "netherexp:chapel"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "netherexp:devils_misfortune",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+				},
+				"id": "netherexp:devils_misfortune"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "netherexp:mega_fossil",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "none",
+				"spawn_overrides": {
+				},
+				"id": "netherexp:mega_fossil"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "netherexp:mega_fossil_campsite",
+			"data": {
+				"step": "surface_structures",
+				"terrain_adaptation": "beard_thin",
+				"spawn_overrides": {
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"type": "minecraft:skeleton",
+								"weight": 3,
+								"minCount": 1,
+								"maxCount": 1
+							},
+							{
+								"type": "netherexp:vessel",
+								"weight": 5,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					}
+				},
+				"id": "netherexp:mega_fossil_campsite"
+			}
+		},
+		{
+			"weight": 1.0,
+			"key": "netherexp:sanctum",
+			"data": {
+				"step": "raw_generation",
+				"terrain_adaptation": "beard_box",
+				"spawn_overrides": {
+					"ambient": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"misc": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"water_ambient": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"axolotls": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"creature": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"underground_water_creature": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					},
+					"monster": {
+						"bounding_box": "full",
+						"spawns": [
+							{
+								"type": "minecraft:skeleton",
+								"weight": 10,
+								"minCount": 1,
+								"maxCount": 3
+							},
+							{
+								"type": "netherexp:vessel",
+								"weight": 5,
+								"minCount": 1,
+								"maxCount": 2
+							},
+							{
+								"type": "netherexp:banshee",
+								"weight": 5,
+								"minCount": 1,
+								"maxCount": 1
+							},
+							{
+								"type": "netherexp:apparition",
+								"weight": 7,
+								"minCount": 1,
+								"maxCount": 1
+							}
+						]
+					},
+					"water_creature": {
+						"bounding_box": "full",
+						"spawns": [
+						]
+					}
+				},
+				"id": "netherexp:sanctum"
+			}
+		}
+	]
+}

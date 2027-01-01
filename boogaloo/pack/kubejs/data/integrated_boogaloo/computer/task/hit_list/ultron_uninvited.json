@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_uninvited.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_uninvited.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 410,
+  "position": {
+    "x": 1,
+    "y": 4
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "scan",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:ultron/scan",
+      "description": "task.integrated_boogaloo.hit_list_ultron_uninvited.scan"
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/ultron_read_the_stone"
+  ],
+  "rewards": [
+    {
+      "type": "experience_levels",
+      "levels": 5
+    }
+  ],
+  "icon_entity": "thematic:villain_ultron"
+}

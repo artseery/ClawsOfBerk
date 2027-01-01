@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Chocos",
+  "body": "J'onn J'onzz reads minds, flies, walks through walls, turns into anybody, and has like six more powers DC keeps forgetting about. His weakness? Fire. The thing on top of every birthday cake. He's also hooked on Chocos, which are knockoff Oreos from the comics, and the Watchtower has a lock on the snack drawer because of him. I respect that man on a spiritual level.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_martian",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

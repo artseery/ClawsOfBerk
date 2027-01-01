@@ -1,0 +1,31 @@
+{
+  "command": "ssh",
+  "arguments": [
+    "rook@backbone"
+  ],
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:rook_login"
+    ]
+  },
+  "style": "system",
+  "typing": true,
+  "typing_speed": 45,
+  "output": [
+    "guide.integrated_boogaloo.terminal.ssh_rook.1",
+    {
+      "text": "guide.integrated_boogaloo.terminal.ssh_rook.2",
+      "delay": 500
+    },
+    "guide.integrated_boogaloo.terminal.ssh_rook.3",
+    {
+      "text": "guide.integrated_boogaloo.terminal.ssh_rook.4",
+      "style": "highlight",
+      "delay": 400
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.ssh_rook.5",
+      "style": "highlight"
+    }
+  ]
+}

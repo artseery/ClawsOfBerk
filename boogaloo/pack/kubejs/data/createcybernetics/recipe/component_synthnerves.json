@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "D": {
+      "item": "oritech:carbon_fibre_strands"
+    }
+  },
+  "pattern": [
+    " D ",
+    " T ",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:component_synthnerves"
+  }
+}

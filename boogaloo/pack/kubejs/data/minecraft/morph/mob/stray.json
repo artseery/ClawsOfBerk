@@ -1,0 +1,26 @@
+{
+    "forEntity": "minecraft:stray",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitSunburn"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:arrow",
+            "velocity": 1.6,
+            "inaccuracy": 1.0,
+            "effectId": "minecraft:slowness",
+            "effectDuration": 200,
+            "effectAmplifier": 0,
+            "cooldown": 25,
+            "soundEventId": "minecraft:entity.skeleton.shoot",
+            "slot": 1
+        }
+    ]
+}

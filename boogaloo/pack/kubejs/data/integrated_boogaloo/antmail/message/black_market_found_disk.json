@@ -1,0 +1,12 @@
+{
+  "sender": "afterdark@antmail.com",
+  "sender_display": "Antazon After Dark",
+  "sender_avatar_item": "createcybernetics:bodypart_heart",
+  "subject": "You found us",
+  "body": "Congratulations on finding the disk. Most people who go looking for it get disassembled for parts.\n\nInstall it and our private catalog opens on Antazon. Hearts, lungs, a full set of limbs, all shipped same day. If it gets out that we exist, we will find you. And we will kill you.\n\nThis message will not be repeated.",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "integrated_boogaloo:black_market/found_disk"
+  }
+}

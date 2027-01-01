@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "B": {
+      "item": "oritech:small_tank_block"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "   PD",
+    "  PCP",
+    " PBP ",
+    "PCP  ",
+    "PP   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:lungsupgrades_oxygen"
+  }
+}

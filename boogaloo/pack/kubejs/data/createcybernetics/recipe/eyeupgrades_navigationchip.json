@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "P": {
+      "item": "minecraft:blue_dye"
+    },
+    "B": {
+      "item": "oritech:enderic_lens"
+    },
+    "G": {
+      "item": "oritech:silicon_wafer"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "D": {
+      "item": "antarchy:bluestone_repeater"
+    }
+  },
+  "pattern": [
+    " NRN ",
+    " DCD ",
+    "PGBSP",
+    " DCD ",
+    "     "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:eyeupgrades_navigationchip"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Say cheese!",
+        "color": "white",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:item",
+      "item": "vista:viewfinder"
+    },
+    {
+      "type": "lucky:item",
+      "item": "vista:television"
+    },
+    {
+      "type": "lucky:item",
+      "item": "vista:cassette",
+      "count": 3
+    },
+    {
+      "type": "lucky:item",
+      "item": "vista:picture_tape"
+    }
+  ]
+}

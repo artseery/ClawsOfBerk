@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Pure of heart",
+  "body": "SHAZAM is an acronym btw. Solomon, Hercules, Atlas, Zeus, Achilles and Mercury, six of the strongest legends in history pooled their powers together and the wizard handed all of it to a fourteen year old foster kid from Philly. I asked that wizard for powers once and he said I wasn't pure of heart, which, rude, but I was holding a hot dog I'd just stolen off his table so fair enough",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_shazam",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

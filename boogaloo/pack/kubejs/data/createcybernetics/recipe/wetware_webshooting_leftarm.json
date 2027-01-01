@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:grafting_table",
+  "wetware": [
+    {
+      "item": "createcybernetics:bodypart_leftarm"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "marvellegacy:vial_web_fluid"
+    }
+  ],
+  "result": {
+    "id": "createcybernetics:wetware_webshooting_leftarm",
+    "count": 1
+  }
+}

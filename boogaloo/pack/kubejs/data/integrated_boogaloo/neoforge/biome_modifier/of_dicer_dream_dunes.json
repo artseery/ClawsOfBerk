@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:dream_dunes"
+  ],
+  "spawners": {
+    "type": "opposing_force:dicer",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

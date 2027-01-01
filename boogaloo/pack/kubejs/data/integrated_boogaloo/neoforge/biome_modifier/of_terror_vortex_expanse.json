@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "antarchy:vortex_expanse"
+  ],
+  "spawners": {
+    "type": "opposing_force:terror",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

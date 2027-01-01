@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Melbot says sorry",
+  "body": "You beat Ultron!! Melbot just said sorry to me. He made toast to apologise. It was burnt, but it's the thought. Grim still won't go near him.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/defeated",
+    "delay_minutes": 3
+  }
+}

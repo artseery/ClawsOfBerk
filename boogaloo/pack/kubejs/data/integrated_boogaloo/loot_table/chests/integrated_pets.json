@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_magnet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_lucky_block",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_monolith",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_dimensional_door",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_apple_cow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "integrated_inventory_pets:pet_fairie",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

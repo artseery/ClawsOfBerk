@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "period_ticks": 1200,
+  "roostless_cap": 11,
+  "roostless_radius": 512,
+  "per_extra_player": 2,
+  "density_cap": 7,
+  "density_radius": 256,
+  "species_share": 0.35,
+  "abundance": {
+    "region_blocks": 512,
+    "days": 3,
+    "floor": 0,
+    "tide_floor": 0.4
+  },
+  "despawn": {
+    "safe_radius": 64,
+    "unwatched_ticks": 6000,
+    "chance_per_tick": 0.0005
+  },
+  "guard": {
+    "sight_margin": 8,
+    "home_radius": 192,
+    "lived_ticks": 36000
+  }
+}

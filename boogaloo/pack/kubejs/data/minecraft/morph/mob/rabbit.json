@@ -1,0 +1,15 @@
+{
+    "forEntity": "minecraft:rabbit",
+    "traits": [
+        {
+            "type": "traitWitcheryPassiveEffect",
+            "condition": "always",
+            "effects": [
+                {
+                    "id": "minecraft:luck",
+                    "amplifier": 1
+                }
+            ]
+        }
+    ]
+}

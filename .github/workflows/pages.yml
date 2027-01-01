@@ -33,6 +33,7 @@ jobs:
           cp -R artifacts _site/artifacts
           cp dist/ClawsOfBerk-prism.zip _site/
           cp site-index.html _site/index.html
+          cp -R boogaloo _site/boogaloo
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:

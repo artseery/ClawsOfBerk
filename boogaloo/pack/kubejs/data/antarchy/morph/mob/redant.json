@@ -1,0 +1,30 @@
+{
+    "forEntity": "antarchy:red_ant",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 2.0,
+            "damage": 20.0,
+            "knockback": 0.3,
+            "cooldown": 15,
+            "animControllerName": "main_controller",
+            "animName": "attack",
+            "soundEventId": "antarchy:ant_bite",
+            "slot": 1
+        },
+        {
+            "type": "abilityDance",
+            "cooldown": 40,
+            "animControllerName": "main_controller",
+            "animName": "dance",
+            "slot": 2
+        }
+    ]
+}

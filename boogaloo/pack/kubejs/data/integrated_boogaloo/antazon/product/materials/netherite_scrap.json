@@ -1,0 +1,28 @@
+{
+  "name": "computer.integrated_boogaloo.product.materials.netherite_scrap.name",
+  "description": "computer.integrated_boogaloo.product.materials.netherite_scrap.description",
+  "category": "materials",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 400
+    }
+  ],
+  "thumbnail": {
+    "item": "minecraft:netherite_scrap"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 4,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "count": 1
+    }
+  ]
+}

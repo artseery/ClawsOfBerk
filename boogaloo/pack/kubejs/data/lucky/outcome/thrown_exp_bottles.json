@@ -1,0 +1,18 @@
+{
+  "type": "lucky:entity",
+  "luck": 1,
+  "entity_type": "minecraft:experience_bottle",
+  "nbt": {
+    "Motion": {
+      "type": "lucky:random_velocity",
+      "power": 0.9,
+      "pitch": 15
+    }
+  },
+  "count": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 32,
+    "max_inclusive": 48
+  },
+  "chance": 0.8
+}

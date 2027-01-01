@@ -1,0 +1,72 @@
+{
+    "forEntity": "bda:dragon",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.6,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 18.0,
+        "minecraft:generic.attack_knockback": 1.5
+    },
+    "variantNbtStrip": [
+        "Owner",
+        "Sitting",
+        "InLove",
+        "LoveCause",
+        "Leash",
+        "NaturalTamingAggressor",
+        "NaturalTamingFoodAnchor",
+        "EatingVisualItem",
+        "DragonLegacyDeathPending",
+        "NightFuryTamer",
+        "NightFurySaddled",
+        "NightFuryCommand",
+        "NightFuryTrust",
+        "NightFurySuspicion",
+        "NightFurySuspicionFloor",
+        "NightFuryTamingTicks",
+        "NightFuryRoamCenter",
+        "NightFuryFeedCooldown",
+        "NightFuryRejectedFeedCooldown",
+        "NightFuryHuntCooldown",
+        "NightFuryGroundHuntLock",
+        "NightFuryGroundActivity",
+        "NightFuryCanceledOfferingCount",
+        "NightFuryCanceledOfferingRetry",
+        "NightFuryIgnoredCanceledOffering",
+        "NightFuryBolaRestraintTicks",
+        "NightFuryFireSuppressionTicks",
+        "NightFuryWaterBottleCooldownTicks",
+        "NightFuryBoostRechargeDelay",
+        "NightFuryFlightStamina",
+        "NightFuryFlightStaminaMaximum"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "flySpeed": 0.2
+        },
+        {
+            "type": "abilityBdaPlasmaBlast",
+            "slot": 1,
+            "holdToUse": true,
+            "cooldown": 15,
+            "maxChargeTicks": 50,
+            "maxHoldTicks": 100
+        },
+        {
+            "type": "abilityBdaDragonBite",
+            "slot": 2,
+            "cooldown": 20,
+            "damage": 35.0,
+            "range": 5.0,
+            "knockback": 0.8
+        }
+    ]
+}

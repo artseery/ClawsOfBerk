@@ -1,0 +1,49 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 40 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Don't lose this one\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"LEGENDARY FIND\", \"color\": \"light_purple\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:particle",
+      "particle": {
+        "type": "minecraft:end_rod"
+      },
+      "count": 60
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:block.amethyst_block.chime"
+      }
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/boogaloo_core relic give {playerName} plot_armor"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/boogaloo_core relic give {playerName} the_stick"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/boogaloo_core relic give {playerName} lucky_charm"
+        }
+      ]
+    }
+  ]
+}

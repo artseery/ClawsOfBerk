@@ -1,0 +1,69 @@
+{
+  "type": "witchery:ritual",
+  "altar_power": 2000,
+  "block_mapping": {
+    "G": "witchery:golden_ritual_chalk",
+    "S": "witchery:ritual_chalk"
+  },
+  "celestial_conditions": [
+    "day"
+  ],
+  "pattern": [
+    "__SSS__",
+    "_S___S_",
+    "S_____S",
+    "S__G__S",
+    "S_____S",
+    "_S___S_",
+    "__SSS__"
+  ],
+  "ritual_events": [
+    {
+      "type": "witchery:consume_items",
+      "items": [
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "witchery:poppet"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "minecraft:enchanted_golden_apple"
+          }
+        },
+        {
+          "count": 2,
+          "ingredient": {
+            "item": "scguns:treated_iron_block"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "antarchy:titanium_block"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:consume_sacrifice",
+      "entities": [
+        "minecraft:iron_golem"
+      ]
+    },
+    {
+      "type": "witchery:summon_item",
+      "items": [
+        {
+          "count": 1,
+          "id": "inventorypets:pet_iron_golem"
+        }
+      ]
+    }
+  ],
+  "require_cat": false,
+  "weather": [],
+  "coven_count": 0
+}

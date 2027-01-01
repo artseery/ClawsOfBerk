@@ -1,0 +1,17 @@
+[advanced_tooltips]
+	#With advanced tooltips on (F3+H), show the item's translation key, plus the source mod when JEI isn't installed (JEI already adds it).
+	devTooltips = true
+	#Most tags or components listed per section in the advanced tooltip.
+	# Default: 30
+	# Range: 1 ~ 500
+	devTooltipMaxLines = 30
+	#With advanced tooltips on, list item, block, fluid, entity and enchantment tags while Ctrl is held.
+	tagTooltip = true
+	#With advanced tooltips on, list changed and removed data components while Alt is held, and the item's default components while Alt and Shift are held.
+	componentTooltip = true
+	#With advanced tooltips on, show the burn time of fuel items while Shift is held, the same as Better Advanced Tooltips by LatvianModder.
+	fuelTooltip = true
+	#Hide the creative tab lines the creative inventory adds to item tooltips.
+	removeCreativeTabTooltip = true
+	#Hide the "N component(s)" line advanced tooltips add.
+	removeComponentCountTooltip = true

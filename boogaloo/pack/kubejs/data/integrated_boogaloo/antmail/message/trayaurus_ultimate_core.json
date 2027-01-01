@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The Ultimate Machine",
+  "body": "An Ultimate Machine Core! I tried to make one once and only got as far as the Prometheum before the entire lab spontaneously combusted. Hence why I'm making you build it! Good luck mate. @archive:integrated_boogaloo:tech_prometheum @display:integrated_boogaloo:guide/ultimate_core\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "minecraft:oritech/ultimate_core"
+  }
+}

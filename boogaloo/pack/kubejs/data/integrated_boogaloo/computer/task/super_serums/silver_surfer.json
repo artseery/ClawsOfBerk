@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_silver_surfer.title",
+  "description": "task.integrated_boogaloo.super_serums_silver_surfer.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_power_cosmic_norrin_radd"
+  ],
+  "icon": "integrated_superheroes:syringe_power_cosmic_norrin_radd",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 72,
+  "position": {
+    "x": 4,
+    "y": 3
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_silver_surfer"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_silver_surfer",
+      "description": "task.integrated_boogaloo.super_serums_silver_surfer.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_professor_x.title",
+  "description": "task.integrated_boogaloo.super_serums_professor_x.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_telepathy_charles_xavier"
+  ],
+  "icon": "integrated_superheroes:syringe_telepathy_charles_xavier",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 47,
+  "position": {
+    "x": 19,
+    "y": 1
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_professor_x"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_professor_x",
+      "description": "task.integrated_boogaloo.super_serums_professor_x.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ]
+}

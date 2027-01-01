@@ -1,0 +1,18 @@
+{
+  "sender": "freightgeist@antmail.com",
+  "sender_display": "Freightgeist",
+  "sender_avatar_item": "hats:halo",
+  "subject": "The floor below is broken.",
+  "body": "The bones of fools break. Their curse has dissolved in your experiment.\n\nIt gets dark down there, so bring some light with you, and an extra backpack. The place may be barren, but it is not empty. @archive:integrated_boogaloo:pastel_imbrifer\n\nGood luck.",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "pastel:midgame/enter_dimension"
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:freightgeist_intro"
+    ]
+  },
+  "once": true
+}

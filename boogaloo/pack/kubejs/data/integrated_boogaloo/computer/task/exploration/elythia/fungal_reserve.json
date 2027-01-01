@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_fungal_reserve.title",
+  "description": "task.integrated_boogaloo.elythia_fungal_reserve.description",
+  "showcase": [
+    "@item:antarchy:lumen_bucket"
+  ],
+  "icon": "antarchy:lumen_bucket",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 33,
+  "position": {
+    "x": 3,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:fungal_reserve",
+      "description": "task.integrated_boogaloo.elythia_fungal_reserve.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "lantern_constructs_0.35",
+      "note": "Ring constructs hit at Big Bertha level from a Street ring; down to Powered hero level (35 to 105 DPS)",
+      "select": {
+        "regex": "thematic:(lantern|construct)_.*",
+        "kind": "melee"
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "scale_shown",
+        "value": 0.35
+      }
+    },
+    {
+      "id": "early_guns_0.3",
+      "note": "Iron and copper frame guns at 470 to 500 DPS; down to about 145, the top of the early band",
+      "select": {
+        "items": [
+          "scguns:rocket_rifle",
+          "scguns:blooper"
+        ]
+      },
+      "change": {
+        "field": "gun.damage",
+        "op": "multiply",
+        "value": 0.3
+      }
+    },
+    {
+      "id": "drill_conversion_0.4",
+      "note": "Diamond steel frame at 588 DPS; down to about 235, the top of the mid band",
+      "select": {
+        "items": [
+          "scguns:drill_conversion"
+        ]
+      },
+      "change": {
+        "field": "gun.damage",
+        "op": "multiply",
+        "value": 0.4
+      }
+    },
+    {
+      "id": "howler_conversion_0.55",
+      "note": "Treated brass frame at 408 DPS; down to about 225, the top of the mid band",
+      "select": {
+        "items": [
+          "scguns:howler_conversion"
+        ]
+      },
+      "change": {
+        "field": "gun.damage",
+        "op": "multiply",
+        "value": 0.55
+      }
+    },
+    {
+      "id": "locust_0.67",
+      "note": "Late gun at 525 DPS with full ranged uptime; down to about 350, just above Big Bertha",
+      "select": {
+        "items": [
+          "scguns:locust"
+        ]
+      },
+      "change": {
+        "field": "gun.damage",
+        "op": "multiply",
+        "value": 0.67
+      }
+    },
+    {
+      "id": "terra_incognita_0.8",
+      "note": "Manticore rocket launcher at 438 DPS with full ranged uptime; down to about 350, just above Big Bertha",
+      "select": {
+        "items": [
+          "scguns:terra_incognita"
+        ]
+      },
+      "change": {
+        "field": "gun.damage",
+        "op": "multiply",
+        "value": 0.8
+      }
+    },
+    {
+      "id": "ultimate_tools_speed_18",
+      "note": "Ultimate shovel was 24, pick and axe 11.6; one speed for the set",
+      "select": {
+        "items": [
+          "antarchy:ultimate_pickaxe",
+          "antarchy:ultimate_axe",
+          "antarchy:ultimate_shovel"
+        ]
+      },
+      "change": {
+        "field": "tool.speed",
+        "op": "set",
+        "value": 18
+      }
+    },
+    {
+      "id": "bedrock_tools_speed_22",
+      "note": "Bedrock is the Ultimate x1.2 upgrade (was 15); Prometheum stays fastest at 24",
+      "select": {
+        "items": [
+          "pastel:bedrock_pickaxe",
+          "pastel:bedrock_axe",
+          "pastel:bedrock_shovel"
+        ]
+      },
+      "change": {
+        "field": "tool.speed",
+        "op": "set",
+        "value": 22
+      }
+    },
+    {
+      "id": "iron_man_mk25_helmet",
+      "note": "Mk25 was 30 / 14.4, below Mk24 (32 / 15.2); now 32 / 15.6",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "head",
+          "op": "set_shown",
+          "value": 6
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "head",
+          "op": "set_shown",
+          "value": 3.9
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk25_chestplate",
+      "note": "Mk25 was 30 / 14.4, below Mk24 (32 / 15.2); now 32 / 15.6",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "chest",
+          "op": "set_shown",
+          "value": 12
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "chest",
+          "op": "set_shown",
+          "value": 3.9
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk25_leggings",
+      "note": "Mk25 was 30 / 14.4, below Mk24 (32 / 15.2); now 32 / 15.6",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "legs",
+          "op": "set_shown",
+          "value": 9
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "legs",
+          "op": "set_shown",
+          "value": 3.9
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk25_boots",
+      "note": "Mk25 was 30 / 14.4, below Mk24 (32 / 15.2); now 32 / 15.6",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_25_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "feet",
+          "op": "set_shown",
+          "value": 5
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "feet",
+          "op": "set_shown",
+          "value": 3.9
+        }
+      ]
+    },
+    {
+      "id": "scrap_helmet",
+      "note": "Early Scrap set was 21, above netherite; now 16",
+      "select": {
+        "items": [
+          "scguns:scrap_helmet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.armor",
+        "slot": "head",
+        "op": "set_shown",
+        "value": 3
+      }
+    },
+    {
+      "id": "scrap_chestplate",
+      "note": "Early Scrap set was 21, above netherite; now 16",
+      "select": {
+        "items": [
+          "scguns:scrap_chestplate"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.armor",
+        "slot": "chest",
+        "op": "set_shown",
+        "value": 5
+      }
+    },
+    {
+      "id": "scrap_leggings",
+      "note": "Early Scrap set was 21, above netherite; now 16",
+      "select": {
+        "items": [
+          "scguns:scrap_leggings"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.armor",
+        "slot": "legs",
+        "op": "set_shown",
+        "value": 5
+      }
+    },
+    {
+      "id": "scrap_boots",
+      "note": "Early Scrap set was 21, above netherite; now 16",
+      "select": {
+        "items": [
+          "scguns:scrap_boots"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.armor",
+        "slot": "feet",
+        "op": "set_shown",
+        "value": 3
+      }
+    },
+    {
+      "id": "hunter_toughness_4",
+      "note": "Hunter had 12 toughness on 11 armor; now 4",
+      "select": {
+        "regex": "witchery:hunter_(helmet|chestplate|leggings|boots)"
+      },
+      "change": {
+        "attribute": "minecraft:generic.armor_toughness",
+        "op": "set_shown",
+        "value": 1
+      }
+    },
+    {
+      "id": "lunar_stone_knockback",
+      "note": "Was 2.0 per piece (8 total, capped at 1.0 anyway); now 0.25 per piece",
+      "select": {
+        "regex": "celestisynth:lunar_stone_(helmet|chestplate|leggings|boots)"
+      },
+      "change": {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "op": "set_shown",
+        "value": 0.25
+      }
+    },
+    {
+      "id": "iron_man_mk42_chestplate",
+      "note": "Mk42 was 6/14/10/5, tied with Mk43's chest and under Mk39's boots; now 6/13/10/6, same 35 total",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "chest",
+          "op": "set_shown",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk42_boots",
+      "note": "Mk42 was 6/14/10/5, tied with Mk43's chest and under Mk39's boots; now 6/13/10/6, same 35 total",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_42_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "feet",
+          "op": "set_shown",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk37_leggings",
+      "note": "Mk37 was 6/13/9/6, legs under Mk35's; now 6/13/10/5, same 34 total",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "legs",
+          "op": "set_shown",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk37_boots",
+      "note": "Mk37 was 6/13/9/6, legs under Mk35's; now 6/13/10/5, same 34 total",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_37_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "slot": "feet",
+          "op": "set_shown",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk39_helmet",
+      "note": "Mk39 was an exact tie with Mk38 (35 / 18.4); toughness 4.7 per piece puts it between Mk38 and Mk42",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_helmet"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "head",
+          "op": "set_shown",
+          "value": 4.7
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk39_chestplate",
+      "note": "Mk39 was an exact tie with Mk38 (35 / 18.4); toughness 4.7 per piece puts it between Mk38 and Mk42",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_chestplate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "chest",
+          "op": "set_shown",
+          "value": 4.7
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk39_leggings",
+      "note": "Mk39 was an exact tie with Mk38 (35 / 18.4); toughness 4.7 per piece puts it between Mk38 and Mk42",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_leggings"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "legs",
+          "op": "set_shown",
+          "value": 4.7
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk39_boots",
+      "note": "Mk39 was an exact tie with Mk38 (35 / 18.4); toughness 4.7 per piece puts it between Mk38 and Mk42",
+      "select": {
+        "items": [
+          "marvel:iron_man_mark_39_boots"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "slot": "feet",
+          "op": "set_shown",
+          "value": 4.7
+        }
+      ]
+    }
+  ]
+}

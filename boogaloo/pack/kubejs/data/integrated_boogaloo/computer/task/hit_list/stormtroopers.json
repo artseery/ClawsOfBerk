@@ -1,0 +1,34 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_stormtroopers.title",
+  "description": "task.integrated_boogaloo.hit_list_stormtroopers.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 720,
+  "position": {
+    "x": 2,
+    "y": 7
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "troopers",
+      "type": "stat",
+      "target": "thematic:villain_stormtrooper",
+      "stat_type": "entity_killed",
+      "count": 20,
+      "description": "task.integrated_boogaloo.hit_list_stormtroopers.troopers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 400
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/vader_offer"
+  ],
+  "icon": "integrated_superheroes:imperial_durasteel"
+}

@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_rockite_barrens.title",
+  "description": "task.integrated_boogaloo.elythia_rockite_barrens.description",
+  "showcase": [
+    "@item:antarchy:rockite"
+  ],
+  "icon": "antarchy:rockite",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 36,
+  "position": {
+    "x": 8,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:rockite_barrens",
+      "description": "task.integrated_boogaloo.elythia_rockite_barrens.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

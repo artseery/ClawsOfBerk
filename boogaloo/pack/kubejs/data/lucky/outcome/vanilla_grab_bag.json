@@ -1,0 +1,708 @@
+{
+  "type": "lucky:random",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "item": "minecraft:cake",
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:dropper",
+      "count": 8,
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:hay_block",
+      "count": 8,
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:painting",
+      "count": 4,
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:saddle",
+      "count": 2,
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:sponge",
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:obsidian",
+      "count": 14,
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:gold_ingot",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 8,
+        "max_inclusive": 16
+      },
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:rabbit_stew",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 5,
+        "max_inclusive": 7
+      },
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:bucket",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:water_bucket",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:lava_bucket",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:milk_bucket",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:pumpkin",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 8,
+            "max_inclusive": 16
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:jack_o_lantern",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 8,
+            "max_inclusive": 16
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:bookshelf",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 6,
+            "max_inclusive": 12
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:book",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 8,
+            "max_inclusive": 16
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:ender_chest",
+      "count": 2,
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:bow"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:arrow",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 16,
+            "max_inclusive": 32
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:item",
+      "item": "minecraft:tnt",
+      "count": 8,
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:quartz_slab",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:nether_quartz_ore",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 16,
+            "max_inclusive": 32
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:quartz_block",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:chiseled_quartz_block",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:quartz_pillar",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:quartz_stairs",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 8,
+            "max_inclusive": 16
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:quartz",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 24,
+            "max_inclusive": 32
+          }
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:item",
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "potion_contents": {
+                  "potion": "minecraft:invisibility"
+                }
+              }
+            }
+          },
+          "count": 100
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:effect"
+          },
+          "count": 100
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:prismarine",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:prismarine_bricks",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:dark_prismarine",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:prismarine_shard",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 15,
+            "max_inclusive": 30
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:prismarine_crystals",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 10,
+            "max_inclusive": 20
+          }
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:dark_prismarine",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 4,
+            "max_inclusive": 8
+          }
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:item",
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "potion_contents": {
+                  "potion": "minecraft:invisibility"
+                }
+              }
+            }
+          },
+          "count": 100
+        },
+        {
+          "type": "lucky:particle",
+          "particle": {
+            "type": "minecraft:effect"
+          },
+          "count": 100
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:carrot",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:golden_carrot",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:potato",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:baked_potato",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:poisonous_potato",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:pumpkin_pie",
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 6,
+            "max_inclusive": 12
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:porkchop",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_porkchop",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:salmon",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_salmon",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:beef",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_beef",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:chicken",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_chicken",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:mutton",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_mutton",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:rabbit",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_rabbit",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cod",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 8,
+                "max_inclusive": 16
+              }
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cooked_cod",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 8
+              }
+            }
+          ]
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:fishing_rod"
+        },
+        {
+          "type": "lucky:random",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:cod"
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:salmon"
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:pufferfish"
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:tropical_fish"
+            }
+          ],
+          "duplicates": true,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 10,
+            "max_inclusive": 20
+          }
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:dandelion",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:poppy",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:blue_orchid",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:allium",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:azure_bluet",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:pink_tulip",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:oxeye_daisy",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:cornflower",
+          "count": 64
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:lily_of_the_valley",
+          "count": 64
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "type": "lucky:group",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "minecraft:leather_horse_armor"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:golden_horse_armor"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:horse_horse_armor"
+        },
+        {
+          "type": "lucky:item",
+          "item": "minecraft:diamond_horse_armor"
+        }
+      ],
+      "weight": 1
+    }
+  ]
+}

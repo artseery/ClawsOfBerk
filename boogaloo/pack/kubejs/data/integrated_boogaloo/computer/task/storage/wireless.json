@@ -1,0 +1,57 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.storage_wireless.title",
+  "description": "task.integrated_boogaloo.storage_wireless.description",
+  "showcase": [
+    "@recipe:refinedstorage:wireless_grid",
+    "@recipe:refinedstorage_quartz_arsenal:wireless_crafting_grid"
+  ],
+  "icon": "refinedstorage:wireless_grid",
+  "program": "integrated_boogaloo:storage",
+  "category": "integrated_boogaloo:storage",
+  "sort_order": 12,
+  "position": {
+    "x": 2,
+    "y": -2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:storage/grid"
+  ],
+  "objectives": [
+    {
+      "id": "transmitter",
+      "type": "item",
+      "target": "refinedstorage:wireless_transmitter",
+      "description": "task.integrated_boogaloo.storage_wireless.transmitter",
+      "count": 1
+    },
+    {
+      "id": "grid",
+      "type": "item",
+      "target": "refinedstorage:wireless_grid",
+      "description": "task.integrated_boogaloo.storage_wireless.grid",
+      "count": 1
+    },
+    {
+      "id": "crafting_grid",
+      "type": "item",
+      "target": "refinedstorage_quartz_arsenal:wireless_crafting_grid",
+      "description": "task.integrated_boogaloo.storage_wireless.crafting_grid",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "item",
+      "item": "refinedstorage:range_upgrade",
+      "count": 2
+    }
+  ],
+  "line_axis": "vertical"
+}

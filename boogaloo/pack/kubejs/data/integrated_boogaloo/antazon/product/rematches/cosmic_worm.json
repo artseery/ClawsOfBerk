@@ -1,0 +1,34 @@
+{
+  "name": "computer.integrated_boogaloo.product.rematches.cosmic_worm.name",
+  "description": "computer.integrated_boogaloo.product.rematches.cosmic_worm.description",
+  "category": "rematches",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 5000
+    }
+  ],
+  "thumbnail": {
+    "item": "dog:cosmic_worm"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:hit_list/devourer_of_gods"
+  ],
+  "unlock_mode": "any",
+  "hidden_until_unlocked": false,
+  "notify_on_unlock": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 1,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "dog:cosmic_worm",
+      "count": 1
+    }
+  ]
+}

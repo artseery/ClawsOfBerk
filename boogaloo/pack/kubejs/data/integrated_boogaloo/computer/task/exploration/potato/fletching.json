@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_fletching.title",
+  "description": "task.integrated_boogaloo.potato_fletching.description",
+  "showcase": [
+    "@recipe:reimaginingpotatoes:fletching_table_new"
+  ],
+  "icon": "reimaginingpotatoes:fletching_table_new",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 14,
+  "position": {
+    "x": 4,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "alexscaves:amber",
+      "description": "task.integrated_boogaloo.potato_fletching.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 60
+    }
+  ]
+}

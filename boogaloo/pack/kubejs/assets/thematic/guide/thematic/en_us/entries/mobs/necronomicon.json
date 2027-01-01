@@ -1,0 +1,26 @@
+{
+  "name": "[BOSS] The Necronomicon",
+  "category": "thematic:mobs",
+  "icon": "thematic:necronomicon_book",
+  "sort": 3,
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "thematic:necronomicon_book",
+      "text": "Use the Necronomicon on an **Enchanting Table** to place it. The table turns into the Necronomicon."
+    },
+    {
+      "type": "spotlight",
+      "item": "marvel:villager_blood_sample",
+      "title": "Waking It Up",
+      "text": "Use a **Villager Blood Sample** on the book to start the fight.\n\nIt needs **open sky** and an 11x11 area, 3 blocks tall, with nothing in the way."
+    },
+    "{#0000EE}THE FIGHT{/}\nOnly you can see it, and you fight alone.\nStay within 16 blocks of the book or you get pulled back.\n\n{#0000EE}BOSSES:{/} [Ghostface](thematic:suits/ghostface), [Michael Myers](thematic:suits/myers) and [Jason Voorhees](thematic:suits/jason_voorhees), in a random order.\nMyers and Jason get back up once.\n\nIf you die, the book goes back to sleep.",
+    {
+      "type": "spotlight",
+      "item": "thematic:imbued_blood_vial",
+      "title": "Imbued Blood",
+      "text": "Win and the book gets **50 charges**. Use a Villager Blood Sample on it to make an Imbued Blood Vial. Each one costs a charge.\n\nWhen the charges run out, it turns back into an Enchanting Table. Breaking it keeps its charges."
+    }
+  ]
+}

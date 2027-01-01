@@ -1,0 +1,23 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Deep water",
+  "body": "One piece of Big Bertha's handle is down in the Abyssal Chasm, a whole sea hiding under the deep ocean. The Hullbreaker that lives there carries an Immortal Embryo, and you need it.\n\nCraig dug up an old map that points to the nearest one. Use it in the Overworld and give it a moment to work.\n\nBring something to breathe with!!\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 5,
+    "type": "advancement",
+    "value": "integrated_boogaloo:boogaloo/magic"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "id": "alexscaves:cave_map",
+        "count": 1,
+        "components": {
+          "minecraft:custom_data": "{BiomeTargetResourceKey:\"alexscaves:abyssal_chasm\"}"
+        }
+      }
+    ]
+  }
+}

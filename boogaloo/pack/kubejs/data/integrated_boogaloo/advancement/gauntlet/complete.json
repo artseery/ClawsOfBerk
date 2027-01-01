@@ -1,0 +1,58 @@
+{
+  "parent": "integrated_boogaloo:integrated_boogaloo",
+  "display": {
+    "icon": {
+      "id": "integrated_superheroes:infinity_gauntlet"
+    },
+    "title": {
+      "translate": "advancement.integrated_boogaloo.gauntlet.complete.title"
+    },
+    "description": {
+      "translate": "advancement.integrated_boogaloo.gauntlet.complete.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "full": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "integrated_superheroes:infinity_gauntlet",
+              "integrated_superheroes:nano_gauntlet"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{integrated_superheroes_stones:{power:1b,space:1b,reality:1b,soul:1b,time:1b,mind:1b}}"
+            }
+          }
+        ]
+      }
+    },
+    "full_legacy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "integrated_superheroes:infinity_gauntlet",
+              "integrated_superheroes:nano_gauntlet"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{boogaloo_core_stones:{power:1b,space:1b,reality:1b,soul:1b,time:1b,mind:1b}}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "full",
+      "full_legacy"
+    ]
+  ]
+}

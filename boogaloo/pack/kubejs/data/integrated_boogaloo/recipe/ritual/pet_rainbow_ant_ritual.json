@@ -1,0 +1,66 @@
+{
+  "type": "witchery:ritual",
+  "altar_power": 1000,
+  "block_mapping": {
+    "G": "witchery:golden_ritual_chalk",
+    "S": "witchery:ritual_chalk"
+  },
+  "pattern": [
+    "__SSS__",
+    "_S___S_",
+    "S_____S",
+    "S__G__S",
+    "S_____S",
+    "_S___S_",
+    "__SSS__"
+  ],
+  "ritual_events": [
+    {
+      "type": "witchery:consume_items",
+      "items": [
+        {
+          "count": 2,
+          "ingredient": {
+            "item": "antarchy:rainbow_sugar"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "infinity:chromatic_matter"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "infinity:iridescent_star"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "witchery:breath_of_the_goddess"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:consume_sacrifice",
+      "entities": [
+        "antarchy:rainbow_ant"
+      ]
+    },
+    {
+      "type": "witchery:summon_item",
+      "items": [
+        {
+          "count": 1,
+          "id": "integrated_inventory_pets:pet_rainbow_ant"
+        }
+      ]
+    }
+  ],
+  "require_cat": false,
+  "weather": [],
+  "coven_count": 0
+}

@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:dr_doom"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_boots"
+  },
+  "ingredients": [
+    {
+      "item": "oritech:ion_thruster"
+    },
+    {
+      "item": "oritech:ion_thruster"
+    },
+    {
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "item": "antarchy:temporal_tuner"
+    },
+    {
+      "item": "marvellegacy:cloth_green"
+    },
+    {
+      "item": "integrated_superheroes:doombot_circuitry"
+    },
+    {
+      "item": "integrated_superheroes:latverian_sigil"
+    }
+  ],
+  "results": {
+    "id": "integrated_superheroes:suit_boots",
+    "components": {
+      "integrated_superheroes:suit": "thematic:dr_doom"
+    }
+  }
+}

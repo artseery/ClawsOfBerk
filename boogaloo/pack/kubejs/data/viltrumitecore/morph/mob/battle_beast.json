@@ -1,0 +1,28 @@
+{
+    "forEntity": "viltrumitecore:battle_beast",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 0.5
+    },
+    "traits": [
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.5,
+            "damage": 50.0,
+            "arcDegrees": 120.0,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.player.attack.sweep",
+            "slot": 1
+        },
+        {
+            "type": "abilitySelfBuff",
+            "effectId": "minecraft:strength",
+            "amplifier": 0,
+            "durationTicks": 200,
+            "cooldown": 600,
+            "soundEventId": "minecraft:entity.ravager.roar",
+            "slot": 2
+        }
+    ]
+}

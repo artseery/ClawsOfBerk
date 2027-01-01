@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "R": {
+      "item": "minecraft:red_dye"
+    },
+    "G": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "A": {
+      "item": "createcybernetics:empty_autoinjector"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    },
+    "X": {
+      "item": "alexscaves:polymer_plate"
+    },
+    "D": {
+      "item": "antarchy:bluestone_repeater"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    }
+  },
+  "pattern": [
+    "R XPA",
+    " DPGP",
+    " XSPX",
+    "XWXD ",
+    "DX  R"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:brainupgrades_berserk"
+  }
+}

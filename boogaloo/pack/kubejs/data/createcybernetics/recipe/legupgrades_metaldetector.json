@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "T": {
+      "item": "minecraft:note_block"
+    },
+    "E": {
+      "item": "antarchy:bluestone_torch"
+    },
+    "I": {
+      "item": "alexscaves:azure_neodymium_ingot"
+    },
+    "C": {
+      "item": "oritech:magnetic_coil"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "pattern": [
+    " PTP ",
+    "PEREP",
+    "PCICP",
+    "PCICP",
+    "PCICP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:legupgrades_metaldetector"
+  }
+}

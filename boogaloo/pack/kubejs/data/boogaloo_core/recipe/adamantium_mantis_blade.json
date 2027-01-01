@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "marvel"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "marvel:adamantium_block"
+  },
+  "base": {
+    "item": "createcybernetics:armupgrades_mantisblade_netherite"
+  },
+  "result": {
+    "count": 1,
+    "id": "boogaloo_core:adamantium_mantis_blade"
+  },
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_helheims_gate.title",
+  "description": "task.integrated_boogaloo.dragon_academy_helheims_gate.description",
+  "showcase": [
+    "@item:antos:floppy_disk"
+  ],
+  "icon": "antos:floppy_disk",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 410,
+  "position": {
+    "x": 3,
+    "y": 5
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/mighty_beast"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bda:academy/helheims_gate",
+      "description": "task.integrated_boogaloo.dragon_academy_helheims_gate.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:survey_dragon_island"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,16 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Something inside the Stone",
+  "body": "Melbot reckons there's writing inside the Mind Stone. Actual writing, like code! Could you hold it in your hand and type scan into the Terminal on your computer? I want a copy for the Book.\n\nI'd do it myself but you've got the Stone and Grim is asleep on my feet.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/has_mind_stone",
+    "delay_minutes": 60
+  },
+  "conditions": {
+    "not_advancements": [
+      "integrated_boogaloo:ultron/awake"
+    ]
+  }
+}

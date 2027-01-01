@@ -1,0 +1,84 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.heroes_small.title",
+  "description": "task.integrated_boogaloo.collection.heroes_small.description",
+  "icon": "marvel:ant_man_chestplate",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 104,
+  "position": {
+    "x": 1,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "ant_man_chestplate",
+      "type": "item",
+      "target": "marvel:ant_man_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_small.ant_man_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ant_man_upgraded_chestplate",
+      "type": "item",
+      "target": "marvel:ant_man_upgraded_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_small.ant_man_upgraded_chestplate",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "wasp_chestplate",
+      "type": "item",
+      "target": "marvel:wasp_chestplate",
+      "description": "task.integrated_boogaloo.collection.heroes_small.wasp_chestplate",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 750
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

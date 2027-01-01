@@ -1,0 +1,72 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ender_dragon.title",
+  "description": "task.integrated_boogaloo.hit_list_ender_dragon.description",
+  "showcase": [
+    "@entity:minecraft:ender_dragon"
+  ],
+  "icon_entity": "minecraft:ender_dragon",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 20,
+  "position": {
+    "x": 2,
+    "y": 0
+  },
+  "shape": "octagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "kill",
+      "type": "stat",
+      "stat_type": "entity_killed",
+      "target": "minecraft:ender_dragon",
+      "description": "task.integrated_boogaloo.hit_list_ender_dragon.kill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 20
+    }
+  ]
+}

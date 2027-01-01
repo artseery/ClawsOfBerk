@@ -1,0 +1,52 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:blade"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "minecraft:diamond_chestplate"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:leather_chestplate",
+      "components": {
+        "minecraft:dyed_color": {
+          "rgb": 1908001
+        }
+      }
+    },
+    {
+      "item": "iceandfire:silver_ingot"
+    },
+    {
+      "item": "iceandfire:silver_ingot"
+    },
+    {
+      "item": "witchery:garlic"
+    },
+    {
+      "item": "antarchy:blood_crystal_katana"
+    },
+    {
+      "item": "scguns:armor_plate"
+    },
+    {
+      "item": "witchery:sunlight_collector"
+    },
+    {
+      "item": "thematic:imbued_blood_vial"
+    }
+  ],
+  "results": {
+    "id": "thematic:blade"
+  }
+}

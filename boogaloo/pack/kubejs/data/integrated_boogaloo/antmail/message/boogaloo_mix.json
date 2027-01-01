@@ -1,0 +1,18 @@
+{
+  "sender": "boogaloo@antmail.com",
+  "sender_display": "Electric Boogaloo",
+  "sender_avatar_entity": "electric_boogaloo:electric_boogaloo",
+  "subject": "Do yoo like my mix",
+  "body": "I put all the wurlds in wun song. Now evrybody is at the same party. I play it verry lowd so the monsters get big and strong.\n\nSumbody asked me to turn it down. I can not. The nob came off.\n\nSinseerly,\nElectric Boogaloo",
+  "trigger": {
+    "type": "advancement",
+    "value": "antarchy:visit_thoraxis",
+    "delay_minutes": 8
+  },
+  "conditions": {
+    "advancements": [
+      "antarchy:visit_elythia",
+      "antarchy:visit_cavaryn"
+    ]
+  }
+}

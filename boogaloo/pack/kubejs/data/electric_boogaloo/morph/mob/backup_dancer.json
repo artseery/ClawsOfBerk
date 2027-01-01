@@ -1,0 +1,24 @@
+{
+    "forEntity": "electric_boogaloo:backup_dancer",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "slot": 1,
+            "radius": 2.5,
+            "damage": 20.0,
+            "knockback": 0.6,
+            "cooldown": 60,
+            "soundEventId": "minecraft:block.note_block.bass"
+        },
+        {
+            "type": "abilityDance",
+            "slot": 2,
+            "cooldown": 40,
+            "soundEventId": "minecraft:block.note_block.bass"
+        }
+    ]
+}

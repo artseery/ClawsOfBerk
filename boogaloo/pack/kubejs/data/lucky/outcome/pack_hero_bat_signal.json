@@ -1,0 +1,65 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run setblock ~ ~ ~ thematic:bat_signal"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_batarang",
+              "count": 8
+            },
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_smoke_pellet",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "lucky:item",
+          "item": "thematic:grapplegun"
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_explosive_batarang",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_flash_grenade",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_bola",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "thematic:gadget_batarang",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

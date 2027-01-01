@@ -1,0 +1,78 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_locket.title",
+  "description": "task.integrated_boogaloo.pastel_locket.description",
+  "showcase": [
+    "@recipe:pastel:mysterious_locket"
+  ],
+  "icon": "pastel:mysterious_locket",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 27,
+  "position": {
+    "x": 7,
+    "y": 4
+  },
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/moonstone_core"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:lategame/collect_mysterious_locket",
+      "description": "task.integrated_boogaloo.pastel_locket.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "title": "task.integrated_boogaloo.reward.color",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:color_box",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_locket"
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_locket"
+    }
+  ],
+  "line_axis": "horizontal"
+}

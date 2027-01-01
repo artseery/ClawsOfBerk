@@ -1,0 +1,32 @@
+{
+    "forEntity": "scguns:mother_ghast",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:player.entity_interaction_range": 6.0,
+        "minecraft:player.block_interaction_range": 6.0
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true,
+            "velocityAdded": 0.55
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityFireball",
+            "isLarge": true,
+            "cooldown": 40,
+            "slot": 1
+        }
+    ]
+}

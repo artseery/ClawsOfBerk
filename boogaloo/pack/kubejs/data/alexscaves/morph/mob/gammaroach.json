@@ -1,0 +1,44 @@
+{
+    "forEntity": "alexscaves:gammaroach",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "alexscaves:irradiated"
+            ]
+        },
+        {
+            "type": "abilityConeBreath",
+            "range": 4.0,
+            "angle": 35.0,
+            "damage": 1.0,
+            "effects": [
+                {
+                    "id": "alexscaves:irradiated",
+                    "duration": 200,
+                    "amplifier": 0
+                }
+            ],
+            "particleId": "minecraft:sneeze",
+            "particleCount": 6,
+            "soundEventId": "alexscaves:gammaroach_spray",
+            "soundInterval": 20,
+            "tickInterval": 5,
+            "maxDuration": 40,
+            "cooldown": 200,
+            "slot": 1
+        },
+        {
+            "type": "abilityDash",
+            "speed": 1.2,
+            "durationTicks": 8,
+            "damage": 20.0,
+            "knockback": 0.6,
+            "radius": 1.5,
+            "cooldown": 60,
+            "soundEventId": "alexscaves:gammaroach_attack",
+            "slot": 2
+        }
+    ]
+}

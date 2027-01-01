@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "You fell through the floor",
+  "body": "My instruments say you went through the bottom of Thoraxis and came out upside down. The Queen lives down there. I don't think there's anywhere I would want to be less. She has dominion over time and gravity. @archive:antarchy:queen\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "antarchy:through_the_throat"
+  }
+}

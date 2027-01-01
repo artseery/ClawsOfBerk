@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "sweet_jade_wine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "pastel:jade_wine",
+            "predicates": {
+              "pastel:sweetened": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sweet_jade_wine"
+    ]
+  ]
+}

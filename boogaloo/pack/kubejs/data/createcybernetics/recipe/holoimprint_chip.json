@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": {
+      "item": "alexscaves:telecore"
+    }
+  },
+  "pattern": [
+    "TST",
+    "GPG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:holoimprint_chip"
+  }
+}

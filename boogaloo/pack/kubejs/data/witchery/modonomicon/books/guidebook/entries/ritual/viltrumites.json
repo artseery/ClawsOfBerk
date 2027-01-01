@@ -1,0 +1,93 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "ritual",
+  "condition": {
+    "type": "modonomicon:and",
+    "children": [
+      {
+        "type": "modonomicon:entry_read",
+        "entry_id": "ritual/otherwhere_chalk"
+      },
+      {
+        "type": "modonomicon:advancement",
+        "advancement_id": "witchery:otherwhere_chalk"
+      }
+    ]
+  },
+  "description": "book.witchery.guidebook.ritual.viltrumites.description",
+  "hide_while_locked": true,
+  "icon": {
+    "item": "viltrumitecore:viltrumite_blood_sample"
+  },
+  "name": "book.witchery.guidebook.ritual.viltrumites.name",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "ritual.viltrumites.page.1",
+      "title": "ritual.viltrumites.title.1",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "witchery:ritual_recipe",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "recipe_id_1": "integrated_boogaloo:ritual/call_of_viltrum",
+      "text": "",
+      "title1": "integrated_boogaloo:ritual/call_of_viltrum",
+      "title2": ""
+    },
+    {
+      "type": "witchery:ritual_recipe",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "recipe_id_1": "integrated_boogaloo:ritual/challenge_of_conquest",
+      "text": "",
+      "title1": "integrated_boogaloo:ritual/challenge_of_conquest",
+      "title2": ""
+    },
+    {
+      "type": "witchery:ritual_recipe",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "recipe_id_1": "integrated_boogaloo:ritual/call_of_the_beast",
+      "text": "",
+      "title1": "integrated_boogaloo:ritual/call_of_the_beast",
+      "title2": ""
+    },
+    {
+      "type": "witchery:ritual_recipe",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "recipe_id_1": "integrated_boogaloo:ritual/viltrumite_bounty",
+      "text": "",
+      "title1": "integrated_boogaloo:ritual/viltrumite_bounty",
+      "title2": ""
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "ritual/otherwhere_chalk",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 60,
+  "x": 0,
+  "y": 7
+}

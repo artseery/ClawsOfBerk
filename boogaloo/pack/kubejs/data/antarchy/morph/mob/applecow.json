@@ -1,0 +1,26 @@
+{
+    "forEntity": "antarchy:apple_cow",
+    "traits": [
+        {
+            "type": "abilityConvertItem",
+            "conversions": [
+                {
+                    "input": "minecraft:bucket",
+                    "outputs": [
+                        "minecraft:milk_bucket"
+                    ],
+                    "hunger": 2
+                },
+                {
+                    "outputs": [
+                        "minecraft:apple"
+                    ],
+                    "hunger": 6
+                }
+            ],
+            "cooldown": 1200,
+            "soundEventId": "minecraft:entity.cow.milk",
+            "slot": 1
+        }
+    ]
+}

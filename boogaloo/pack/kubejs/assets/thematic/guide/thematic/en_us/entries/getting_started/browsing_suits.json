@@ -1,0 +1,25 @@
+{
+  "name": "Browsing Suits",
+  "category": "thematic:getting_started",
+  "icon": "thematic:batman",
+  "sort": 7,
+  "priority": 10,
+  "pages": [
+    "The [Suits](thematic:suit) index has a page for every suit. Use it to decide what to aim for.",
+    {
+      "type": "text",
+      "title": "The Figure",
+      "text": "Each page opens on the suit itself.\n\n- **Drag** to turn it.\n- **Scroll** to zoom.\n- **Right-click** to reset the view.\n\nThe **sparkle** button in its corner switches to the shiny look. The row of icons underneath holds the suit's other looks; click one to try it on."
+    },
+    {
+      "type": "text",
+      "title": "The Rest of the Page",
+      "text": "Below the figure:\n\n- **Abilities** and **Passives**: click any for what it does and its numbers.\n- **Stats**: the suit at Common and at Legendary [rarity](getting_started/suit_rarities).\n\nAbility pages name slots like Ability 1 or Ultimate. [Making Suits](getting_started/suit_bench) shows which key each slot is on.\n\nFor the recipe, look the suit up in your recipe viewer."
+    },
+    {
+      "type": "text",
+      "title": "Tips",
+      "text": "Found the one you want? Press the **star** at the top to bookmark it.\n\nSearch looks through every title and page, so a suit, an ability or an ingredient name all find their pages."
+    }
+  ]
+}

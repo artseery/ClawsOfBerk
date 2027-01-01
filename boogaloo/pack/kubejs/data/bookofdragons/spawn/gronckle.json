@@ -1,0 +1,156 @@
+{
+  "entity": "gronckle",
+  "weight": 45,
+  "group": {
+    "min": 1,
+    "max": 2
+  },
+  "radius_cap": {
+    "radius": 128,
+    "max": 4
+  },
+  "where": {
+    "shallow_cave": {
+      "placement": "cave",
+      "group": {
+        "min": 2,
+        "max": 4
+      },
+      "radius_cap": {
+        "radius": 128,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "biome": [
+            "#bookofdragons:hills",
+            "#bookofdragons:mountains",
+            "minecraft:stony_shore",
+            "minecraft:stony_peaks",
+            "minecraft:dripstone_caves",
+            "#bookofdragons:gravel_beaches",
+            "#bookofdragons:rocky_caves"
+          ]
+        },
+        {
+          "below_surface": {
+            "min": 10,
+            "max": 30
+          }
+        },
+        {
+          "sky": "sheltered"
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "ore_vein": {
+      "placement": "cave",
+      "weight": 55,
+      "group": {
+        "min": 2,
+        "max": 3
+      },
+      "radius_cap": {
+        "radius": 128,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "biome": [
+            "#bookofdragons:hills",
+            "#bookofdragons:mountains",
+            "minecraft:stony_shore",
+            "minecraft:stony_peaks",
+            "minecraft:dripstone_caves",
+            "#bookofdragons:gravel_beaches",
+            "#bookofdragons:rocky_caves"
+          ]
+        },
+        {
+          "below_surface": {
+            "min": 10,
+            "max": 40
+          }
+        },
+        {
+          "sky": "sheltered"
+        },
+        {
+          "nearby_block": {
+            "is": [
+              "#minecraft:coal_ores",
+              "#minecraft:iron_ores",
+              "#minecraft:copper_ores"
+            ],
+            "radius": 4,
+            "min_count": 2
+          }
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "rockfield": {
+      "weight": 25,
+      "conditions": [
+        {
+          "biome": [
+            "#bookofdragons:hills",
+            "minecraft:stony_shore",
+            "minecraft:stony_peaks",
+            "#bookofdragons:gravel_beaches"
+          ]
+        },
+        {
+          "time": "active"
+        },
+        {
+          "block_below": [
+            "#minecraft:base_stone_overworld",
+            "minecraft:gravel"
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld"
+        }
+      ]
+    },
+    "primordial_plains": {
+      "weight": 8,
+      "conditions": [
+        {
+          "dimension": "antarchy:elythia"
+        },
+        {
+          "biome": [
+            "antarchy:primordial_plains",
+            "integrated_boogaloo:elythia_ginkgo_grove",
+            "antarchy:shelfback_highlands",
+            "antarchy:cranberry_fields",
+            "antarchy:rockite_barrens"
+          ]
+        },
+        {
+          "time": "active"
+        },
+        {
+          "sky": "exposed"
+        }
+      ]
+    }
+  },
+  "when": [],
+  "special": [
+    {
+      "near_roost": {
+        "within": 128,
+        "kind": "cave"
+      },
+      "weight": 40
+    }
+  ]
+}

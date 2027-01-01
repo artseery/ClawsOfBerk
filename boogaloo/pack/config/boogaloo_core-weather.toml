@@ -1,0 +1,33 @@
+[sharknado]
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	ocean_chance = 0.25
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	land_chance = 0.08
+	# Default: 8
+	# Range: 0 ~ 64
+	shark_cap = 8
+	# Default: 64
+	# Range: 8 ~ 256
+	shark_cap_radius = 64
+	# Default: 600
+	# Range: 20 ~ 72000
+	released_idle_ticks = 600
+	shark_bite_on_impact = true
+
+[tater_tornado]
+	#Natural Tater Tornadoes in the potato dimension. The command works either way.
+	enabled = true
+	#Average minutes between them while someone is out on the surface there.
+	# Default: 90
+	# Range: 1 ~ 10000
+	average_minutes = 90
+	#Includes 10 seconds to form and 10 to fade.
+	# Default: 150
+	# Range: 40 ~ 1200
+	lifetime_seconds = 150
+	#Most potatoes in the air at once.
+	# Default: 16
+	# Range: 0 ~ 64
+	potato_cap = 16

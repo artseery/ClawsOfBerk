@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "Where were you?",
+  "body": "You were asleep, and you were somewhere else. Did it feel real? @archive:integrated_boogaloo:witchery_spirit_world\n\nIf something in there starts following you, don't run. Turn around and deal with it. Don't run from your worst fears, face them head on.\n\nThat doesn't apply to me though. Just you.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "witchery:spirit_world"
+  }
+}

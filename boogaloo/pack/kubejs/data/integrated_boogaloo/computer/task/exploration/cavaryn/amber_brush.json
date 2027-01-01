@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_amber_brush.title",
+  "description": "task.integrated_boogaloo.cavaryn_amber_brush.description",
+  "showcase": [
+    "@item:antarchy:crystallized_amber"
+  ],
+  "icon": "antarchy:crystallized_amber",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 28,
+  "position": {
+    "x": 4,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:delicate_touch",
+      "description": "task.integrated_boogaloo.cavaryn_amber_brush.goal",
+      "count": 1
+    },
+    {
+      "id": "brush",
+      "type": "item",
+      "target": "antarchy:ultimate_brush",
+      "description": "task.integrated_boogaloo.cavaryn_amber_brush.brush",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_vader"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IKY",
+    "TBP",
+    " S "
+  ],
+  "key": {
+    "K": {
+      "item": "antarchy:king_scale"
+    },
+    "T": {
+      "item": "minecraft:tinted_glass"
+    },
+    "B": {
+      "item": "pastel:bedrock_helmet"
+    },
+    "P": {
+      "item": "alexscaves:pure_darkness"
+    },
+    "S": {
+      "item": "createcybernetics:lungsupgrades_synthlungs"
+    },
+    "I": {
+      "item": "integrated_superheroes:imperial_durasteel"
+    },
+    "Y": {
+      "item": "integrated_superheroes:bleeding_kyber_crystal"
+    }
+  },
+  "result": {
+    "id": "integrated_superheroes:suit_helmet",
+    "components": {
+      "integrated_superheroes:suit": "thematic:darth_vader"
+    },
+    "count": 1
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_winter_soldier_freed.title",
+  "description": "task.integrated_boogaloo.hit_list_winter_soldier_freed.description",
+  "showcase": [
+    "@entity:marvel:winter_soldier"
+  ],
+  "icon_entity": "marvel:winter_soldier",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 120,
+  "position": {
+    "x": 2,
+    "y": 1
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/baron_zemo"
+  ],
+  "objectives": [
+    {
+      "id": "free_him",
+      "type": "advancement",
+      "target": "integrated_superheroes:villains/winter_soldier_freed",
+      "description": "task.integrated_boogaloo.hit_list_winter_soldier_freed.free_him",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 200
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 10
+    }
+  ],
+  "line_axis": "horizontal"
+}

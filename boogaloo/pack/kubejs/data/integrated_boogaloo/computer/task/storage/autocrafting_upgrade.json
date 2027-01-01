@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.storage_autocrafting_upgrade.title",
+  "description": "task.integrated_boogaloo.storage_autocrafting_upgrade.description",
+  "showcase": [
+    "@item:refinedstorage:autocrafting_upgrade",
+    "@recipe:refinedstorage:autocrafting_upgrade"
+  ],
+  "icon": "refinedstorage:autocrafting_upgrade",
+  "program": "integrated_boogaloo:storage",
+  "category": "integrated_boogaloo:storage",
+  "sort_order": 28,
+  "position": {
+    "x": 1,
+    "y": 3
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:storage/autocrafter_manager"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "refinedstorage:autocrafting_upgrade",
+      "description": "task.integrated_boogaloo.storage_autocrafting_upgrade.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 75
+    }
+  ],
+  "line_axis": "horizontal"
+}

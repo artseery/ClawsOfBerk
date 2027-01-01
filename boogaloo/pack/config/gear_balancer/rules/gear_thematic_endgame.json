@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "thematic_apocalypse",
+      "select": {
+        "items": [
+          "thematic:apocalypse"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "op": "add",
+          "value": 8,
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 1,
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "op": "multiply_total",
+          "value": -0.08,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "id": "thematic_dr_fate",
+      "select": {
+        "items": [
+          "thematic:dr_fate"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "op": "add",
+          "value": 3,
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "op": "add",
+          "value": 10,
+          "slot": "chest"
+        },
+        {
+          "attribute": "apothic_attributes:healing_received",
+          "op": "add",
+          "value": 0.25,
+          "slot": "chest"
+        }
+      ]
+    },
+    {
+      "id": "thematic_darkseid",
+      "select": {
+        "items": [
+          "thematic:darkseid"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "op": "add",
+          "value": 12,
+          "slot": "chest"
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 8,
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "op": "add",
+          "value": 12,
+          "slot": "chest"
+        }
+      ]
+    }
+  ]
+}

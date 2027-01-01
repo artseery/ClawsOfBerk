@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_groot.title",
+  "description": "task.integrated_boogaloo.super_serums_groot.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_flora_colossus_groot"
+  ],
+  "icon": "integrated_superheroes:syringe_flora_colossus_groot",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 16,
+  "position": {
+    "x": 8,
+    "y": 0
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_groot"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_groot",
+      "description": "task.integrated_boogaloo.super_serums_groot.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ]
+}

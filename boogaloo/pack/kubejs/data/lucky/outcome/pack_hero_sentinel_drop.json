@@ -1,0 +1,33 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.3,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} subtitle {\"text\": \"Mutant signature detected\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run title {playerName} title {\"text\": \"SENTINEL\", \"color\": \"red\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run playsound minecraft:entity.iron_golem.repair master @a ~ ~ ~ 2 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run summon thematic:sentinel ~6 ~12 ~6",
+      "delay": 40
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute if predicate integrated_boogaloo:thematic_loaded run playsound minecraft:block.anvil.land master @a ~6 ~ ~6 2 0.5",
+      "delay": 60
+    }
+  ]
+}

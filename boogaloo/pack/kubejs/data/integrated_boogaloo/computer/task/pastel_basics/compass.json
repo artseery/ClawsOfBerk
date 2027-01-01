@@ -1,0 +1,76 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_compass.title",
+  "description": "task.integrated_boogaloo.pastel_compass.description",
+  "showcase": [
+    "@recipe:pastel:mysterious_compass"
+  ],
+  "icon": "pastel:mysterious_compass",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 28,
+  "position": {
+    "x": 8,
+    "y": 4
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:pastel_basics/locket"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:endgame/open_mysterious_compass",
+      "description": "task.integrated_boogaloo.pastel_compass.goal",
+      "count": 1
+    },
+    {
+      "id": "core",
+      "type": "item",
+      "target": "pastel:moonstone_core",
+      "description": "task.integrated_boogaloo.pastel_compass.core",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "white",
+      "type": "item",
+      "target": "pastel:white_pigment",
+      "description": "task.integrated_boogaloo.pastel_compass.white",
+      "count": 16,
+      "optional": true
+    },
+    {
+      "id": "tooth",
+      "type": "item",
+      "target": "antarchy:kraken_tooth",
+      "description": "task.integrated_boogaloo.pastel_compass.tooth",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:stone_space",
+    "integrated_boogaloo:pastel_locket"
+  ],
+  "rewards": [
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:prestige",
+      "mode": "choice"
+    },
+    {
+      "type": "antcoins",
+      "amount": 50
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_compass"
+    }
+  ],
+  "line_axis": "horizontal"
+}

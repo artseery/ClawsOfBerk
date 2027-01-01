@@ -1,0 +1,15 @@
+[stormCommandBlock]
+	#If false, Storm Command Blocks do nothing when powered and cannot be edited.
+	enabled = true
+	#If false, only opped players in creative mode can edit them, like vanilla command blocks.
+	allowSurvivalEditing = true
+	#Permission level the stored command runs at. Vanilla command blocks use 2.
+	# Default: 2
+	# Range: 0 ~ 4
+	permissionLevel = 2
+	#If true, only the player who placed the block (or an opped creative player) can edit or break it.
+	ownerOnly = false
+	#Commands a Storm Command Block refuses to run; the block is kept. "execute ... run" is followed to the command it runs, and execute subcommands (like summon) or if/unless tests (like function) named here are refused too.
+	blockedCommands = ["gamemode", "defaultgamemode", "loot"]
+	#A command containing any of these anywhere is refused. The defaults stop placing, giving or summoning command blocks (Storm ones included) and command block minecarts, signs or items with click commands, which would run commands without this filter, plus creative-only and debug items.
+	blockedText = ["command_block", "storm_command_block", "run_command", "creative", "debug", "loot_table", "pools", "set_contents"]

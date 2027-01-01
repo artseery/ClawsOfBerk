@@ -1,0 +1,12 @@
+{
+  "sender": "joker@antmail.com",
+  "sender_display": "J",
+  "sender_avatar_item": "thematic:joker_cards",
+  "subject": "Immovable object",
+  "body": "You won't kill me, and I won't stop. Don't you see? This is what happens when an unstoppable force meets an immovable object.\n\nYou think you won something tonight. You knocked over one clown on one empty street. The street will still be there tomorrow. So will I.\n\nJ",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:heroes/kill_joker",
+    "delay_minutes": 3
+  }
+}

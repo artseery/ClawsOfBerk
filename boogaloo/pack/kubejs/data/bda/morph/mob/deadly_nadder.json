@@ -1,0 +1,86 @@
+{
+    "forEntity": "bda:deadly_nadder",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.5,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 9.0,
+        "minecraft:generic.attack_knockback": 1.1
+    },
+    "variantNbtStrip": [
+        "Owner",
+        "Sitting",
+        "InLove",
+        "LoveCause",
+        "Leash",
+        "NaturalTamingAggressor",
+        "NaturalTamingFoodAnchor",
+        "EatingVisualItem",
+        "DragonLegacyDeathPending",
+        "NightFuryTamer",
+        "NightFurySaddled",
+        "NightFuryCommand",
+        "NightFuryTrust",
+        "NightFurySuspicion",
+        "NightFurySuspicionFloor",
+        "NightFuryTamingTicks",
+        "NightFuryRoamCenter",
+        "NightFuryFeedCooldown",
+        "NightFuryRejectedFeedCooldown",
+        "NightFuryHuntCooldown",
+        "NightFuryGroundHuntLock",
+        "NightFuryGroundActivity",
+        "NightFuryCanceledOfferingCount",
+        "NightFuryCanceledOfferingRetry",
+        "NightFuryIgnoredCanceledOffering",
+        "NightFuryBolaRestraintTicks",
+        "NightFuryFireSuppressionTicks",
+        "NightFuryWaterBottleCooldownTicks",
+        "NightFuryBoostRechargeDelay",
+        "NightFuryFlightStamina",
+        "NightFuryFlightStaminaMaximum",
+        "DeadlyNadderRangedSequence",
+        "DeadlyNadderSpineVolleysSinceFire"
+    ],
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "flySpeed": 0.12
+        },
+        {
+            "type": "abilityBdaNadderFire",
+            "slot": 1,
+            "holdToUse": true,
+            "cooldown": 30,
+            "range": 35.8,
+            "damage": 4.0,
+            "intervalTicks": 10,
+            "igniteSeconds": 5.0,
+            "maxDuration": 100
+        },
+        {
+            "type": "abilityBdaNadderSpines",
+            "slot": 2,
+            "cooldown": 36,
+            "count": 5,
+            "spreadDegrees": 6.0
+        },
+        {
+            "type": "abilityBdaDragonBite",
+            "slot": 3,
+            "cooldown": 20,
+            "damage": 18.0,
+            "range": 4.5
+        }
+    ]
+}

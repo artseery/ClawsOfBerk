@@ -1,0 +1,30 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_vader_intercept.title",
+  "description": "task.integrated_boogaloo.hit_list_vader_intercept.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 700,
+  "position": {
+    "x": 0,
+    "y": 7
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "doom",
+      "type": "advancement",
+      "target": "integrated_superheroes:villains/doom",
+      "description": "task.integrated_boogaloo.hit_list_vader_intercept.doom"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ],
+  "shape": "hexagon",
+  "icon": "integrated_superheroes:latverian_sigil"
+}

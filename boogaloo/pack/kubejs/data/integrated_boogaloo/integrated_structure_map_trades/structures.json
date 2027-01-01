@@ -1,0 +1,80 @@
+{
+  "villagerMaps": {
+    "minecraft:cartographer": [
+      {
+        "tradeLevel": 2,
+        "structure": "epic:epic_temple_large",
+        "mapName": "Overgrown Temple Map",
+        "mapIcon": "minecraft:jungle_temple",
+        "emeraldsRequired": 18,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 100
+      },
+      {
+        "tradeLevel": 3,
+        "structure": "ati_structures:catalonian_castle",
+        "mapName": "Hydra Castle Map",
+        "mapIcon": "minecraft:banner_red",
+        "emeraldsRequired": 22,
+        "tradesAllowed": 2,
+        "xpReward": 15,
+        "spawnRegionSearchRadius": 100
+      },
+      {
+        "tradeLevel": 3,
+        "structure": "ati_structures:steam_house",
+        "mapName": "Steam House Map",
+        "mapIcon": "minecraft:banner_gray",
+        "emeraldsRequired": 22,
+        "tradesAllowed": 2,
+        "xpReward": 15,
+        "spawnRegionSearchRadius": 100
+      },
+      {
+        "tradeLevel": 4,
+        "structure": "epic:large_dungeon",
+        "mapName": "Buried Vault Map",
+        "mapIcon": "minecraft:banner_black",
+        "emeraldsRequired": 26,
+        "tradesAllowed": 2,
+        "xpReward": 20,
+        "spawnRegionSearchRadius": 100
+      },
+      {
+        "tradeLevel": 5,
+        "structure": "ati_structures:herobrine_stronghold",
+        "mapName": "Map Nobody Drew",
+        "mapIcon": "minecraft:banner_white",
+        "emeraldsRequired": 40,
+        "tradesAllowed": 1,
+        "xpReward": 30,
+        "spawnRegionSearchRadius": 150
+      }
+    ]
+  },
+  "wanderingTraderMap": {
+    "rare": [
+      {
+        "structure": "ati_structures:gnome_hut",
+        "mapName": "Gnome Hut Map",
+        "mapIcon": "minecraft:banner_green",
+        "emeraldsRequired": 24,
+        "tradesAllowed": 1,
+        "xpReward": 50,
+        "spawnRegionSearchRadius": 150
+      }
+    ],
+    "common": [
+      {
+        "structure": "ati_structures:tavern",
+        "mapName": "Tavern Map",
+        "mapIcon": "minecraft:banner_orange",
+        "emeraldsRequired": 12,
+        "tradesAllowed": 2,
+        "xpReward": 20,
+        "spawnRegionSearchRadius": 100
+      }
+    ]
+  }
+}

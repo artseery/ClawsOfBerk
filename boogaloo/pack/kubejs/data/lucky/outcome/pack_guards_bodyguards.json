@@ -1,0 +1,94 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "You hired bodyguards!",
+        "color": "gold",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "guardvillagers:guard",
+      "reinit": true,
+      "nbt": {
+        "Owner": "{playerUUID}",
+        "Following": true,
+        "PersistenceRequired": true
+      },
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "guardvillagers:guard",
+      "reinit": true,
+      "nbt": {
+        "Owner": "{playerUUID}",
+        "Following": true,
+        "PersistenceRequired": true
+      },
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "guardvillagers:guard",
+      "reinit": true,
+      "nbt": {
+        "Owner": "{playerUUID}",
+        "Following": true,
+        "PersistenceRequired": true
+      },
+      "pos": {
+        "type": "lucky:random_in_shape",
+        "center": [
+          "{blockPosX}",
+          "{blockPosY}",
+          "{blockPosZ}"
+        ],
+        "shape": {
+          "type": "lucky:sphere",
+          "size": [
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  ]
+}

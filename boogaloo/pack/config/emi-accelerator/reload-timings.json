@@ -1,0 +1,8122 @@
+[
+  {
+    "timestamp": 1794191724909,
+    "reload_number": 2,
+    "total_ms": 12,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 12
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794191724897
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794191724909
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794191724909
+      }
+    ]
+  },
+  {
+    "timestamp": 1794193566276,
+    "reload_number": 1,
+    "total_ms": 12899,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 150
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 20
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 95
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 3499
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3587
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 60
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 256
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 148
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 44
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 69
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 443
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 296
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 819
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 6
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 338
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 10
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 127
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 28
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 52
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 105
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 66
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 7
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 12
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 1115
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1162
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 13
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 95
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 8
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 9
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 9
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794193553379
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794193553403
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794193553552
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794193553649
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794193563890
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794193565006
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794193566009
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794193566011
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794193566169
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794193566169
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794193566181
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794193566181
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794193566260
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794193566269
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794193566276
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794193566276
+      }
+    ]
+  },
+  {
+    "timestamp": 1794370355666,
+    "reload_number": 1,
+    "total_ms": 16497,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 373
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 38
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 170
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 4266
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3374
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 45
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 185
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 40
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 73
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 188
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 316
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 110
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 2790
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 4
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 1232
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 10
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 193
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 25
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 46
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 22
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 102
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 41
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 59
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 29
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 6
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 13
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 1230
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1198
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 12
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 76
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 8
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 6
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 6
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794370339174
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794370339224
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794370339586
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794370339759
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794370353149
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794370354380
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794370355499
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794370355501
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794370355578
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794370355578
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794370355590
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794370355590
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794370355654
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794370355660
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794370355666
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794370355666
+      }
+    ]
+  },
+  {
+    "timestamp": 1794371064567,
+    "reload_number": 2,
+    "total_ms": 125,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "complete",
+        "duration_ms": 123
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794371064444
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794371064564
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794371064566
+      }
+    ]
+  },
+  {
+    "timestamp": 1794372926987,
+    "reload_number": 1,
+    "total_ms": 12645,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 4
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 229
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 20
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 96
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 3291
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3177
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 45
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 272
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 66
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 61
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 282
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 104
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 104
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 2
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 2678
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 6
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 117
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 87
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 107
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 50
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 5
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 10
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 733
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 710
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 8
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 37
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 4
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 4
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 4
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794372914346
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794372914437
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794372914599
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794372914697
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794372925498
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794372926232
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794372926885
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794372926886
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794372926942
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794372926942
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794372926950
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794372926950
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794372926980
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794372926984
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794372926987
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794372926987
+      }
+    ]
+  },
+  {
+    "timestamp": 1794374222524,
+    "reload_number": 2,
+    "total_ms": 14,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 14
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794374222510
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794374222524
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794374222524
+      }
+    ]
+  },
+  {
+    "timestamp": 1794375394521,
+    "reload_number": 1,
+    "total_ms": 13219,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 169
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 23
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 103
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 262
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3418
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 499
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 237
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 73
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 56
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 380
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 96
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 629
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 6
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 4681
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 196
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 28
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 44
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 22
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 92
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 80
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 8
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 15
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 839
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 893
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 9
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 56
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 7
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794375381303
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794375381330
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794375381500
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794375381605
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794375392723
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794375393563
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794375394391
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794375394392
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794375394456
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794375394457
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794375394465
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794375394465
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794375394512
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794375394518
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794375394520
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794375394521
+      }
+    ]
+  },
+  {
+    "timestamp": 1794377481361,
+    "reload_number": 1,
+    "total_ms": 51394,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 223
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 25
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 4
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 117
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 23436
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 4319
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 393
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 2181
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 56
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 54
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 238
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 563
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 93
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 305
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 973
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 3921
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 4
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 10958
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 26
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 11
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 42
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 189
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 31
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 40
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 19
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 110
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 26
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 16
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 26
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 50
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 60
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 26
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 4
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 38
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 1623
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 5
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 924
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 16
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 44
+      }
+    ],
+    "phases": [
+      {
+        "name": "getCraftables",
+        "duration_ms": 69
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 114
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 114
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 8
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 4
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 22
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794377429969
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794377429993
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794377430222
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794377430341
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794377478749
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794377480378
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794377481204
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794377481205
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794377481301
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794377481301
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794377481317
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794377481317
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794377481339
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794377481340
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794377481360
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794377481361
+      }
+    ]
+  },
+  {
+    "timestamp": 1794521980014,
+    "reload_number": 1,
+    "total_ms": 14586,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 270
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 22
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 98
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 5257
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3826
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 61
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 232
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 28
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 70
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 79
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 473
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 96
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 169
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 3
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 1227
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 21
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 139
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 22
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 16
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 78
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 45
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 22
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 5
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 11
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 943
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1013
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 22
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 77
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 9
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 8
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 8
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 1
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794521965430
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794521965535
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794521965725
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794521965825
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794521977959
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794521978902
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794521979828
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794521979829
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794521979915
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794521979916
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794521979937
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794521979937
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794521980003
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794521980011
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794521980014
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794521980014
+      }
+    ]
+  },
+  {
+    "timestamp": 1794522418967,
+    "reload_number": 2,
+    "total_ms": 12,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 12
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794522418955
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794522418966
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794522418967
+      }
+    ]
+  },
+  {
+    "timestamp": 1794527639037,
+    "reload_number": 1,
+    "total_ms": 22192,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 179
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 66
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 117
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 328
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 5183
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 123
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 240
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 314
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 332
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 98
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 343
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 119
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 741
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 6
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 11269
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 6
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 161
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 41
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 111
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 102
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 40
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 57
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 8
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 13
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 786
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1119
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 1
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 15
+      }
+    ],
+    "phases": [
+      {
+        "name": "getCraftables",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 41
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 41
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 19
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 4
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794527616848
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794527616878
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794527617096
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794527617216
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794527637116
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794527637902
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794527638962
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794527638964
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794527639021
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794527639021
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794527639022
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794527639022
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794527639026
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794527639028
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794527639036
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794527639037
+      }
+    ]
+  },
+  {
+    "timestamp": 1794528025201,
+    "reload_number": 2,
+    "total_ms": 56,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 56
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794528025146
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794528025198
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794528025200
+      }
+    ]
+  },
+  {
+    "timestamp": 1794530898709,
+    "reload_number": 1,
+    "total_ms": 18572,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 225
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 22
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 2
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 100
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 6438
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3032
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 54
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 294
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 81
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 77
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 282
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 102
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 918
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 2
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 3618
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 707
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 174
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 23
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 101
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 45
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 56
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 16
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 16
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 6
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 14
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 891
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 913
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 11
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 51
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 9
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794530880138
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794530880168
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794530880389
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794530880490
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794530896843
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794530897734
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794530898581
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794530898582
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794530898647
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794530898647
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794530898658
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794530898658
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794530898699
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794530898705
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794530898709
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794530898709
+      }
+    ]
+  },
+  {
+    "timestamp": 1794531292615,
+    "reload_number": 2,
+    "total_ms": 213,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 212
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794531292403
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794531292609
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794531292614
+      }
+    ]
+  },
+  {
+    "timestamp": 1794531641422,
+    "reload_number": 3,
+    "total_ms": 17890,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 356
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 27
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 9
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 478
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 612
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 8557
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 105
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 56
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 240
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 90
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 98
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 4854
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 53
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 32
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 116
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 59
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 48
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 6
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 748
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1068
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 3
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 3
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794531623532
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794531623709
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794531623925
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794531624403
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794531639604
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794531640351
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794531641338
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794531641341
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794531641419
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794531641419
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794531641419
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794531641419
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794531641422
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794531641422
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794531641422
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794531641422
+      }
+    ]
+  },
+  {
+    "timestamp": 1794532043893,
+    "reload_number": 4,
+    "total_ms": 30,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 30
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794532043864
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794532043889
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794532043893
+      }
+    ]
+  },
+  {
+    "timestamp": 1794532094961,
+    "reload_number": 5,
+    "total_ms": 24604,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 27
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 413
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 272
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 3096
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 27
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 118
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 72
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 441
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 408
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 2144
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 4
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 13699
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 78
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 41
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 102
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 49
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 28
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 29
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 2
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 9
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 1720
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1519
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 1
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 4
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 1
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794532070358
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794532070367
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794532070616
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794532070798
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794532091717
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794532093439
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794532094709
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794532094712
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794532094956
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794532094957
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794532094957
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794532094957
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794532094960
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794532094961
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794532094961
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794532094961
+      }
+    ]
+  },
+  {
+    "timestamp": 1794776756823,
+    "reload_number": 1,
+    "total_ms": 11892,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 175
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 19
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 3
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 168
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 3605
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 2864
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 34
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 164
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 35
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 71
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 79
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 411
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 104
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 135
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 2
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 1823
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 94
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 29
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 83
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 32
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 49
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 3
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 7
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 704
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 891
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 11
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 49
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 6
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 5
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794776744932
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794776744957
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794776745132
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794776745302
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794776755167
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794776755872
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794776756703
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794776756704
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794776756763
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794776756763
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794776756774
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794776756775
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794776756816
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794776756821
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794776756823
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794776756823
+      }
+    ]
+  },
+  {
+    "timestamp": 1794777819514,
+    "reload_number": 2,
+    "total_ms": 17,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 16
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794777819498
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794777819513
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794777819513
+      }
+    ]
+  },
+  {
+    "timestamp": 1794781412426,
+    "reload_number": 1,
+    "total_ms": 9355,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 365
+      },
+      {
+        "name": "Initializing plugin from supplementaries",
+        "duration_ms": 36
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from pastel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from travelersbackpack",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from iceandfire",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from marvel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jeed",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from oritech",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from infinity",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from elysium_api",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ali",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from randomium",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 6
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 141
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 321
+      },
+      {
+        "name": "Loading plugin from supplementaries",
+        "duration_ms": 2804
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading plugin from pastel",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from travelersbackpack",
+        "duration_ms": 167
+      },
+      {
+        "name": "Loading plugin from iceandfire",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from marvel",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from jeed",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading plugin from oritech",
+        "duration_ms": 46
+      },
+      {
+        "name": "Loading plugin from infinity",
+        "duration_ms": 56
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 210
+      },
+      {
+        "name": "Loading plugin from elysium_api",
+        "duration_ms": 203
+      },
+      {
+        "name": "Loading plugin from ali",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from randomium",
+        "duration_ms": 2635
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 3
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 13
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 163
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Removing Reinforcement",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Tesselating",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Cauldron Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cauldron Crafting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Cauldron Infusion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Distilling",
+        "duration_ms": 34
+      },
+      {
+        "name": "Loading JEI data for Oven Fumigation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ritual",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Spinning",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for Decays Into",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Block Reinforcing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Combining",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Slicing",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Solidifying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frying",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grilling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Baking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Toasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Constructing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 81
+      },
+      {
+        "name": "Loading JEI data for Nuclear Furnace Blasting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Spelunkery Table Translation",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Americanize",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Decor Bench",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Engine Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Instrument Bench",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Component Bench",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Propeller Bench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Seat \u0026 Cargo Bench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Vehicle Bench",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Wheel Bench",
+        "duration_ms": 34
+      },
+      {
+        "name": "Loading JEI data for Gun Bench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Lightning Battery",
+        "duration_ms": 48
+      },
+      {
+        "name": "Loading JEI data for Macerator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Powered Macerator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Powered Stamping Press",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher Crushing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brazier",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Symbology",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Starlit Factory",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Alloy Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Matrix Assembling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mercury Distilling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Fabricating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling Fluid Links",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Artron Forging",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Temporal Grinding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Reconfiguring",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for In the World",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Cyberware Anvil Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Potion Autoinjector Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench Deconstruction",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Cyberware Bench",
+        "duration_ms": 16
+      },
+      {
+        "name": "Loading JEI data for Grafting Table",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Biological Repair",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Treadmill Energy Sources",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Antazon Selling",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for AntOS Task Rewards",
+        "duration_ms": 4
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 11
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 698
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 909
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 9
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 60
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 8
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 16
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 16
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1794781403072
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1794781403097
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1794781403483
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1794781403627
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1794781410750
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1794781411449
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1794781412293
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1794781412295
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1794781412357
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1794781412357
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794781412366
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1794781412366
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1794781412407
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1794781412423
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1794781412426
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1794781412426
+      }
+    ]
+  }
+]

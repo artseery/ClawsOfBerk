@@ -1,0 +1,21 @@
+{
+  "command": "fence",
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:backbone_dump"
+    ]
+  },
+  "typing": true,
+  "typing_speed": 40,
+  "output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.fence.1",
+      "style": "system"
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.fence.2",
+      "delay": 500
+    },
+    "guide.integrated_boogaloo.terminal.fence.3"
+  ]
+}

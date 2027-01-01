@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#integrated_boogaloo:has_structure/thematic/foundry",
+  "max_distance_from_center": 80,
+  "size": 1,
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  },
+  "start_height": {
+    "absolute": -10
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "start_jigsaw_name": "thematic:foundry_entrance",
+  "start_pool": "thematic:foundry",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "use_expansion_hack": false
+}

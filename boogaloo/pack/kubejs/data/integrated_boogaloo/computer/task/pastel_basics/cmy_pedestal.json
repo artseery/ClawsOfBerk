@@ -1,0 +1,48 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_cmy_pedestal.title",
+  "description": "task.integrated_boogaloo.pastel_cmy_pedestal.description",
+  "showcase": [
+    "@item:pastel:pedestal_all_basic",
+    "@recipe:pastel:pedestal_all_basic"
+  ],
+  "icon": "pastel:pedestal_all_basic",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 6,
+  "position": {
+    "x": 5,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/first_pedestal"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:craft_cmy_pedestal",
+      "description": "task.integrated_boogaloo.pastel_cmy_pedestal.goal",
+      "count": 1
+    },
+    {
+      "id": "focus",
+      "type": "advancement",
+      "target": "pastel:build_basic_pedestal_structure",
+      "description": "task.integrated_boogaloo.pastel_cmy_pedestal.focus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 25
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_cmy_pedestal"
+    }
+  ],
+  "line_axis": "horizontal"
+}

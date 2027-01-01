@@ -1,0 +1,45 @@
+{
+  "forEntity": "opposing_force:terror",
+  "tickMode": "client_strict",
+  "traits": [
+    {
+      "type": "traitHostile"
+    },
+    {
+      "type": "traitWaterBreather"
+    },
+    {
+      "type": "traitSwimmer",
+      "swimMultiplier": 2.0,
+      "landMultiplier": 1.0
+    },
+    {
+      "type": "abilityConeBreath",
+      "range": 3.5,
+      "angle": 45.0,
+      "damage": 4.0,
+      "particleId": "minecraft:crit",
+      "particleCount": 6,
+      "soundEventId": "opposing_force:terror_saw_loop",
+      "soundInterval": 20,
+      "tickInterval": 4,
+      "maxDuration": 60,
+      "damageTypeId": "opposing_force:saw",
+      "cooldown": 100,
+      "slot": 1,
+      "nativeAnimationState": 1,
+      "nativeAnimationTicks": 60
+    },
+    {
+      "type": "abilityDash",
+      "speed": 1.3,
+      "durationTicks": 8,
+      "damage": 20.0,
+      "knockback": 0.6,
+      "radius": 1.5,
+      "cooldown": 70,
+      "soundEventId": "opposing_force:terror_saw_start",
+      "slot": 2
+    }
+  ]
+}

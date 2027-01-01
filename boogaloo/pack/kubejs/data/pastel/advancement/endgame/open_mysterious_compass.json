@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "pastel:mysterious_compass"
+    },
+    "hidden": true,
+    "title": {
+      "translate": "advancements.pastel.open_mysterious_compass.title"
+    },
+    "description": {
+      "translate": "advancements.pastel.open_mysterious_compass.description"
+    }
+  },
+  "parent": "pastel:endgame/pastel_endgame",
+  "criteria": {
+    "opened_mysterious_locket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "pastel:mysterious_compass"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 250
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "sender": "doom@antmail.com",
+  "sender_display": "Victor von Doom",
+  "sender_avatar_entity": "thematic:villain_doom",
+  "subject": "Noted",
+  "body": "Doom has fought gods. You were not one, but you were close.\n\nKeep what you took. Doom has more. Doom has made a note of where you live.",
+  "wallpaper": {
+    "restore": true
+  },
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_superheroes:villains/doom",
+    "delay_minutes": 5
+  }
+}

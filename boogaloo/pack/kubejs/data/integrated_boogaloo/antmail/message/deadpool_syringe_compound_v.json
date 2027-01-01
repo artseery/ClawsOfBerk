@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Got milk",
+  "body": "Vought pumped Compound V into babies and hoped for the best, which is also roughly how I was raised.\n\nCouple things before you get comfy. If you catch yourself drinking a whole glass of milk while smiling at a room full of terrified people, put the glass DOWN. And if a plane is going down in front of you, you save the plane. You dont hover there working out what it does to your approval rating. RIP Flight 37.\n\n-W",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_compound_v",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

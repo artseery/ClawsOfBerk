@@ -1,0 +1,29 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Look up.\", \"color\": \"red\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Manticore!\", \"color\": \"dark_red\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:manticore",
+      "reinit": true,
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}+6",
+        "{blockPosZ}+4"
+      ]
+    }
+  ]
+}

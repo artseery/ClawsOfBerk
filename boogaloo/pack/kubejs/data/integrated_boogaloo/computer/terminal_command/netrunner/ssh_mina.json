@@ -1,0 +1,26 @@
+{
+  "command": "ssh",
+  "arguments": [
+    "mina@core"
+  ],
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:backbone_dump"
+    ]
+  },
+  "style": "system",
+  "typing": true,
+  "typing_speed": 45,
+  "output": [
+    "guide.integrated_boogaloo.terminal.ssh_mina.1",
+    {
+      "text": "guide.integrated_boogaloo.terminal.ssh_mina.2",
+      "delay": 600
+    },
+    {
+      "text": "guide.integrated_boogaloo.terminal.ssh_mina.3",
+      "style": "highlight",
+      "delay": 400
+    }
+  ]
+}

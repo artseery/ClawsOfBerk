@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Tell him I said hi",
+  "body": "Respect for ripping the heart out of a Stormcutter. If you inject that herb you're supposed to wake up in a purple dream and talk to your ancestors. I tried it once and got my old gym teacher. He still thinks I could do better.",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_heart_shaped_herb",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

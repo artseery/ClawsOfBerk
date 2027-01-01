@@ -1,0 +1,92 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_onyx_pedestal.title",
+  "description": "task.integrated_boogaloo.pastel_onyx_pedestal.description",
+  "showcase": [
+    "@item:pastel:pedestal_onyx",
+    "@recipe:pastel:pedestal_onyx"
+  ],
+  "icon": "pastel:pedestal_onyx",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 10,
+  "position": {
+    "x": 8,
+    "y": 0
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/onyx"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:craft_onyx_pedestal",
+      "description": "task.integrated_boogaloo.pastel_onyx_pedestal.goal",
+      "count": 1
+    },
+    {
+      "id": "onyx",
+      "type": "item",
+      "target": "pastel:onyx_shard",
+      "description": "task.integrated_boogaloo.pastel_onyx_pedestal.onyx",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "gem",
+      "type": "item",
+      "target": "antarchy:tigers_eye",
+      "description": "task.integrated_boogaloo.pastel_onyx_pedestal.gem",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 60
+            }
+          ]
+        },
+        {
+          "id": "supplies",
+          "title": "task.integrated_boogaloo.reward.supplies",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_common",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "title": "task.integrated_boogaloo.reward.titanium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:titanium_nugget",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_onyx_pedestal"
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,37 @@
+{
+  "forEntity": "antarchy:antzilla",
+  "tickMode": "client_strict",
+  "cameraDistanceMultiplier": 6.0,
+  "traits": [
+    {
+      "type": "traitHostile"
+    },
+    {
+      "type": "traitFallNegate"
+    },
+    {
+      "type": "traitStepHeight",
+      "amount": 2.0
+    },
+    {
+      "type": "abilityAreaDamage",
+      "radius": 7.0,
+      "damage": 60.0,
+      "knockback": 1.4,
+      "cooldown": 60,
+      "slot": 1
+    },
+    {
+      "type": "abilityAreaDamage",
+      "radius": 12.0,
+      "damage": 80.0,
+      "knockback": 2.2,
+      "cooldown": 200,
+      "slot": 2
+    }
+  ],
+  "attributeOverrides": {
+    "minecraft:generic.max_health": 120.0,
+    "minecraft:generic.attack_damage": 12.0
+  }
+}

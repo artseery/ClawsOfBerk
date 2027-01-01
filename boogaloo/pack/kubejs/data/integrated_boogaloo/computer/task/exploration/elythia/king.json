@@ -1,0 +1,43 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_king.title",
+  "description": "task.integrated_boogaloo.elythia_king.description",
+  "showcase": [
+    "@entity:antarchy:king"
+  ],
+  "icon": "antarchy:king_spawn_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 30,
+  "position": {
+    "x": 0,
+    "y": 6
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:down_with_the_king",
+      "description": "task.integrated_boogaloo.elythia_king.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "antarchy:king",
+    "integrated_boogaloo:stone_mind"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 540
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:prestige",
+      "mode": "choice"
+    }
+  ],
+  "line_axis": "horizontal"
+}

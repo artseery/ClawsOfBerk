@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "fire": {
+      "trigger": "minecraft:impossible"
+    },
+    "spines": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "fire"
+    ],
+    [
+      "spines"
+    ]
+  ],
+  "sends_telemetry_event": false,
+  "parent": "bda:academy/riders_of_berk"
+}

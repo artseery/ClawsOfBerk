@@ -1,0 +1,32 @@
+{
+    "forEntity": "alexscaves:vesper",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityDash",
+            "speed": 1.5,
+            "durationTicks": 8,
+            "damage": 20.0,
+            "knockback": 0.5,
+            "radius": 1.5,
+            "cooldown": 60,
+            "soundEventId": "alexscaves:vesper_scream",
+            "slot": 1
+        }
+    ]
+}

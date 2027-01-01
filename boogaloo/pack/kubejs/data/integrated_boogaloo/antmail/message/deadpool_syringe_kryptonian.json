@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Glasses",
+  "body": "ok first thing, GLASSES. Thats the entire secret identity. A newsroom full of professional journalists sat next to that man for eighty years and nobody noticed because he slouched and put on some readers. I wear a full face mask and people still recognize me at Costco.\n\nsecond thing, if anybody ever wants to fight you, just yell MARTHA and see what happens\n\n-W",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_kryptonian",
+    "delay_minutes": 3
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

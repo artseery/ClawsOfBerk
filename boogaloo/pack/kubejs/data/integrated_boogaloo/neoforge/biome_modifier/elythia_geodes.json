@@ -1,0 +1,28 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "antarchy:butterfly_fields",
+    "antarchy:primordial_plains",
+    "antarchy:primordial_massif",
+    "antarchy:shelfback_highlands",
+    "antarchy:glimmering_pools",
+    "antarchy:glimmering_falls",
+    "antarchy:ouranwood_forest",
+    "antarchy:peach_forest",
+    "antarchy:truffalo_forest",
+    "antarchy:truffalo_spires",
+    "antarchy:fungal_reserve",
+    "antarchy:candy_surface",
+    "antarchy:primordial_surface",
+    "integrated_boogaloo:elythia_prismatic_grove",
+    "integrated_boogaloo:elythia_ginkgo_grove",
+    "antarchy:cranberry_fields",
+    "antarchy:rockite_barrens"
+  ],
+  "features": [
+    "integrated_boogaloo:elythia_topaz_geode",
+    "integrated_boogaloo:elythia_citrine_geode",
+    "integrated_boogaloo:elythia_amethyst_geode"
+  ],
+  "step": "underground_structures"
+}

@@ -1,0 +1,12 @@
+{
+  "sender": "boogaloo@antmail.com",
+  "sender_display": "Electric Boogaloo",
+  "sender_avatar_entity": "electric_boogaloo:electric_boogaloo",
+  "subject": "The box",
+  "body": "I was in the box a long time. I practised my spin. There was not room for the spin.\n\nSinseerly,\nElectric Boogaloo",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:boogaloo/boogaloo_from_lucky_block",
+    "delay_minutes": 4
+  }
+}

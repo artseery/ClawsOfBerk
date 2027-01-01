@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The Queen",
+  "body": "The Queen was thrown out of Elythia a long time ago and ended up in the underside of Thoraxis. She carries the Time Stone. @archive:antarchy:queen\n\nShe doesn't fight fair and physics don't exactly apply in the underside. Be careful.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "antarchy:visit_thoraxis"
+  }
+}

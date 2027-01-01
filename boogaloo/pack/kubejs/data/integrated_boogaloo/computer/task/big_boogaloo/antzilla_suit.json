@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.boogaloo_antzilla_suit.title",
+  "description": "task.integrated_boogaloo.boogaloo_antzilla_suit.description",
+  "showcase": [
+    "@recipe:kubejs:marvel/antzilla_iron_man_chestplate"
+  ],
+  "icon": "integrated_superheroes:antzilla_iron_man_chestplate",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 55,
+  "position": {
+    "x": 5,
+    "y": 2
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "integrated_superheroes:antzilla_iron_man_chestplate",
+      "description": "task.integrated_boogaloo.boogaloo_antzilla_suit.goal",
+      "count": 1
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:big_boogaloo/radiant_armor",
+    "integrated_boogaloo:infinity_gauntlet/mark_43"
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:controls"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 1000
+    }
+  ],
+  "line_axis": "horizontal"
+}

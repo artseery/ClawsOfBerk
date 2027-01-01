@@ -1,0 +1,18 @@
+{
+    "forEntity": "iceandfire:hippocampus",
+    "traits": [
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 3.0,
+            "landMultiplier": 0.3,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "traitWaterBreather"
+        },
+        {
+            "type": "abilityRideable",
+            "requiresSaddle": false
+        }
+    ]
+}

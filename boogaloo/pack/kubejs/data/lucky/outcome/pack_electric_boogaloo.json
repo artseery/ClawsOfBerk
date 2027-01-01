@@ -1,0 +1,24 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Electric Boogaloo!",
+        "color": "yellow"
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "electric_boogaloo:electric_boogaloo",
+      "reinit": true
+    },
+    {
+      "type": "lucky:command",
+      "command": "/advancement grant {playerName} only integrated_boogaloo:boogaloo/boogaloo_from_lucky_block"
+    }
+  ],
+  "chance": 1.75
+}

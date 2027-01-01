@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "T": {
+      "item": "antarchy:titanium_bars"
+    },
+    "I": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "C": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "     ",
+    "RP PR",
+    "ITCTI",
+    " PCP ",
+    "  P  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:armupgrades_flywheel"
+  }
+}

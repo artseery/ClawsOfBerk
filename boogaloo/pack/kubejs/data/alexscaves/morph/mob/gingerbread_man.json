@@ -1,0 +1,23 @@
+{
+    "forEntity": "alexscaves:gingerbread_man",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 20.0,
+            "arcDegrees": 90.0,
+            "cooldown": 25,
+            "soundEventId": "alexscaves:gingerbread_man_attack",
+            "slot": 1
+        },
+        {
+            "type": "abilityDance",
+            "cooldown": 40,
+            "slot": 2
+        }
+    ]
+}

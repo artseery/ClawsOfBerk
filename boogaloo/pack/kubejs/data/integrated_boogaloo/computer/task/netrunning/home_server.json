@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.netrunning_home_server.title",
+  "description": "task.integrated_boogaloo.netrunning_home_server.description",
+  "icon": "createcybernetics:machine_casing",
+  "category": "integrated_boogaloo:netrunning",
+  "sort_order": 4,
+  "position": {
+    "x": 2,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:netrunning/jack_in"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "terminal_command",
+      "target": "integrated_boogaloo:netrunner/netlink_provision",
+      "description": "task.integrated_boogaloo.netrunning_home_server.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ],
+  "line_axis": "horizontal"
+}

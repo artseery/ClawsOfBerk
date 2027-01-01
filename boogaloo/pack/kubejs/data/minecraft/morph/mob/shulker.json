@@ -1,0 +1,20 @@
+{
+    "forEntity": "minecraft:shulker",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitImmunityFire"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:shulker_bullet",
+            "velocity": 1.0,
+            "inaccuracy": 1.0,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.shulker.shoot",
+            "slot": 1
+        }
+    ]
+}

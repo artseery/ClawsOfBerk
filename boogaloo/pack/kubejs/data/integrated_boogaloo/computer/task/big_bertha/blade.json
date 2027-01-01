@@ -1,0 +1,110 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.big_bertha_blade.title",
+  "description": "task.integrated_boogaloo.big_bertha_blade.description",
+  "showcase": [
+    "@recipe:antarchy:big_bertha_blade"
+  ],
+  "icon": "antarchy:big_bertha_blade",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 50,
+  "position": {
+    "x": 4,
+    "y": -1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:big_boogaloo/magic"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:task/big_bertha_blade",
+      "description": "task.integrated_boogaloo.big_bertha_blade.goal",
+      "count": 1,
+      "tag_mode": "any",
+      "sticky": true
+    },
+    {
+      "id": "ultimate_sword",
+      "type": "item",
+      "target": "antarchy:ultimate_sword",
+      "description": "task.integrated_boogaloo.big_bertha_blade.ultimate_sword",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "basilisk_fang",
+      "type": "item",
+      "target": "antarchy:basilisk_fang",
+      "description": "task.integrated_boogaloo.big_bertha_blade.basilisk_fang",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "stratoshark_fin",
+      "type": "item",
+      "target": "antarchy:stratoshark_fin",
+      "description": "task.integrated_boogaloo.big_bertha_blade.stratoshark_fin",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "kraken_tooth",
+      "type": "item",
+      "target": "antarchy:kraken_tooth",
+      "description": "task.integrated_boogaloo.big_bertha_blade.kraken_tooth",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "lucid_eye",
+      "type": "item",
+      "target": "antarchy:lucid_eye",
+      "description": "task.integrated_boogaloo.big_bertha_blade.lucid_eye",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "scorpion_stinger",
+      "type": "item",
+      "target": "antarchy:emperor_scorpion_stinger",
+      "description": "task.integrated_boogaloo.big_bertha_blade.scorpion_stinger",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "hydra_fang",
+      "type": "item",
+      "target": "iceandfire:hydra_fang",
+      "description": "task.integrated_boogaloo.big_bertha_blade.hydra_fang",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "pure_darkness",
+      "type": "item",
+      "target": "alexscaves:pure_darkness",
+      "description": "task.integrated_boogaloo.big_bertha_blade.pure_darkness",
+      "count": 1,
+      "optional": true
+    },
+    {
+      "id": "heavyweight",
+      "type": "item",
+      "target": "alexscaves:heavyweight",
+      "description": "task.integrated_boogaloo.big_bertha_blade.heavyweight",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 300
+    }
+  ],
+  "line_axis": "horizontal"
+}

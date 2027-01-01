@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "oritech:lava_generator_block",
+              "oritech:bio_generator_block",
+              "oritech:fuel_generator_block",
+              "oritech:big_solar_panel_block"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

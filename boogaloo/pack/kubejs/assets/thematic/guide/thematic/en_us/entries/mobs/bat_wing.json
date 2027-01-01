@@ -1,0 +1,15 @@
+{
+  "name": "Bat Wings",
+  "category": "thematic:mobs",
+  "icon": "thematic:bat_wing",
+  "sort": 2,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "thematic:bat_wing",
+      "text": "Bats have a 75% chance to drop a Bat Wing.\n\nLook for them in caves and dark places at night. Bat Wings go into vampire suits like Dracula."
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

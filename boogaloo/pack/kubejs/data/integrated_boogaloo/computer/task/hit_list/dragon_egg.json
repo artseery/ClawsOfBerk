@@ -1,0 +1,37 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_dragon_egg.title",
+  "description": "task.integrated_boogaloo.hit_list_dragon_egg.description",
+  "showcase": [
+    "@item:iceandfire:dragonegg_red"
+  ],
+  "icon": "iceandfire:dragonegg_red",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 335,
+  "position": {
+    "x": 3,
+    "y": 4
+  },
+  "availability": "automatic",
+  "requires": [],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:dragon_eggs",
+      "description": "task.integrated_boogaloo.hit_list_dragon_egg.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:iaf_dragons"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    }
+  ]
+}

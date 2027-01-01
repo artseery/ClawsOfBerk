@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Lucky charm",
+  "body": "Clint Barton is a guy with a bow standing next to a god, a super soldier and a man in a flying robot, and somehow he's the only Avenger with a farm, a wife and three kids. Most well adjusted man in the building.\n\nAlso go check the record. The one movie he sat out was Infinity War, and half the universe got snapped. Every time the guy with the bow shows up, the Avengers win. Might be the best superhero in the game tbh",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/suit_hawkeye",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

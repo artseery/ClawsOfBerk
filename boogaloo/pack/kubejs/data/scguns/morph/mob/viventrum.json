@@ -1,0 +1,15 @@
+{
+    "forEntity": "scguns:viventrum",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.0,
+            "damage": 20.0,
+            "arcDegrees": 90.0,
+            "cooldown": 30,
+            "soundEventId": "minecraft:entity.iron_golem.attack",
+            "slot": 1
+        }
+    ]
+}

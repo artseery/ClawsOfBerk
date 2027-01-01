@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "reimaginingpotatoes"
+    }
+  ],
+  "type": "createcybernetics:engineering_deconstruct",
+  "inputs": [
+    {
+      "item": "boogaloo_core:potato_battery_implant"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "antarchy:titanium_nugget",
+      "count": 10
+    },
+    {
+      "id": "reimaginingpotatoes:potato_battery",
+      "count": 1
+    },
+    {
+      "id": "minecraft:redstone",
+      "count": 1
+    }
+  ]
+}

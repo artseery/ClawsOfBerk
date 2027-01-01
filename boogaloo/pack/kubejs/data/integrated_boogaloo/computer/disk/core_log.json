@@ -1,0 +1,17 @@
+{
+  "category": "integrated_boogaloo:recovered",
+  "title": "guide.integrated_boogaloo.disk.core_log.title",
+  "description": "guide.integrated_boogaloo.disk.core_log.description",
+  "files": [
+    {
+      "path": "core.txt",
+      "source": "integrated_boogaloo:netrunner/core.txt"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 300
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "type": "lucky:random",
+  "luck": -2,
+  "chance": 0.85,
+  "outcomes": [
+    {
+      "type": "lucky:group",
+      "weight": 1,
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"Take cover\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"TORNADO WARNING\", \"color\": \"red\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "weather2:streaming.siren"
+          }
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 20
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 45
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 70
+        },
+        {
+          "type": "lucky:command",
+          "command": "/weather2 summon tornado_f1",
+          "delay": 40
+        }
+      ]
+    },
+    {
+      "type": "lucky:group",
+      "weight": 1,
+      "outcomes": [
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} times 5 50 15"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} subtitle {\"text\": \"The forecast calls for teeth\", \"color\": \"white\"}"
+        },
+        {
+          "type": "lucky:command",
+          "command": "/title {playerName} title {\"text\": \"SHARKNADO\", \"color\": \"dark_aqua\", \"bold\": true}"
+        },
+        {
+          "type": "lucky:sound",
+          "sound_event": {
+            "sound_id": "weather2:streaming.siren"
+          }
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 20
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 45
+        },
+        {
+          "type": "lucky:entity",
+          "entity_type": "minecraft:lightning_bolt",
+          "pos": {
+            "type": "lucky:random_in_shape",
+            "center": [
+              "{blockPosX}",
+              "{blockPosY}",
+              "{blockPosZ}"
+            ],
+            "shape": {
+              "type": "lucky:sphere",
+              "size": [
+                12,
+                0,
+                12
+              ]
+            }
+          },
+          "count": 1,
+          "delay": 70
+        },
+        {
+          "type": "lucky:command",
+          "command": "/weather2 summon sharknado",
+          "delay": 40
+        }
+      ]
+    }
+  ]
+}

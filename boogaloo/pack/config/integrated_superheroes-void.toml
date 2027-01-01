@@ -1,0 +1,129 @@
+[variants]
+	#Void Variants spawn around players in the Void and in the test dimensions below.
+	enabled = true
+	#Extra dimensions where Variants spawn, for testing before the Void exists (e.g. minecraft:overworld).
+	testDimensions = []
+	#Tier used in the test dimensions, and anywhere the Void reports no tier.
+	# Default: 0
+	# Range: 0 ~ 5
+	testTier = 0
+	#Ticks between spawn checks per player.
+	# Default: 40
+	# Range: 20 ~ 12000
+	checkTicks = 40
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	spawnChance = 0.6
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	spawnChancePerTier = 0.05
+	# Default: 24.0
+	# Range: 4.0 ~ 128.0
+	spawnMinDistance = 24.0
+	# Default: 48.0
+	# Range: 8.0 ~ 160.0
+	spawnMaxDistance = 48.0
+	#Most Variants loaded in one dimension.
+	# Default: 24
+	# Range: 0 ~ 512
+	maxLoadedVariants = 24
+	#Most Variants near one player before the spawner stops adding more.
+	# Default: 7
+	# Range: 0 ~ 64
+	maxVariantsNearPlayer = 7
+	# Default: 64.0
+	# Range: 8.0 ~ 256.0
+	nearPlayerRadius = 64.0
+	#A storm's brood may go this far over maxLoadedVariants.
+	# Default: 8
+	# Range: 0 ~ 128
+	broodExtra = 8
+	#A Variant with no player within 128 blocks for this long despawns.
+	# Default: 120
+	# Range: 10 ~ 3600
+	lonelySeconds = 120
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	healthPerTier = 0.35
+	# Default: 0.2
+	# Range: 0.0 ~ 10.0
+	damagePerTier = 0.2
+	#Chance a Variant killed by a player drops its suit, piece or serum.
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	dropChance = 0.03
+	# Default: 0.014
+	# Range: 0.0 ~ 1.0
+	dropChancePerTier = 0.014
+	#Extra drop chance per Looting level.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	lootingBonus = 0.0
+	#Chance a Variant killed by a player drops crafting materials from the recipe of the suit, armor or serum it had.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	materialChance = 0.5
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	materialChancePerTier = 0.08
+	#Most material stacks one Variant can drop. Each stack is 1 or 2 items.
+	# Default: 2
+	# Range: 1 ~ 8
+	materialMax = 2
+	#Hero and villain Variants attack each other.
+	fightEachOther = true
+	# Default: 16.0
+	# Range: 2.0 ~ 64.0
+	rivalRadius = 16.0
+	#A Variant keeps attacking a player closer than this even with a rival nearby.
+	# Default: 8.0
+	# Range: 0.0 ~ 64.0
+	playerFocusRadius = 8.0
+	#Ticks between a Variant's own fallback moves.
+	# Default: 60
+	# Range: 10 ~ 1200
+	fallbackGapTicks = 60
+	#Chance a spawned Variant arrives through a dimensional tear instead of just appearing.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	tearChance = 0.85
+	#Chance per spawn check that a nexus tear opens near the player and lets out a brood in waves.
+	# Default: 0.0015
+	# Range: 0.0 ~ 1.0
+	nexusChance = 0.0015
+	#Lowest tier where nexus tears can open.
+	# Default: 3
+	# Range: 0 ~ 5
+	nexusMinTier = 3
+	#Minutes before another nexus can open near the same player.
+	# Default: 10
+	# Range: 0 ~ 1440
+	nexusCooldownMinutes = 10
+	#Seconds a nexus tear stays open.
+	# Default: 60
+	# Range: 15 ~ 600
+	nexusDurationSeconds = 60
+	#Chance a Variant below 20% health, recently hurt by a player, runs for a tear and escapes without drops. Rolled once per Variant.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	escapeChance = 0.35
+	#Families only spawn once the Void tier reaches their gate. Off: every family spawns everywhere, stronger ones rarer.
+	tierLocks = false
+	#With tierLocks off, a family's spawn weight is multiplied by the entry for its gate (0 to 3).
+	rarityByGate = [1.0, 0.6, 0.35, 0.2]
+	#Every Variant gets the top tier's health and damage. Drop chances still follow the Void tier.
+	fullPower = true
+	#Hero Variants leave players alone until a player hurts them. Villains always attack.
+	neutralHeroes = true
+	#How long a hurt hero Variant keeps going after that player.
+	# Default: 60
+	# Range: 5 ~ 3600
+	grudgeSeconds = 60
+	#Damage from a Variant's real hero abilities, as a share of the player version, before damagePerTier.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	abilityDamageScale = 0.5
+	#A Variant's cooldown on a real hero ability, as a share of the player cooldown.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	abilityCooldownScale = 1.0

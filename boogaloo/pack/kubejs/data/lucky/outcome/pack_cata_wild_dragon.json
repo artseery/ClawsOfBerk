@@ -1,0 +1,116 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Something enormous is landing\", \"color\": \"red\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"You hear wings...\", \"color\": \"dark_red\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:effect",
+      "status_effect": {
+        "id": "minecraft:darkness",
+        "amplifier": 0,
+        "duration": 60
+      }
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:sound",
+              "sound_event": {
+                "sound_id": "iceandfire:firedragon_adult_roar"
+              },
+              "delay": 0,
+              "volume": 4.0,
+              "pitch": 1.0
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "iceandfire:fire_dragon",
+              "nbt": {
+                "AgeTicks": 1800000
+              },
+              "pos": [
+                "{blockPosX}",
+                "{blockPosY}+3",
+                "{blockPosZ}+6"
+              ],
+              "delay": 30
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:sound",
+              "sound_event": {
+                "sound_id": "iceandfire:icedragon_adult_roar"
+              },
+              "delay": 0,
+              "volume": 4.0,
+              "pitch": 1.0
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "iceandfire:ice_dragon",
+              "nbt": {
+                "AgeTicks": 1800000
+              },
+              "pos": [
+                "{blockPosX}",
+                "{blockPosY}+3",
+                "{blockPosZ}+6"
+              ],
+              "delay": 30
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:sound",
+              "sound_event": {
+                "sound_id": "iceandfire:lightningdragon_adult_roar"
+              },
+              "delay": 0,
+              "volume": 4.0,
+              "pitch": 1.0
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "iceandfire:lightning_dragon",
+              "nbt": {
+                "AgeTicks": 1800000
+              },
+              "pos": [
+                "{blockPosX}",
+                "{blockPosY}+3",
+                "{blockPosZ}+6"
+              ],
+              "delay": 30
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

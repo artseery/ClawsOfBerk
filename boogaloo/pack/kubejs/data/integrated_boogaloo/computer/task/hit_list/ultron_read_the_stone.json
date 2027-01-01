@@ -1,0 +1,29 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_ultron_read_the_stone.title",
+  "description": "task.integrated_boogaloo.hit_list_ultron_read_the_stone.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 400,
+  "position": {
+    "x": 0,
+    "y": 4
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "stone",
+      "type": "item",
+      "target": "integrated_superheroes:mind_stone",
+      "description": "task.integrated_boogaloo.hit_list_ultron_read_the_stone.stone"
+    }
+  ],
+  "shape": "hexagon",
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 100
+    }
+  ]
+}

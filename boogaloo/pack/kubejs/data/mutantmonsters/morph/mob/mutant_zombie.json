@@ -1,0 +1,66 @@
+{
+    "forEntity": "mutantmonsters:mutant_zombie",
+    "tickMode": "client_strict",
+    "cameraDistanceMultiplier": 1.6,
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.knockback_resistance": 1.0,
+        "minecraft:player.entity_interaction_range": 4.5
+    },
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "traitUndying",
+            "charges": 3,
+            "rechargeTicks": 4000,
+            "healFraction": 0.25,
+            "resistanceTicks": 60,
+            "resistanceAmplifier": 4
+        },
+        {
+            "type": "traitMutantMonstersZombieLives",
+            "refillOnMorph": true,
+            "combatTicks": 200
+        },
+        {
+            "type": "abilityMutantMonstersZombieSlam",
+            "slot": 1,
+            "cooldown": 50,
+            "startDistance": 2.0,
+            "endDistance": 8.0,
+            "impactTick": 12
+        },
+        {
+            "type": "abilityMutantMonstersZombieHurl",
+            "slot": 2,
+            "cooldown": 140,
+            "range": 10.0,
+            "shieldDisableTicks": 150,
+            "leapTick": 15,
+            "maxTicks": 60
+        },
+        {
+            "type": "abilityMutantMonstersZombieRoar",
+            "slot": 3,
+            "cooldown": 600,
+            "radius": 14.0,
+            "minDamage": 24.0,
+            "maxDamage": 35.0,
+            "minAllies": 3,
+            "maxAllies": 5,
+            "allyLifetime": 600,
+            "roarTick": 10,
+            "animationTicks": 40
+        }
+    ]
+}

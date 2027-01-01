@@ -1,0 +1,21 @@
+{
+    "forEntity": "minecraft:snow_golem",
+    "traits": [
+        {
+            "type": "traitWaterSensitivity"
+        },
+        {
+            "type": "abilityShootProjectile",
+            "projectileEntityId": "minecraft:snowball",
+            "velocity": 1.6,
+            "inaccuracy": 1.0,
+            "cooldown": 10,
+            "soundEventId": "minecraft:entity.snow_golem.shoot",
+            "slot": 1
+        },
+        {
+            "type": "traitFrostWalk",
+            "radius": 2
+        }
+    ]
+}

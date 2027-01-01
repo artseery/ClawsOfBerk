@@ -1,0 +1,78 @@
+# Fight Club configuration.
+# [gameplay] and [vanilla] are set by the server and sent to players; [client] is per player.
+# Weapon numbers (damage, reach, sweep, charge...) live in the weapon datapack files:
+# data/fight_club/weapons/<material>/<weapon>.json
+
+[gameplay]
+# Right-click with a sword to block frontal attacks. Default: true
+sword_blocking = true
+# With Mallard Guard installed: right-click with a sword uses Fight Club's sword block instead of Mallard Guard's parry. Off: Mallard Guard handles sword defense. Default: false
+mallard_guard_sword_blocking = false
+# With a sword in each hand, attacks are faster and alternate between the blades, and blocking crosses both swords to stop more damage (weapons/<material>/sword.json). Default: true
+dual_wielding = true
+# Press attack while blocking with a shield to bash enemies back. Default: true
+shield_bash = true
+# Shields only block within their blocking angle (weapons/base/shield.json) instead of vanilla's 180 degrees. Default: true
+narrow_shield_angle = true
+# Longswords attack slower while anything is in the offhand. Default: true
+longsword_offhand_penalty = true
+# Longswords can't land normal critical hits. Default: true
+longsword_no_crits = true
+# Spears and tridents crit only on charged hits: every charge hit plays the crit effects (no extra damage), and normal jump crits are off. Default: true
+spear_charge_crits = true
+# Spear and trident thrusts pierce mobs lined up behind the target. Default: true
+thrust_penetration = true
+# Sweeps use each weapon's sweep radius and angle (longsword wider, mace sweeps). Off: vanilla sweeps. Default: true
+data_driven_sweeps = true
+# Hold attack with a spear or trident to lower it for a charge, or with a dagger to pounce on the mob nearest your crosshair. Spears and daggers that can't be thrown charge with right-click instead. Default: true
+charged_attacks = true
+# With a spear or trident lowered, running into a mob strikes it without releasing. Default: true
+running_charge = true
+# Right-click to throw spears. Off: right-click charges spears and Loyalty can't be applied to them. Default: true
+spear_throwing = true
+# Right-click to throw daggers. Off: right-click charges the dagger pounce and Loyalty can't be applied to them. Default: true
+dagger_throwing = true
+# Special attacks (charged hits, throws, smashes) have a short recovery before the weapon can be used again. Default: true
+recovery = true
+# Hold right-click with a longsword to charge a spin attack that hits everything around you. Default: true
+longsword_spin = true
+# With Mallard Guard installed: right-click with a longsword charges Fight Club's spin. Off: the spin is disabled so a longsword can use Mallard Guard's parry. Mallard Guard only parries with longswords listed in its config/mallard_guard/items.toml, such as fight_club:iron_longsword[guard=1]. Default: true
+mallard_guard_longsword_spin = true
+# Hold attack with a mace to charge it: release on the ground for a smash around you, or keep it charged while falling and release for a smash attack on the mob in front of or below you. Default: true
+mace_charge = true
+# Consecutive mace hits stack an attack speed bonus (weapons/base/mace.json); a miss or a pause ends the streak. Default: true
+mace_hit_streak = true
+# Some zombies, husks and zombie villagers spawn holding a longsword. Default: true
+zombie_longswords = true
+# Hide Fight Club weapons (no recipe, creative tab or mob spawns) when another installed mod's weapon takes over that weapon and material, e.g. Silent Gear daggers replace Fight Club daggers. Existing items keep working. Default: true
+hide_replaced_weapons = true
+# Some skeletons, strays and bogged spawn with a Loyalty dagger they throw. Off also stops existing ones from throwing. Default: true
+skeleton_knives = true
+# Splash and lingering potions get a short throw cooldown (half an ender pearl's) so stacked potions can't be spammed. Default: true
+potion_throw_cooldown = true
+
+[vanilla]
+# Remove the anvil's "Too Expensive!" limit. XP costs still rise as in vanilla. Default: true
+remove_anvil_limit = true
+# Stack size for potions, splash potions and lingering potions (1 = vanilla). Needs a restart. Default: 16
+potion_stack_size = 16
+
+[client]
+# Fight Club's weapon poses and attack animations (first and third person). Default: true
+animations = true
+# Resize and turn other mods' daggers, longswords and spears in hand to line up with Fight Club's own. Off: they keep the size and angle their own model sets. To turn it off for single weapons, use "match_held_model": false in their weapon_items file. Default: true
+match_held_models = true
+# With Punchy! installed: Fight Club still draws its first-person charges, spins, throws, blocks and recovery, and Punchy! animates holding and normal swings. Off: Punchy! animates everything in first person. Default: true
+punchy_special_poses = true
+# Whooshes on every swing with a sword, dagger, longsword, axe, mace, spear or trident, hit or miss. Always off with Better Combat, which has its own. Default: false
+swing_whooshes = false
+# Attacks go through grass, flowers and other blocks you can walk through to hit the mob behind them. Default: true
+swing_through_grass = true
+# Show charge progress on the attack indicator while holding a charge. Default: true
+charge_indicator = true
+# Out of combat, right-clicking a block with a sword, longsword, spear or dagger places the block in your offhand (torches etc.) first; keep holding to use the weapon. Add more items with the fight_club:offhand_priority item tag. Default: true
+offhand_placing = true
+# Outline the mob a charged dagger will pounce on. Default: true
+pounce_outline = true
+# Narrow the view when a dagger pounce is ready and widen it during the dash (scaled by FOV Effects). Default: true
+pounce_fov = true

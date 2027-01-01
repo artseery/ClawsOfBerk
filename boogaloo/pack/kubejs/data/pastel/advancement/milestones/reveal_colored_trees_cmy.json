@@ -1,0 +1,37 @@
+{
+    "criteria":  {
+                     "crafted_colored_sapling":  {
+                                                     "trigger":  "databank:has_advancement",
+                                                     "conditions":  {
+                                                                        "advancement":  "pastel:craft_colored_sapling"
+                                                                    }
+                                                 },
+                     "has_pigment":  {
+                                         "trigger":  "minecraft:inventory_changed",
+                                         "conditions":  {
+                                                            "items":  [
+                                                                          {
+                                                                              "items":  "#pastel:pigments"
+                                                                          }
+                                                                      ]
+                                                        }
+                                     },
+                     "has_sapling":  {
+                                         "trigger":  "minecraft:inventory_changed",
+                                         "conditions":  {
+                                                            "items":  [
+                                                                          {
+                                                                              "items":  "#pastel:colored_saplings"
+                                                                          }
+                                                                      ]
+                                                        }
+                                     }
+                 },
+    "requirements":  [
+                         [
+                             "crafted_colored_sapling",
+                             "has_pigment",
+                             "has_sapling"
+                         ]
+                     ]
+}

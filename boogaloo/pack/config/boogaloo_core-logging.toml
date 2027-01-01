@@ -1,0 +1,5 @@
+[logging]
+	#Drop a fixed list of known harmless log lines (missing refmaps, mixin probes for absent mods,
+	#third-party files with invalid names, intentionally disabled recipes and so on).
+	#Turn off to see the full unfiltered log. Lines from early startup need a restart to change.
+	filter_known_noise = true

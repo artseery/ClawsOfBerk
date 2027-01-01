@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:grafting_table",
+  "wetware": [
+    {
+      "item": "createcybernetics:bodypart_lungs"
+    },
+    {
+      "item": "createcybernetics:bodypart_wardenesophagus"
+    }
+  ],
+  "result": {
+    "id": "createcybernetics:wetware_sculklungs",
+    "count": 1
+  }
+}

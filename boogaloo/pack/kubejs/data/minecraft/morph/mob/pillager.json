@@ -1,0 +1,23 @@
+{
+    "forEntity": "minecraft:pillager",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitIntimidate",
+            "classToIntimidate": "net.minecraft.world.entity.npc.AbstractVillager",
+            "distance": 15.0,
+            "farRunSpeed": 0.5,
+            "nearRunSpeed": 0.5
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.3,
+            "heldItems": [
+                "minecraft:crossbow"
+            ],
+            "projectileOnly": true
+        }
+    ]
+}

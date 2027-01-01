@@ -1,0 +1,33 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 60 20"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"THE RED DEATH\", \"color\": \"red\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"The ground is getting hot\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "minecraft:entity.ender_dragon.growl"
+      },
+      "delay": 0,
+      "volume": 4.0,
+      "pitch": 0.4
+    },
+    {
+      "type": "lucky:command",
+      "command": "/execute positioned {blockPosX} {blockPosY} {blockPosZ} run summon bda:red_death ~ ~12 ~30",
+      "delay": 60
+    }
+  ]
+}

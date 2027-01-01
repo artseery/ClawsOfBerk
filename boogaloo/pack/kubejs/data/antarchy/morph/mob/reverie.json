@@ -1,0 +1,32 @@
+{
+    "forEntity": "antarchy:reverie",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilitySlowFall",
+            "velocityMultiplier": 0.4,
+            "resetFallDistance": true
+        },
+        {
+            "type": "abilityWard",
+            "radius": 6.0,
+            "durationTicks": 200,
+            "amplifier": 0,
+            "cooldown": 300,
+            "soundEventId": "antarchy:reverie_worry",
+            "slot": 1
+        }
+    ]
+}

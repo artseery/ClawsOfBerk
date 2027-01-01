@@ -1,0 +1,37 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.gauntlet_nano_gauntlet.title",
+  "description": "task.integrated_boogaloo.gauntlet_nano_gauntlet.description",
+  "showcase": [
+    "@recipe:integrated_superheroes:nano_gauntlet"
+  ],
+  "icon": "integrated_superheroes:nano_gauntlet",
+  "program": "integrated_boogaloo:big_boogaloo",
+  "category": "integrated_boogaloo:big_boogaloo",
+  "sort_order": 13,
+  "position": {
+    "x": 7,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:infinity_gauntlet/mark_43",
+    "integrated_boogaloo:infinity_gauntlet/boogaloo_core"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "integrated_superheroes:nano_gauntlet",
+      "description": "task.integrated_boogaloo.gauntlet_nano_gauntlet.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "experience_levels",
+      "levels": 10
+    }
+  ],
+  "line_axis": "horizontal"
+}

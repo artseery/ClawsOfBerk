@@ -1,0 +1,29 @@
+{
+    "forEntity": "minecraft:glow_squid",
+    "traits": [
+        {
+            "type": "traitSwimmer",
+            "swimMultiplier": 2.0,
+            "landMultiplier": 0.025,
+            "doNotAffectFog": true
+        },
+        {
+            "type": "traitWaterBreather",
+            "suffocatesOnLand": true
+        },
+        {
+            "type": "abilityAreaEffect",
+            "radius": 6.0,
+            "effectId": "minecraft:glowing",
+            "durationTicks": 200,
+            "particleId": "minecraft:glow_squid_ink",
+            "cooldown": 200,
+            "soundEventId": "minecraft:entity.glow_squid.squirt",
+            "slot": 1
+        }
+    ],
+    "animationProfile": {
+        "swimWhenInWater": true,
+        "flyWhenAirborne": false
+    }
+}

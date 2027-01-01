@@ -1,0 +1,11 @@
+{
+  "item": "thematic:willpower_shard",
+  "value": 100,
+  "limit": 8,
+  "limit_reset": "minecraft_day",
+  "green_tint": false,
+  "unlock_tasks": [
+    "integrated_boogaloo:hit_list/manhunter"
+  ],
+  "unlock_mode": "all"
+}

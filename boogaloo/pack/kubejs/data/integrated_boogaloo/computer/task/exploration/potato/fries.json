@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_fries.title",
+  "description": "task.integrated_boogaloo.potato_fries.description",
+  "showcase": [
+    "@recipe:reimaginingpotatoes:poisonous_potato_cutter",
+    "@recipe:reimaginingpotatoes:poisonous_potato_fries"
+  ],
+  "icon": "reimaginingpotatoes:poisonous_potato_fries",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 6,
+  "position": {
+    "x": 1,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "reimaginingpotatoes:poisonous_potato_fries",
+      "description": "task.integrated_boogaloo.potato_fries.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

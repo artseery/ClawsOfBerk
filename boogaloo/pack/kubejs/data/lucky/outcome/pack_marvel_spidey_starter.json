@@ -1,0 +1,49 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Your friendly neighborhood starter kit!",
+        "color": "red",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "marvellegacy:web_shooters"
+            },
+            {
+              "type": "lucky:item",
+              "item": "marvellegacy:web_cartridge",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "marvel:web_shooter"
+            },
+            {
+              "type": "lucky:item",
+              "item": "marvel:web_fluid",
+              "count": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

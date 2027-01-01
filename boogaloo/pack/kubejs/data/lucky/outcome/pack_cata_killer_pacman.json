@@ -1,0 +1,29 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"Something big is hungry\", \"color\": \"gold\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"waka waka\", \"color\": \"yellow\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "pac:killer_pacman",
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}+2",
+        "{blockPosZ}+8"
+      ],
+      "delay": 40
+    }
+  ]
+}

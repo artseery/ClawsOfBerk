@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The big black one",
+  "body": "You beat the security program?? Melbot showed me the readout and I had to sit down for a bit. That thing was the size of a bus.\n\nUse the node next time, mate.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "delay_minutes": 2,
+    "type": "advancement",
+    "value": "integrated_boogaloo:netrunning/black_ice"
+  }
+}

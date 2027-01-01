@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "terrible_terror"
+      }
+    }
+  }
+}

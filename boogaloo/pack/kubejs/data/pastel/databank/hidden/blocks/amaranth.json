@@ -1,0 +1,27 @@
+{
+  "condition": {
+    "type": "databank:always_true"
+  },
+  "type": {
+    "type": "databank:block",
+    "hidden_as": "minecraft:large_fern",
+    "original": "pastel:amaranth",
+    "overrides": [
+      {
+        "predicate": {
+          "age": {
+            "min": "0",
+            "max": "2"
+          }
+        },
+        "hidden_as": "minecraft:fern",
+        "drop_original_loot_condition": {
+          "type": "databank:always_true"
+        }
+      }
+    ],
+    "drop_original_loot_condition": {
+      "type": "databank:always_true"
+    }
+  }
+}

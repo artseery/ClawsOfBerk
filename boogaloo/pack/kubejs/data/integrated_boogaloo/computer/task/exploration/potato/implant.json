@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_implant.title",
+  "description": "task.integrated_boogaloo.potato_implant.description",
+  "showcase": [
+    "@recipe:boogaloo_core:potato_battery_implant",
+    "@recipe:reimaginingpotatoes:potato_battery"
+  ],
+  "icon": "boogaloo_core:potato_battery_implant",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 4,
+  "position": {
+    "x": 3,
+    "y": 0
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "boogaloo_core:potato_battery_implant",
+      "description": "task.integrated_boogaloo.potato_implant.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 40
+    }
+  ]
+}

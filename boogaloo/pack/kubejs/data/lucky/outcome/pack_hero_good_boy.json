@@ -1,0 +1,32 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Who's a good boy?",
+        "color": "white"
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "minecraft:wolf",
+      "reinit": true,
+      "nbt": {
+        "Owner": "{playerName}",
+        "CollarColor": 14,
+        "CustomName": "{\"text\": \"Krypto\", \"color\": \"red\"}",
+        "attributes": [
+          {
+            "id": "minecraft:generic.max_health",
+            "base": 40.0
+          }
+        ],
+        "Health": 40.0
+      }
+    }
+  ]
+}

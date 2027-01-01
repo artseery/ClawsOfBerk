@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_vader"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ILI",
+    "ABR",
+    "VYD"
+  ],
+  "key": {
+    "L": {
+      "item": "opposing_force:laser_blade"
+    },
+    "A": {
+      "item": "createcybernetics:basecyberware_leftarm"
+    },
+    "B": {
+      "item": "pastel:bedrock_chestplate"
+    },
+    "R": {
+      "item": "createcybernetics:basecyberware_rightarm"
+    },
+    "V": {
+      "item": "alexscaves:tectonic_shard"
+    },
+    "D": {
+      "item": "witchery:demon_heart"
+    },
+    "I": {
+      "item": "integrated_superheroes:imperial_durasteel"
+    },
+    "Y": {
+      "item": "integrated_superheroes:bleeding_kyber_crystal"
+    }
+  },
+  "result": {
+    "id": "thematic:darth_vader",
+    "count": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_mighty_beast.title",
+  "description": "task.integrated_boogaloo.dragon_academy_mighty_beast.description",
+  "showcase": [
+    "@item:bda:hooligan_bolas"
+  ],
+  "icon": "bda:hooligan_bolas",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 409,
+  "position": {
+    "x": 2,
+    "y": 5
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/hooligan_trader"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:dragon_academy/mighty_beast",
+      "description": "task.integrated_boogaloo.dragon_academy_mighty_beast.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:bda_hooligans"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "line_axis": "horizontal"
+}

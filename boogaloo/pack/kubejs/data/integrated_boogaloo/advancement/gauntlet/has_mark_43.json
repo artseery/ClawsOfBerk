@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "marvel:iron_man_mark_43_chestplate"
+          }
+        ]
+      }
+    },
+    "in_gauntlet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "integrated_superheroes:nano_gauntlet"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has",
+      "in_gauntlet"
+    ]
+  ]
+}

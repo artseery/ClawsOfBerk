@@ -1,0 +1,11 @@
+[fight_club_swap]
+	#Chance that a sword generated in chest or vault loot becomes a Fight Club longsword, spear or dagger of the same tier (wood to netherite, Ultimate, silver, dragon bone). Enchantments, damage and names carry over. Dragonsteel and axes are never swapped.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	loot_chance = 0.5
+	#Chance that a mob spawning with one of those swords in its main hand gets the Fight Club weapon of the same tier instead. Rolled once per mob.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	mob_chance = 0.5
+	#Entity ids whose spawn weapon is never swapped.
+	mob_blacklist = []

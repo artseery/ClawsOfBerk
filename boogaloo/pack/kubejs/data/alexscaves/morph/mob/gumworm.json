@@ -1,0 +1,32 @@
+{
+    "forEntity": "alexscaves:gum_worm",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityAlexsCavesGumWormLeapBite",
+            "nativeClassName": "com.github.alexmodguy.alexscaves.server.entity.living.GumWormEntity",
+            "trueBooleanMethods": [
+                "setLeaping",
+                "setBiting"
+            ],
+            "noArgMethods": [
+                "attemptPlayAttackNoise"
+            ],
+            "lineAttack": true,
+            "range": 9.0,
+            "radius": 2.0,
+            "damage": 20.0,
+            "knockback": 0.9,
+            "selfMotion": true,
+            "selfMotionForward": 1.2,
+            "selfMotionUp": 0.45,
+            "cooldown": 70,
+            "slot": 1
+        }
+    ]
+}

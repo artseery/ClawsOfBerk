@@ -1,0 +1,11 @@
+{
+  "sender": "trayaurus@antmail.com",
+  "sender_avatar_item": "antarchy:diamond_minecart",
+  "subject": "The Time Stone",
+  "body": "The Queen's Time Stone, in your hands. @archive:integrated_boogaloo:stone_time I'd like to hear how the fight went, slowly, and with lots of detail.\n\nYour old friend,\nDr. T",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:gauntlet/has_time_stone",
+    "delay": 1
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/desert_pyramid"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/jungle_temple"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/shipwreck_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/buried_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/woodland_mansion"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/bug"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/gothic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/industrial"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/jungle"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/medieval"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/arsenal/military"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/bug"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/gothic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/haunted"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/industrial"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/jungle"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/medieval"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/military"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/rare/treasure/witch"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/alien"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/dungeon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/frozen"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/gothic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/industrial"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/medieval"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/military"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/arsenal/underwater"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/alien"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/desert"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/dungeon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/frozen"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/frozen_large"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/gothic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/industrial"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/jungle_large"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/medieval"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/military"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/vault/treasure/underwater"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/arsenal/herobrine"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/arsenal/sculk"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/arsenal/witch"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/treasure/herobrine"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/treasure/sculk"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_boogaloo:chests/structures/very_rare/treasure/witch"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.07
+    }
+  ],
+  "table": "integrated_boogaloo:chests/emerald_gear"
+}

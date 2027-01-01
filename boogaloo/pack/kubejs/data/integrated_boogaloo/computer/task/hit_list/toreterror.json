@@ -1,0 +1,70 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_toreterror.title",
+  "description": "task.integrated_boogaloo.hit_list_toreterror.description",
+  "showcase": [
+    "@entity:antarchy:toreterror"
+  ],
+  "icon_entity": "antarchy:toreterror",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 500,
+  "position": {
+    "x": 0,
+    "y": 5
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "kill",
+      "type": "advancement",
+      "target": "antarchy:kill_toreterror",
+      "description": "task.integrated_boogaloo.hit_list_toreterror.kill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 200
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 10
+    }
+  ]
+}

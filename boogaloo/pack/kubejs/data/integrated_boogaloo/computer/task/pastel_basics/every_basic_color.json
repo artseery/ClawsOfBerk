@@ -1,0 +1,48 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_every_basic_color.title",
+  "description": "task.integrated_boogaloo.pastel_every_basic_color.description",
+  "showcase": [
+    "@recipe:pastel:brown_pigment"
+  ],
+  "icon": "pastel:brown_pigment",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 12,
+  "position": {
+    "x": 9,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/temple"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:task/basic_pigments_without_brown",
+      "description": "task.integrated_boogaloo.pastel_every_basic_color.goal",
+      "count": 1,
+      "tag_mode": "all",
+      "sticky": true
+    },
+    {
+      "id": "brown",
+      "type": "item",
+      "target": "pastel:brown_pigment",
+      "description": "task.integrated_boogaloo.pastel_every_basic_color.brown",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_pigment"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 35
+    }
+  ],
+  "line_axis": "horizontal"
+}

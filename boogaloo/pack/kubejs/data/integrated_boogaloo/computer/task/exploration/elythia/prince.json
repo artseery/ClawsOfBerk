@@ -1,0 +1,42 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_prince.title",
+  "description": "task.integrated_boogaloo.elythia_prince.description",
+  "showcase": [
+    "@item:antarchy:prince_egg"
+  ],
+  "icon": "antarchy:prince_egg",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 31,
+  "position": {
+    "x": 1,
+    "y": 6
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "hide_until_dependencies_complete": true,
+  "requires": [
+    "integrated_boogaloo:exploration/elythia/king"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "antarchy:long_live_the_prince",
+      "description": "task.integrated_boogaloo.elythia_prince.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "archive",
+      "entry": "antarchy:prince"
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,39 @@
+{
+  "green_tint": false,
+  "type": "item",
+  "category": "vikings",
+  "folder": "integrated_boogaloo:bestiary",
+  "sort_order": 35,
+  "item": "bookofdragons:book_of_dragons",
+  "title": "guide.integrated_boogaloo.entry.bda_dragon_training.title",
+  "subtitle": "guide.integrated_boogaloo.entry.bda_dragon_training.subtitle",
+  "gallery": [
+    {
+      "item": "bookofdragons:nightfury_scales"
+    },
+    {
+      "item": "bookofdragons:deadlynadder_scales"
+    },
+    {
+      "item": "bookofdragons:gronckle_scales"
+    }
+  ],
+  "lookup": [
+    "bookofdragons:rattlestaff",
+    "bookofdragons:dragon_whistle"
+  ],
+  "content": [
+    {
+      "text": "guide.integrated_boogaloo.entry.bda_dragon_training.body_1"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.bda_dragon_training.body_2"
+    },
+    {
+      "display": "integrated_boogaloo:guide/academy_taming"
+    },
+    {
+      "text": "guide.integrated_boogaloo.entry.bda_dragon_training.body_4"
+    }
+  ]
+}

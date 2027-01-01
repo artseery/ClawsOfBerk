@@ -1,0 +1,382 @@
+{
+  "general": {
+    "generateOverrideConfigs": {
+      "value": false,
+      "comment": "If true, then crafting and damage override config files, as well as language template files, will be dumped into the config folder at boot.  WARNING: this will overwrite your existing override config files!  Language files must be put into packs to function and will NOT overwrite anything."
+    },
+    "opSignEditingOnly": {
+      "value": false,
+      "comment": "If true, only OPs will be able to edit signs on servers.  Does not affect client worlds."
+    },
+    "opPickupVehiclesOnly": {
+      "value": false,
+      "comment": "If true, only OPs will be able to pick up vehicles with wrenches.  Does not affect client worlds."
+    },
+    "creativePickupVehiclesOnly": {
+      "value": false,
+      "comment": "If true, vehicles can only be picked up in creative mode."
+    },
+    "preventBlockBreakingWhileRiding": {
+      "value": false,
+      "comment": "If true, players seated in vehicles or mounted parts cannot break blocks by hand or with held tools."
+    },
+    "keyRequiredToStartVehicles": {
+      "value": false,
+      "comment": "If true, vehicles can only be started if the player has the key in their hand."
+    },
+    "noclipVehicles": {
+      "value": false,
+      "comment": "If true, vehicles will not be able to collide with blocks.  This also prevents them from moving if they do not have wheels on them, as otherwise they would phase through the ground into the void."
+    },
+    "chunkloadVehicles": {
+      "value": true,
+      "comment": "If true, vehicles will be chunkloaded when on roads/tracks.  This allows them to travel into unloaded chunks."
+    },
+    "doLegacyLightCompats": {
+      "value": true,
+      "comment": "If true, legacy compatibility code will be performed on all models to make their lights work with newer versions.  This code will significantly slow down boot times due to needing to parse all models on boot, however, packs may not have functional lights without it.  Choose wisely if you want speed or features."
+    },
+    "useHSV": {
+      "value": false,
+      "comment": "If enabled, the MTS dev mode will export color values as HSV instead of hex."
+    },
+    "allPlanesWithNav": {
+      "value": false,
+      "comment": "If true, all planes will have the ability to use beacons for navigation.  This is false to allow pack authors to define new/old planes that have this capability, but can be turned on if you don't care about realism."
+    },
+    "giveManualsOnJoin": {
+      "value": false,
+      "comment": "If true, then whenever a new player joins a world, they will be given a copy of the mod manuals, including a part scanner."
+    },
+    "performModCompatFunctions": {
+      "value": false,
+      "comment": "If true, mod compatibility functions will be executed.  Should be true unless you're configuring a modpack and know and have addressed the various incompatibilities."
+    },
+    "forceRenderLastSolid": {
+      "value": false,
+      "comment": "If enabled, MTS will do rendering on the world-last Forge event.  This is not normally something you want, but can be used if some mods make things invisible.  Replaymod being one such example."
+    },
+    "devMode": {
+      "value": false,
+      "comment": "If enabled, MTS will allow access to the dev mode GUI while sitting in vehicles.  The GUI allows editing JSONs in-game without the need to restart."
+    },
+    "roadMaxLength": {
+      "value": 32,
+      "comment": "How long a single segment of road can be, in blocks.  While you can have longer segements, be aware they have more collision boxes and will generate more lag when broken or interacted with, and may not render if outside the chunk they are in.  Must be a whole number."
+    },
+    "aircraftSpeedFactor": {
+      "value": 0.35,
+      "comment": "Factor to apply to aircraft movement.  1 is the realistic value, but this makes vehicles move too fast for Minecraft. Adjust with caution."
+    },
+    "carSpeedFactor": {
+      "value": 0.35,
+      "comment": "Factor to apply to car movement.  1 is the realistic value, but this makes vehicles move too fast for Minecraft. Adjust with caution."
+    },
+    "fuelUsageFactor": {
+      "value": 1.0,
+      "comment": "Factor times which engines use fuel.  Change this if you think engines use fuel too fast or slow.  Setting it to 0 will disable fuel and allow engines to run without it."
+    },
+    "engineHoursFactor": {
+      "value": 1.0,
+      "comment": "Factor times which engines hours accumulate.  Change this if you want to adjust how fast engines wear out."
+    },
+    "climbSpeed": {
+      "value": 0.125,
+      "comment": "How far a vehicle will 'climb' blocks every tick when the wheels go into the ground.  Higher values make vehicles climb blocks quicker at the cost of smooth movement."
+    },
+    "gravityFactor": {
+      "value": 1.0,
+      "comment": "Factor for gravitational forces applied to vehicles.  Can be adjusted if you think cars are too 'floaty'.  Does not affect aircraft."
+    },
+    "maxFlightHeight": {
+      "value": 0.0,
+      "comment": "How high planes can fly.  Setting this to 0 (default) will allow planes to fly as high as their natural physics allows.  Useful if you want to cap vertical height for some reason."
+    },
+    "engineSpeedTempFactor": {
+      "value": 1.0,
+      "comment": "Factor for how RPM affects engine temp.  Higher values will make engines heat up quicker at higher RPMs."
+    },
+    "engineBiomeTempFactor": {
+      "value": 1.0,
+      "comment": "Factor for how biome temp affects engine temp.  Higher values will make engines heat up quicker in hotter biomes."
+    },
+    "rfToElectricityFactor": {
+      "value": 0.02,
+      "comment": "Factor for converting RF to internal electicity for vehicles.  Default value is 1/100, but can be adjusted."
+    },
+    "vehicleDeathDespawnTime": {
+      "value": 0.0,
+      "comment": "Time (in seconds) between when vehicles reach 0 health and they de-spawn.  Normally 0, which means they never de-spawn."
+    },
+    "seaLevel": {
+      "value": 63,
+      "comment": "The Y-Level that will be used to base altitude off of. Will also be factored in for engine performance calculations. Change only if you know what you're doing/ why this matters to engines/flying."
+    },
+    "defaultVehicleRepairMaterials": {
+      "value": [],
+      "comment": "List of items that can be used to repair vehicles by default, if no repair recipe is set in the vehicle's JSON."
+    },
+    "defaultPartRepairMaterials": {
+      "value": [],
+      "comment": "List of items that can be used to repair part by default, if no repair recipe is set in the part's JSON."
+    },
+    "engineDimensionBlacklist": {
+      "value": [],
+      "comment": "Blacklist of dimension names where engines will be prevented from being started.  Can be used to disable vehicles in specific dimensions.  Think Galacticraft, where you don't want folks flying planes on the moon."
+    },
+    "engineDimensionWhitelist": {
+      "value": [],
+      "comment": "Whitelist of dimension names where engines will only be alowed to work.  Overrides the blacklist if this exists."
+    },
+    "packVehicleScales": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "oamp": 1.0,
+        "mts": 1.0
+      },
+      "comment": "Scale of all vehicles for this pack.  You probably won't want to change this, but if you do want the vehicles to be smaller for some reason, you can."
+    },
+    "packSpeedFactors": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "oamp": 1.0,
+        "mts": 1.0
+      },
+      "comment": "A mapping of pack-speciifc speed factors.  These values will only apply to the vehicles in the pack modified.  This allows for speeding up packs with slower vehicles, or slowing down packs with fast vehicles for a more even play experience.  Note that this applies on top of the global speed factor.  So if that is set to 0.30, and a pack is set to 0.5, then the total speed factor will be 0.15"
+    },
+    "itemWeights": {
+      "comment1": "The following section is used for calculating item weights.  Any item that contains the text bits will have its weight multiplied by the following factor.",
+      "comment2": "This mass factors into vehicle performance, with particular emphasis on vehicle payloads.  Some defaults are presented here, but you can add/remove to your liking.",
+      "comment3": "Note that the part of the name searched is the item's registry name, NOT the in-game display name.  This is similar to what is in the /give command.",
+      "weights": {
+        "gold": 4.0,
+        "diamond": 4.0,
+        "ore": 2.5,
+        "cardboard_package": 5.0,
+        "iron": 4.0,
+        "coal": 2.0,
+        "stone": 1.5
+      }
+    },
+    "joinedPlayers": {
+      "value": [
+        "fe730600-6654-4b7b-b61d-685a86da653f"
+      ],
+      "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
+    }
+  },
+  "damage": {
+    "bulletBlockBreaking": {
+      "value": true,
+      "comment": "Whether or not bullets/bombs can break blocks when they hit them.  This will also disable explosive block breakage (though not explosions themselves) and prevent incendiary bullets from setting blocks on fire."
+    },
+    "bulletExplosions": {
+      "value": true,
+      "comment": "Whether or not bullets/bombs will blow up.  This does not disable block breakage, but it will pretty much nerf all block mass-destruction weapons."
+    },
+    "vehicleBlockBreaking": {
+      "value": true,
+      "comment": "Whether or not vehicles can break blocks when they run into them or blow up.  If false, vehicles will simply stop when they hit blocks."
+    },
+    "vehicleDestruction": {
+      "value": true,
+      "comment": "Whether or not vehicles can be destroyed by ramming into blocks at high speeds.  Set this to false if you don't like loosing vehicles to badly-placed walls."
+    },
+    "vehicleExplosions": {
+      "value": true,
+      "comment": "Whether or not vehicles explode when crashed or shot down.  If this is false, vehicles will simply poof when they crash."
+    },
+    "creativePlayerDamage": {
+      "value": false,
+      "comment": "If true, damage from vehicles and guns will be applied to creative players.  Not sure why you'd want this, but it's here."
+    },
+    "wheelBreakage": {
+      "value": true,
+      "comment": "Whether or not wheels can be broken (go flat)."
+    },
+    "wheelDamageIgnoreVelocity": {
+      "value": false,
+      "comment": "Whether or not velocity is ignored when calculating wheel damage."
+    },
+    "allowExternalDamage": {
+      "value": true,
+      "comment": "Whether or not non-IV things can damage vehicles.  This is normally false, as external damage is a hassle for most people, but can be true if you want other mod's guns to be able to attack vehicles in addition to IV's."
+    },
+    "propellerDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by a propeller."
+    },
+    "jetDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by a jet engine."
+    },
+    "wheelDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by wheels on vehicles."
+    },
+    "blockCrashDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage received by vehicles when they crash into blocks and use crash speed thresholds."
+    },
+    "crashDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by crashes."
+    },
+    "bulletDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage caused by bullets on vehicles."
+    },
+    "cameraShakeFactor": {
+      "value": 1.0,
+      "comment": "Factor applied to camera shake from nearby bullet explosions.  Set this to 0 to disable explosion camera shake."
+    },
+    "gunCameraShakeFactor": {
+      "value": 0.25,
+      "comment": "Factor applied to camera shake from nearby gunshots.  Set this to 0 to disable gunshot camera shake."
+    },
+    "wheelDamageMinimumVelocity": {
+      "value": 0.2,
+      "comment": "Minimum velocity (blocks/second) which vehicles must be going to damage entities with their wheels."
+    },
+    "packBulletDamageFactors": {
+      "value": {
+        "mtsofficialpack": 1.0,
+        "oamp": 1.0,
+        "mts": 1.0
+      },
+      "comment": "A mapping of pack-speciifc bullet damage factors.  These values will apply to all bullets in a pack when they hit something, be it a vehicle or entity."
+    }
+  },
+  "fuel": {
+    "_comment": [
+      "The following section is used for fuel configs for engines.",
+      "Each entry here is a single fuel type / fuel category for engines.",
+      "",
+      "Example: Avgas is not a real fluid. It is a category. An engine can use the avgas category for fuel.",
+      "In the avgas category, there is lava and gasoline. This means an avgas-type engine can use lava and gasoline fluids.",
+      "",
+      "You can make engines take different types of fluids for their fuels by editing these values.",
+      "For example, you can add 'creosote' to 'avgas', and now any avgas engine can also use creosote oil for fuel.",
+      "",
+      "The number is the potency of the fuel.",
+      "Higher potency reduces consumption, but does not affect engine power.",
+      "This means a fluid with potency 2.0 lasts twice as long / the engine consumes only half its fuel rate for the same performance.",
+      "",
+      "If you want to add a fluid as fuel but do not know the correct name, run the game with the mods you want and check the 'lastLoadedFluids' list.",
+      "This contains all the fluids that were present during the last run of the game.",
+      "The first entry in the list is the registered fluid name, while the second entry will be the displayed name.",
+      "Only use the first name, as the second name changes based on game language settings!"
+    ],
+    "fuels": {
+      "diesel": {
+        "creosote": 0.7,
+        "diesel": 1.0,
+        "lava": 1.0,
+        "oil": 0.5,
+        "biodiesel": 0.8,
+        "still_diesel": 1.0,
+        "still_oil": 0.5,
+        "still_biofuel": 0.8,
+        "still_heavy_oil": 0.6
+      },
+      "furnace": {
+        "lava": 1.0
+      },
+      "brewing_stand": {
+        "lava": 1.0
+      },
+      "avgas": {
+        "lava": 1.0,
+        "gasoline": 1.0,
+        "still_fuel": 1.0
+      },
+      "gasoline": {
+        "lava": 1.0,
+        "gasoline": 1.0,
+        "ethanol": 0.85,
+        "still_fuel": 1.0,
+        "still_naphtha": 0.85
+      }
+    },
+    "lastLoadedFluids": {
+      "flowing_leak_fluid": "fluid_type.dimdoors.leak",
+      "flowing_ectoplasm": "fluid.netherexp.ectoplasm",
+      "flowing_biofuel": "fluid.oritech.still_biofuel",
+      "iridescence": "fluid.infinity.iridescence",
+      "still_sulfuric_acid": "fluid.oritech.still_sulfuric_acid",
+      "lumen": "block.antarchy.lumen",
+      "flowing_spirit_flowing": "fluid_type.witchery.flowing_spirit",
+      "potion_flowing": "item.minecraft.potion.effect.empty.effect.empty",
+      "ichor": "block.antarchy.ichor",
+      "still_biofuel": "fluid.oritech.still_biofuel",
+      "still_silicon_wash": "fluid.oritech.still_silicon_wash",
+      "hollow_tears_still": "fluid_type.witchery.hollow_tears",
+      "still_heavy_oil": "fluid.oritech.still_heavy_oil",
+      "empty": "Air",
+      "flowing_lumen": "block.antarchy.lumen",
+      "acid": "fluid_type.alexscaves.acid",
+      "flowing_midnight_solution": "fluid_type.pastel.midnight_solution",
+      "flowing_spirit_still": "fluid_type.witchery.flowing_spirit",
+      "flowing_heavy_oil": "fluid.oritech.still_heavy_oil",
+      "flowing_ooze": "fluid.thematic.ooze",
+      "flowing_fake_lava": "Lava",
+      "flowing_sheol_fire": "fluid.oritech.still_sheol_fire",
+      "flowing_ichor": "block.antarchy.ichor",
+      "antiwater": "block.antarchy.antiwater",
+      "fake_lava": "Lava",
+      "fortron_fluid": "fluid_type.mffs.fortron",
+      "vicious_acid_flowing": "fluid_type.scguns.vicious_acid",
+      "flowing_diesel": "fluid.oritech.still_diesel",
+      "still_oil": "fluid.oritech.still_oil",
+      "still_steam": "fluid.oritech.still_steam",
+      "still_diesel": "fluid.oritech.still_diesel",
+      "milk": "Milk",
+      "potion_fluid": "item.minecraft.potion.effect.empty.effect.empty",
+      "liquid_crystal": "fluid_type.pastel.liquid_crystal",
+      "ectoplasm": "fluid.netherexp.ectoplasm",
+      "flowing_fortron": "fluid_type.mffs.fortron",
+      "water": "Water",
+      "bile": "block.antarchy.bile",
+      "flowing_lava": "Lava",
+      "vicious_acid_source": "fluid_type.scguns.vicious_acid",
+      "flowing_water": "Water",
+      "still_sheol_fire": "fluid.oritech.still_sheol_fire",
+      "dragonrot": "fluid_type.pastel.dragonrot",
+      "flowing_bile": "block.antarchy.bile",
+      "flowing_silicon_wash": "fluid.oritech.still_silicon_wash",
+      "ooze": "fluid.thematic.ooze",
+      "black_fluid_flowing": "block.gigeresque.black_fuild_block",
+      "flowing_fuel": "fluid.oritech.still_fuel",
+      "flowing_strange_matter": "fluid.oritech.still_strange_matter",
+      "flowing_eternal_fluid": "fluid_type.dimdoors.eternal_fluid",
+      "flowing_dragonrot": "fluid_type.pastel.dragonrot",
+      "flowing_fake_water": "Water",
+      "flowing_steam": "fluid.oritech.still_steam",
+      "black_fluid_still": "block.gigeresque.black_fuild_block",
+      "flowing_mineral_slurry": "fluid.oritech.still_mineral_slurry",
+      "leak": "fluid_type.dimdoors.leak",
+      "lava": "Lava",
+      "fake_water": "Water",
+      "still_strange_matter": "fluid.oritech.still_strange_matter",
+      "lumisene": "block.supplementaries.lumisene",
+      "still_fuel": "fluid.oritech.still_fuel",
+      "flowing_antiwater": "block.antarchy.antiwater",
+      "flowing_iridescence": "fluid.infinity.iridescence",
+      "flowing_milk": "Milk",
+      "flowing_liquid_crystal": "fluid_type.pastel.liquid_crystal",
+      "flowing_humus": "fluid_type.pastel.humus",
+      "flowing_oil": "fluid.oritech.still_oil",
+      "still_naphtha": "fluid.oritech.still_naphtha",
+      "midnight_solution": "fluid_type.pastel.midnight_solution",
+      "flowing_sulfuric_acid": "fluid.oritech.still_sulfuric_acid",
+      "purple_soda_flowing": "fluid_type.alexscaves.purple_soda",
+      "humus": "fluid_type.pastel.humus",
+      "eternal_fluid": "fluid_type.dimdoors.eternal_fluid",
+      "hollow_tears_flowing": "fluid_type.witchery.hollow_tears",
+      "flowing_naphtha": "fluid.oritech.still_naphtha",
+      "acid_flowing": "fluid_type.alexscaves.acid",
+      "still_mineral_slurry": "fluid.oritech.still_mineral_slurry",
+      "purple_soda": "fluid_type.alexscaves.purple_soda"
+    }
+  }
+}

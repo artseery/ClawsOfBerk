@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darth_maul"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "QLQ",
+    "MBN",
+    "LQC"
+  ],
+  "key": {
+    "Q": {
+      "item": "antarchy:queen_scale"
+    },
+    "L": {
+      "item": "opposing_force:laser_blade"
+    },
+    "M": {
+      "item": "antarchy:mantis_claw"
+    },
+    "B": {
+      "item": "pastel:bedrock_chestplate"
+    },
+    "N": {
+      "item": "antarchy:nightmare_scale"
+    },
+    "C": {
+      "item": "antarchy:blood_crystal_block"
+    }
+  },
+  "result": {
+    "id": "thematic:darth_maul",
+    "count": 1
+  }
+}

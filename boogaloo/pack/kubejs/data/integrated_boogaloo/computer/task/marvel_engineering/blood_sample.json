@@ -1,0 +1,212 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.marvel_engineering_blood_sample.title",
+  "description": "task.integrated_boogaloo.marvel_engineering_blood_sample.description",
+  "showcase": [
+    "@recipe:marvellegacy:syringe_empty"
+  ],
+  "icon": "marvel:villager_blood_sample",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 49,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:engineering/blood_sample",
+      "description": "task.integrated_boogaloo.marvel_engineering_blood_sample.goal",
+      "count": 1
+    },
+    {
+      "id": "syringe",
+      "type": "item",
+      "target": "marvellegacy:syringe_empty",
+      "description": "task.integrated_boogaloo.marvel_engineering_blood_sample.syringe",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_lab"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_spider"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_super_soldier"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_panther"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_daredevil"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_squirrel_girl"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_hulk"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_iceman"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_cyclops"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_quicksilver"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_kitty_pryde"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_colossus"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_storm"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_magneto"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_scarlet_witch"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_wolverine"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_deadpool"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_human_torch"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_invisible_woman"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_mr_fantastic"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_the_thing"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_binary"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_viltrumite"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_jubilee"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_gambit"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_rogue"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_kryptonian"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_martian"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_shazam"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_atlantean"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_amazon"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_sonic"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_compound_v"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_groot"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_juggernaut"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_ghost_rider"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_beast"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_jean_grey"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_nightcrawler"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_angel"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_professor_x"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_silver_surfer"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:serum_swamp_thing"
+    }
+  ]
+}

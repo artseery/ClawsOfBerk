@@ -1,0 +1,41 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_surgery.title",
+  "description": "task.integrated_boogaloo.cybernetics_surgery.description",
+  "showcase": [
+    "@item:createcybernetics:surgery_table",
+    "@recipe:createcybernetics:surgery_table"
+  ],
+  "icon": "createcybernetics:surgery_table",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 3,
+  "position": {
+    "x": 1,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:cybernetics/bench"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "createcybernetics:surgery_table",
+      "description": "task.integrated_boogaloo.cybernetics_surgery.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_surgery_table"
+    },
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,20 @@
+{
+    "forEntity": "antarchy:worm",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 2.5,
+            "damage": 20.0,
+            "knockback": 0.45,
+            "cooldown": 25,
+            "animControllerName": "main_controller",
+            "animName": "attack",
+            "soundEventId": "antarchy:moleworm_attack",
+            "slot": 1
+        }
+    ]
+}

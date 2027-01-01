@@ -1,0 +1,36 @@
+{
+    "forEntity": "alexscaves:teletor",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "alexscaves:magnetizing"
+            ]
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "slowdownInWater": true,
+            "upgradeFor": "abilityFlightFlap"
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 3.5,
+            "damage": 20.0,
+            "arcDegrees": 90.0,
+            "cooldown": 40,
+            "soundEventId": "minecraft:entity.player.attack.sweep",
+            "slot": 1
+        }
+    ]
+}

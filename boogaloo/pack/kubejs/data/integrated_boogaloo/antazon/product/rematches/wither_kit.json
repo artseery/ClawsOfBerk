@@ -1,0 +1,38 @@
+{
+  "name": "computer.integrated_boogaloo.product.rematches.wither_kit.name",
+  "description": "computer.integrated_boogaloo.product.rematches.wither_kit.description",
+  "category": "rematches",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 900
+    }
+  ],
+  "thumbnail": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "unlock_tasks": [
+    "integrated_boogaloo:hit_list/wither"
+  ],
+  "unlock_mode": "any",
+  "hidden_until_unlocked": false,
+  "notify_on_unlock": true,
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 1,
+    "player_limit_reset": "minecraft_week"
+  },
+  "rewards": [
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "count": 3
+    },
+    {
+      "item": "minecraft:soul_sand",
+      "count": 4
+    }
+  ]
+}

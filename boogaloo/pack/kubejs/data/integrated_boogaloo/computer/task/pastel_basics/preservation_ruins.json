@@ -1,0 +1,40 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_preservation_ruins.title",
+  "description": "task.integrated_boogaloo.pastel_preservation_ruins.description",
+  "showcase": [
+    "@item:pastel:dike_chiseled_preservation_stone",
+    "@recipe:pastel:dike_chiseled_preservation_stone"
+  ],
+  "icon": "pastel:dike_chiseled_preservation_stone",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 29,
+  "position": {
+    "x": 0,
+    "y": 1
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:find_preservation_ruins",
+      "description": "task.integrated_boogaloo.pastel_preservation_ruins.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:pastel_locket"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_preservation_ruins"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.05,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Cow totem!",
+        "color": "gold",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "antarchy:apple_cow",
+      "nbt": {
+        "Passengers": [
+          {
+            "id": "antarchy:golden_apple_cow",
+            "nbt": {
+              "Passengers": [
+                {
+                  "id": "minecraft:cow",
+                  "nbt": {
+                    "Passengers": [
+                      {
+                        "id": "antarchy:butterfly",
+                        "nbt": {}
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

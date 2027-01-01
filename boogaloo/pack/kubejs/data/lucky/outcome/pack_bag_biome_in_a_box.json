@@ -1,0 +1,241 @@
+{
+  "type": "lucky:group",
+  "luck": 1,
+  "chance": 1.65,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "Biome in a box! Just add dirt.",
+        "color": "green",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:blue_wisteria_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:pink_wisteria_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:purple_wisteria_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:white_wisteria_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:lavender",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:bluebell",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:red_maple_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:orange_maple_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:yellow_maple_sapling",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:marigold",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:tiger_lily",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:purple_wildflower",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:yellow_wildflower",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:red_heather",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:purple_heather",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:white_heather",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:anemone",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:lotus_flower",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:black_iris",
+              "count": 2
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:blue_iris",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:redwood_sapling",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:sugi_sapling",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:fir_sapling",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:cedar_sapling",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "minecraft:pale_oak_sapling",
+              "count": 4
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:pale_moss_block",
+              "count": 8
+            },
+            {
+              "type": "lucky:item",
+              "item": "minecraft:open_eyeblossom",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:olive_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:joshua_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:palo_verde_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:saxaul_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:ghaf_sapling",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:willow_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:cypress_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:mahogany_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:aspen_sapling",
+              "count": 3
+            },
+            {
+              "type": "lucky:item",
+              "item": "natures_spirit:larch_sapling",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

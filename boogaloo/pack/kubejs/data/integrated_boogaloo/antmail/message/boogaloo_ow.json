@@ -1,0 +1,12 @@
+{
+  "sender": "boogaloo@antmail.com",
+  "sender_display": "Electric Boogaloo",
+  "sender_avatar_entity": "electric_boogaloo:electric_boogaloo",
+  "subject": "ow",
+  "body": "Yoo kilt me. It is okay. I was alredy ded.\n\nBut yoo tooked my Core. I need it for the musik. Pleez do not put it in a big shiny glove.\n\nSinseerly,\nElectric Boogaloo",
+  "trigger": {
+    "type": "advancement",
+    "value": "electric_boogaloo:kill_electric_boogaloo",
+    "delay_minutes": 2
+  }
+}

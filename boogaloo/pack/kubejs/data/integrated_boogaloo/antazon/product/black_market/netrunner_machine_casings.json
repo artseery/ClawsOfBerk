@@ -1,0 +1,28 @@
+{
+  "name": "computer.integrated_boogaloo.product.black_market.machine_casings.name",
+  "description": "computer.integrated_boogaloo.product.black_market.machine_casings.description",
+  "category": "black_market",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 200
+    }
+  ],
+  "thumbnail": {
+    "item": "createcybernetics:machine_casing"
+  },
+  "unlock_commands": [
+    "integrated_boogaloo:netrunner/fence"
+  ],
+  "unlock_mode": "all",
+  "hidden_until_unlocked": true,
+  "rewards": [
+    {
+      "item": "createcybernetics:machine_casing",
+      "count": 4
+    }
+  ]
+}

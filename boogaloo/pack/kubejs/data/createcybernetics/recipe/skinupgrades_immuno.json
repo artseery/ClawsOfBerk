@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "G": {
+      "item": "minecraft:green_dye"
+    },
+    "M": {
+      "item": "minecraft:milk_bucket"
+    },
+    "S": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "E": {
+      "item": "antarchy:bluestone_torch"
+    }
+  },
+  "pattern": [
+    " GPP ",
+    "GPSEP",
+    "PSMDP",
+    "PESEP",
+    " PPP "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:skinupgrades_immuno"
+  }
+}

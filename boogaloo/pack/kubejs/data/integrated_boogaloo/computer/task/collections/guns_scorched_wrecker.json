@@ -1,0 +1,228 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.guns_scorched_wrecker.title",
+  "description": "task.integrated_boogaloo.collection.guns_scorched_wrecker.description",
+  "icon": "scguns:prima_materia",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 302,
+  "position": {
+    "x": 2,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "prima_materia",
+      "type": "item",
+      "target": "scguns:prima_materia",
+      "description": "item.scguns.prima_materia",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "rat_king_and_queen",
+      "type": "item",
+      "target": "scguns:rat_king_and_queen",
+      "description": "item.scguns.rat_king_and_queen",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "locust",
+      "type": "item",
+      "target": "scguns:locust",
+      "description": "item.scguns.locust",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "sterilizer",
+      "type": "item",
+      "target": "scguns:sterilizer",
+      "description": "item.scguns.sterilizer",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "newborn_cyst",
+      "type": "item",
+      "target": "scguns:newborn_cyst",
+      "description": "item.scguns.newborn_cyst",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "earths_corpse",
+      "type": "item",
+      "target": "scguns:earths_corpse",
+      "description": "item.scguns.earths_corpse",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "flayed_god",
+      "type": "item",
+      "target": "scguns:flayed_god",
+      "description": "item.scguns.flayed_god",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "nervepinch",
+      "type": "item",
+      "target": "scguns:nervepinch",
+      "description": "item.scguns.nervepinch",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "terra_incognita",
+      "type": "item",
+      "target": "scguns:terra_incognita",
+      "description": "item.scguns.terra_incognita",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "astella",
+      "type": "item",
+      "target": "scguns:astella",
+      "description": "item.scguns.astella",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mokova",
+      "type": "item",
+      "target": "scguns:mokova",
+      "description": "item.scguns.mokova",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mak_mkii",
+      "type": "item",
+      "target": "scguns:mak_mkii",
+      "description": "item.scguns.mak_mkii",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "railworker",
+      "type": "item",
+      "target": "scguns:railworker",
+      "description": "item.scguns.railworker",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "whizzbanger",
+      "type": "item",
+      "target": "scguns:whizzbanger",
+      "description": "item.scguns.whizzbanger",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "turnpike",
+      "type": "item",
+      "target": "scguns:turnpike",
+      "description": "item.scguns.turnpike",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "killer_23",
+      "type": "item",
+      "target": "scguns:killer_23",
+      "description": "item.scguns.killer_23",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "homemaker",
+      "type": "item",
+      "target": "scguns:homemaker",
+      "description": "item.scguns.homemaker",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "kalaskah",
+      "type": "item",
+      "target": "scguns:kalaskah",
+      "description": "item.scguns.kalaskah",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "basker",
+      "type": "item",
+      "target": "scguns:basker",
+      "description": "item.scguns.basker",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "tl_runner",
+      "type": "item",
+      "target": "scguns:tl_runner",
+      "description": "item.scguns.tl_runner",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "stigg",
+      "type": "item",
+      "target": "scguns:stigg",
+      "description": "item.scguns.stigg",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 4000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

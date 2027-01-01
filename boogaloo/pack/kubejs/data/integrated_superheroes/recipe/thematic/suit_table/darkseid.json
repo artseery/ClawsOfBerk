@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:darkseid"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "pastel:bedrock_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "oritech:machine_core_7"
+    },
+    {
+      "item": "alexscaves:fissile_core"
+    },
+    {
+      "item": "alexscaves:primal_magma"
+    },
+    {
+      "item": "antarchy:king_scale"
+    },
+    {
+      "item": "pastel:bedrock_dust"
+    },
+    {
+      "item": "pastel:bedrock_dust"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    },
+    {
+      "item": "marvel:uru_block"
+    }
+  ],
+  "results": {
+    "id": "thematic:darkseid"
+  }
+}

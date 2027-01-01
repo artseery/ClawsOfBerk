@@ -1,0 +1,64 @@
+{
+    "forEntity": "gigeresque:spitter",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 5.0
+    },
+    "variantNbtStrip": [
+        "listener",
+        "growth",
+        "wakingup",
+        "isHissing",
+        "isExecuting",
+        "isHeadBite",
+        "is_birthed",
+        "carry_damage",
+        "crawling",
+        "searching",
+        "isStasis",
+        "statisTicks"
+    ],
+    "traits": [
+        {
+            "type": "traitXenomorph",
+            "acidDiameter": 0,
+            "bloodType": "none"
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "traitDamageTypeImmunity",
+            "damageTypes": [
+                "gigeresque:acid"
+            ]
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "gigeresque:acid"
+            ]
+        },
+        {
+            "type": "abilityGigeresqueAcidSpit",
+            "slot": 1,
+            "cooldown": 30
+        },
+        {
+            "type": "abilityGigeresqueAcidSpray",
+            "slot": 2,
+            "cooldown": 160,
+            "intervalTicks": 4,
+            "maxDuration": 60,
+            "spreadDegrees": 15.0
+        },
+        {
+            "type": "abilityGigeresqueStrike",
+            "slot": 3,
+            "cooldown": 20,
+            "reach": 3.0,
+            "anim": "select"
+        }
+    ]
+}

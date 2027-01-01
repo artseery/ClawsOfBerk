@@ -1,0 +1,44 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_dragon_rider.title",
+  "description": "task.integrated_boogaloo.dragon_academy_dragon_rider.description",
+  "showcase": [
+    "@item:bookofdragons:rattlestaff"
+  ],
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 411,
+  "position": {
+    "x": 1,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/dragon_training"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bookofdragons:dragon_rider",
+      "description": "task.integrated_boogaloo.dragon_academy_dragon_rider.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    },
+    {
+      "type": "item",
+      "item": "bda:hooligan_bolas",
+      "count": 8
+    }
+  ],
+  "line_axis": "horizontal",
+  "icon": "bookofdragons:rattlestaff",
+  "archive_entries": [
+    "integrated_boogaloo:bda_dragon_training"
+  ]
+}

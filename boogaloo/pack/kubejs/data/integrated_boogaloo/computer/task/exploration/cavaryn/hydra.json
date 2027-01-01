@@ -1,0 +1,82 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_hydra.title",
+  "description": "task.integrated_boogaloo.cavaryn_hydra.description",
+  "showcase": [
+    "@entity:iceandfire:hydra"
+  ],
+  "icon": "iceandfire:hydra_fang",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 26,
+  "position": {
+    "x": 1,
+    "y": 6
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:exploration/cavaryn/awakened"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "stat",
+      "target": "iceandfire:hydra",
+      "stat_type": "entity_killed",
+      "description": "task.integrated_boogaloo.cavaryn_hydra.goal",
+      "count": 1
+    },
+    {
+      "id": "fang",
+      "type": "item",
+      "target": "iceandfire:hydra_fang",
+      "description": "task.integrated_boogaloo.cavaryn_hydra.fang",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:iaf_hydra"
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 150
+            }
+          ]
+        },
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "line_axis": "vertical"
+}

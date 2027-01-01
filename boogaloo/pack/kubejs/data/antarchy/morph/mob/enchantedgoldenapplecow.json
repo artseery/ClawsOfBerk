@@ -1,0 +1,26 @@
+{
+    "forEntity": "antarchy:enchanted_golden_apple_cow",
+    "traits": [
+        {
+            "type": "abilityConvertItem",
+            "conversions": [
+                {
+                    "input": "minecraft:bucket",
+                    "outputs": [
+                        "minecraft:milk_bucket"
+                    ],
+                    "hunger": 2
+                },
+                {
+                    "outputs": [
+                        "minecraft:golden_apple"
+                    ],
+                    "hunger": 14
+                }
+            ],
+            "cooldown": 4800,
+            "soundEventId": "minecraft:entity.cow.milk",
+            "slot": 1
+        }
+    ]
+}

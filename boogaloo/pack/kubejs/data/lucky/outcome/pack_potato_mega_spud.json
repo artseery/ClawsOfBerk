@@ -1,0 +1,43 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "chance": 0.25,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"You dug up the wrong potato\", \"color\": \"red\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"MEGA SPUD\", \"color\": \"dark_green\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:sound",
+      "sound_event": {
+        "sound_id": "reimaginingpotatoes:entity.megaspud.challenge"
+      },
+      "volume": 4.0,
+      "pitch": 0.8
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "reimaginingpotatoes:mega_spud",
+      "initialize_mobs": true,
+      "pos": [
+        "{blockPosX}",
+        "{blockPosY}+1",
+        "{blockPosZ}+8"
+      ],
+      "delay": 40
+    },
+    {
+      "type": "lucky:command",
+      "command": "/tag @e[type=reimaginingpotatoes:mega_spud,sort=nearest,limit=1,distance=..32] add boogaloo_core_lucky_spud",
+      "delay": 41
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lucky:group",
+  "luck": -2,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/kill {playerName}"
+    },
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "DIE!!",
+        "bold": true
+      },
+      "overlay": true
+    }
+  ],
+  "chance": 1.4
+}

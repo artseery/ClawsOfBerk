@@ -1,0 +1,48 @@
+{
+    "forEntity": "alexscaves:atlatitan",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 1.0,
+        "minecraft:player.entity_interaction_range": 10.0,
+        "minecraft:player.block_interaction_range": 10.0
+    },
+    "traits": [
+        {
+            "type": "traitStepHeight",
+            "amount": 2.0
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 5.0,
+            "damage": 42.0,
+            "knockback": 1.8,
+            "cooldown": 80,
+            "soundEventId": "alexscaves:atlatitan_kick",
+            "slot": 1
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 7.0,
+            "damage": 38.0,
+            "arcDegrees": 200.0,
+            "cooldown": 60,
+            "soundEventId": "alexscaves:atlatitan_tail",
+            "slot": 2
+        },
+        {
+            "type": "abilityJumpSlam",
+            "jumpVelocityUp": 0.7,
+            "jumpVelocityForward": 0.0,
+            "slamRadius": 7.0,
+            "slamDamage": 50.0,
+            "slamKnockback": 1.6,
+            "landSoundEventId": "alexscaves:atlatitan_stomp",
+            "cooldown": 240,
+            "slot": 3
+        }
+    ]
+}

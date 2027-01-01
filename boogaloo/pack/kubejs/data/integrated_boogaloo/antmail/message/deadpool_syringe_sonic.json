@@ -1,0 +1,17 @@
+{
+  "sender": "deadpool@antmail.com",
+  "sender_display": "Deadpool",
+  "sender_avatar_item": "marvel:deadpool_helmet",
+  "subject": "Two Dinahs",
+  "body": "Black Canary trivia nobody asked for. There are TWO of her and they're both called Dinah, mom and daughter, and for decades only the daughter could do the scream. Then Arrow got involved and I stopped keeping track and started day drinking.\n\nCongrats on the voice. Please keep it away from karaoke night, I'm doing Careless Whisper and don't want it ruined",
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:deadpool/syringe_sonic",
+    "delay_minutes": 2
+  },
+  "conditions": {
+    "mail_read": [
+      "integrated_boogaloo:deadpool_intro"
+    ]
+  }
+}

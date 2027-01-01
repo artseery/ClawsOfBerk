@@ -1,0 +1,453 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.eggs_thoraxis.title",
+  "description": "task.integrated_boogaloo.collection.eggs_thoraxis.description",
+  "icon": "antarchy:emperor_scorpion_spawn_egg",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 405,
+  "position": {
+    "x": 5,
+    "y": 4
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "spawn_egg_boundroid",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_boundroid",
+      "description": "item.alexscaves.spawn_egg_boundroid",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_ferrouslime",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_ferrouslime",
+      "description": "item.alexscaves.spawn_egg_ferrouslime",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_magnetron",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_magnetron",
+      "description": "item.alexscaves.spawn_egg_magnetron",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_notor",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_notor",
+      "description": "item.alexscaves.spawn_egg_notor",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_teletor",
+      "type": "item",
+      "target": "alexscaves:spawn_egg_teletor",
+      "description": "item.alexscaves.spawn_egg_teletor",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "bed_bug_spawn_egg",
+      "type": "item",
+      "target": "antarchy:bed_bug_spawn_egg",
+      "description": "item.antarchy.bed_bug_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "emperor_scorpion_spawn_egg",
+      "type": "item",
+      "target": "antarchy:emperor_scorpion_spawn_egg",
+      "description": "item.antarchy.emperor_scorpion_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "lucid_spawn_egg",
+      "type": "item",
+      "target": "antarchy:lucid_spawn_egg",
+      "description": "item.antarchy.lucid_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "manticore_spawn_egg",
+      "type": "item",
+      "target": "antarchy:manticore_spawn_egg",
+      "description": "item.antarchy.manticore_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "nightmare_spawn_egg",
+      "type": "item",
+      "target": "antarchy:nightmare_spawn_egg",
+      "description": "item.antarchy.nightmare_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "princess_spawn_egg",
+      "type": "item",
+      "target": "antarchy:princess_spawn_egg",
+      "description": "item.antarchy.princess_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "queen_spawn_egg",
+      "type": "item",
+      "target": "antarchy:queen_spawn_egg",
+      "description": "item.antarchy.queen_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "reverie_spawn_egg",
+      "type": "item",
+      "target": "antarchy:reverie_spawn_egg",
+      "description": "item.antarchy.reverie_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "scorpion_spawn_egg",
+      "type": "item",
+      "target": "antarchy:scorpion_spawn_egg",
+      "description": "item.antarchy.scorpion_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "vortex_spawn_egg",
+      "type": "item",
+      "target": "antarchy:vortex_spawn_egg",
+      "description": "item.antarchy.vortex_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "traverser_spawn_egg",
+      "type": "item",
+      "target": "celestisynth:traverser_spawn_egg",
+      "description": "item.celestisynth.traverser_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "alien_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:alien_spawn_egg",
+      "description": "item.gigeresque.alien_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "aquatic_alien_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:aquatic_alien_spawn_egg",
+      "description": "item.gigeresque.aquatic_alien_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "aquatic_chestburster_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:aquatic_chestburster_spawn_egg",
+      "description": "item.gigeresque.aquatic_chestburster_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "baphomorph_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:baphomorph_spawn_egg",
+      "description": "item.gigeresque.baphomorph_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "chestburster_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:chestburster_spawn_egg",
+      "description": "item.gigeresque.chestburster_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "draconictemplebeast_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:draconictemplebeast_spawn_egg",
+      "description": "item.gigeresque.draconictemplebeast_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "egg_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:egg_spawn_egg",
+      "description": "item.gigeresque.egg_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "facehugger_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:facehugger_spawn_egg",
+      "description": "item.gigeresque.facehugger_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hammerpede_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:hammerpede_spawn_egg",
+      "description": "item.gigeresque.hammerpede_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hell_burster_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:hell_burster_spawn_egg",
+      "description": "item.gigeresque.hell_burster_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hellmorph_runner_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:hellmorph_runner_spawn_egg",
+      "description": "item.gigeresque.hellmorph_runner_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "moonlighthorrortemplebeast_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:moonlighthorrortemplebeast_spawn_egg",
+      "description": "item.gigeresque.moonlighthorrortemplebeast_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "neoburster_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:neoburster_spawn_egg",
+      "description": "item.gigeresque.neoburster_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "neomorph_adolescent_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:neomorph_adolescent_spawn_egg",
+      "description": "item.gigeresque.neomorph_adolescent_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "neomorph_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:neomorph_spawn_egg",
+      "description": "item.gigeresque.neomorph_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "popper_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:popper_spawn_egg",
+      "description": "item.gigeresque.popper_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ravenoustemplebeast_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:ravenoustemplebeast_spawn_egg",
+      "description": "item.gigeresque.ravenoustemplebeast_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "runner_alien_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:runner_alien_spawn_egg",
+      "description": "item.gigeresque.runner_alien_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "runnerburster_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:runnerburster_spawn_egg",
+      "description": "item.gigeresque.runnerburster_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spitter_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:spitter_spawn_egg",
+      "description": "item.gigeresque.spitter_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "stalker_spawn_egg",
+      "type": "item",
+      "target": "gigeresque:stalker_spawn_egg",
+      "description": "item.gigeresque.stalker_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_beast",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_beast",
+      "description": "item.iceandfire.spawn_egg_dread_beast",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_ghoul",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_ghoul",
+      "description": "item.iceandfire.spawn_egg_dread_ghoul",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_horse",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_horse",
+      "description": "item.iceandfire.spawn_egg_dread_horse",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_knight",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_knight",
+      "description": "item.iceandfire.spawn_egg_dread_knight",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_scuttler",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_scuttler",
+      "description": "item.iceandfire.spawn_egg_dread_scuttler",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_dread_thrall",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_dread_thrall",
+      "description": "item.iceandfire.spawn_egg_dread_thrall",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_lich",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_lich",
+      "description": "item.iceandfire.spawn_egg_lich",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "spawn_egg_stymphalian_bird",
+      "type": "item",
+      "target": "iceandfire:spawn_egg_stymphalian_bird",
+      "description": "item.iceandfire.spawn_egg_stymphalian_bird",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "demon_spawn_egg",
+      "type": "item",
+      "target": "witchery:demon_spawn_egg",
+      "description": "item.witchery.demon_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "imp_spawn_egg",
+      "type": "item",
+      "target": "witchery:imp_spawn_egg",
+      "description": "item.witchery.imp_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "witchery_nightmare_spawn_egg",
+      "type": "item",
+      "target": "witchery:nightmare_spawn_egg",
+      "description": "item.witchery.nightmare_spawn_egg",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "parasitic_louse_spawn_egg",
+      "type": "item",
+      "target": "witchery:parasitic_louse_spawn_egg",
+      "description": "item.witchery.parasitic_louse_spawn_egg",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 5000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "render_mob_from_spawn_egg": false
+}

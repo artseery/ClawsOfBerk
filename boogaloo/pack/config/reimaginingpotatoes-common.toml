@@ -1,0 +1,8 @@
+["Potato Dimension Behavior"]
+	#The chance for Ancient Debris to drop in the Potato dimension (1 = 100%, 0.01 = 1%).
+	#This block frequently generates in this dimension, which may cause imbalance.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	ancientDebrisDropChance = 1.0
+	#Will the bonus chest option default to 'yes' when creating a world?
+	forcedBonusChest = false

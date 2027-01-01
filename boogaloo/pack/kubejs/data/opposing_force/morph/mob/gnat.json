@@ -1,0 +1,34 @@
+{
+  "forEntity": "opposing_force:gnat",
+  "tickMode": "client_strict",
+  "traits": [
+    {
+      "type": "traitHostile"
+    },
+    {
+      "type": "traitFallNegate"
+    },
+    {
+      "type": "abilityFlightFlap",
+      "slowdownInWater": true
+    },
+    {
+      "type": "abilityFlight",
+      "slowdownInWater": true,
+      "upgradeFor": "abilityFlightFlap"
+    },
+    {
+      "type": "abilityDash",
+      "speed": 1.2,
+      "durationTicks": 6,
+      "damage": 20.0,
+      "knockback": 0.3,
+      "radius": 1.0,
+      "cooldown": 50,
+      "soundEventId": "opposing_force:gnat_buzzing",
+      "slot": 1,
+      "nativeAnimationState": 1,
+      "nativeAnimationTicks": 20
+    }
+  ]
+}

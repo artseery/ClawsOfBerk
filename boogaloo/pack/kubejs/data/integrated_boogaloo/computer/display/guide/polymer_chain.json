@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "title": "literal:Oil to polymer",
+  "width": 250,
+  "height": 187,
+  "elements": [
+    {
+      "id": "refinery",
+      "type": "scene",
+      "x": 2,
+      "y": 2,
+      "width": 110,
+      "height": 132,
+      "yaw": 225,
+      "pitch": 22,
+      "scale": 0.85,
+      "blocks": [
+        {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "state": "oritech:refinery_block[facing=north]",
+          "id": "machine",
+          "highlight": true,
+          "groups": [
+            "machine"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            1,
+            0
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core0",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core1",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            1,
+            0
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core2",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            0,
+            1
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core3",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            1,
+            1
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core4",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            0,
+            1
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core5",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            1,
+            1
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core6",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            0,
+            2
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core7",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            -1,
+            1,
+            2
+          ],
+          "state": "oritech:machine_core_1",
+          "id": "core8",
+          "groups": [
+            "cores"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            2,
+            0
+          ],
+          "state": "oritech:refinery_module_block[facing=north]",
+          "id": "module1",
+          "groups": [
+            "modules"
+          ],
+          "highlight": true
+        },
+        {
+          "pos": [
+            0,
+            4,
+            0
+          ],
+          "state": "oritech:refinery_module_block[facing=north]",
+          "id": "module2",
+          "groups": [
+            "modules"
+          ],
+          "highlight": true
+        }
+      ],
+      "material_rules": [
+        {
+          "state": "oritech:machine_core_1",
+          "label": "literal:Machine core (any tier)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "machine",
+          "title": "literal:Refinery",
+          "text": "literal:Place the Refinery and its cores.",
+          "groups": [
+            "machine",
+            "cores"
+          ]
+        },
+        {
+          "id": "assemble",
+          "title": "literal:Assemble",
+          "text": "literal:Right-click to assemble.",
+          "states": {
+            "core0": "oritech:machine_core_1[core_used=true]",
+            "core1": "oritech:machine_core_1[core_used=true]",
+            "core2": "oritech:machine_core_1[core_used=true]",
+            "core3": "oritech:machine_core_1[core_used=true]",
+            "core4": "oritech:machine_core_1[core_used=true]",
+            "core5": "oritech:machine_core_1[core_used=true]",
+            "core6": "oritech:machine_core_1[core_used=true]",
+            "core7": "oritech:machine_core_1[core_used=true]",
+            "core8": "oritech:machine_core_1[core_used=true]",
+            "machine": "oritech:refinery_block[facing=north,machine_assembled=true]"
+          }
+        },
+        {
+          "id": "modules",
+          "title": "literal:Modules",
+          "text": "literal:Each module on top adds another output.",
+          "groups": [
+            "modules"
+          ],
+          "states": {
+            "core0": "oritech:machine_core_1[core_used=true]",
+            "core1": "oritech:machine_core_1[core_used=true]",
+            "core2": "oritech:machine_core_1[core_used=true]",
+            "core3": "oritech:machine_core_1[core_used=true]",
+            "core4": "oritech:machine_core_1[core_used=true]",
+            "core5": "oritech:machine_core_1[core_used=true]",
+            "core6": "oritech:machine_core_1[core_used=true]",
+            "core7": "oritech:machine_core_1[core_used=true]",
+            "core8": "oritech:machine_core_1[core_used=true]",
+            "machine": "oritech:refinery_block[facing=north,machine_assembled=true]"
+          }
+        }
+      ],
+      "hero": true,
+      "ratio": 0.95
+    },
+    {
+      "type": "text",
+      "x": 6,
+      "y": 4,
+      "width": 238,
+      "text": "literal:Look for oil fountains in deserts."
+    },
+    {
+      "type": "group",
+      "x": 6,
+      "y": 15,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "oritech:still_oil_bucket",
+          "role": "input",
+          "tooltip": "literal:Crude oil"
+        },
+        {
+          "type": "arrow",
+          "x": 22,
+          "y": 9,
+          "x2": 36,
+          "y2": 9
+        },
+        {
+          "type": "item",
+          "x": 40,
+          "y": 0,
+          "item": "oritech:refinery_block",
+          "archive": "integrated_boogaloo:tech_polymer",
+          "tooltip": "literal:Refinery"
+        },
+        {
+          "type": "arrow",
+          "x": 60,
+          "y": 9,
+          "x2": 74,
+          "y2": 9
+        },
+        {
+          "type": "slot",
+          "x": 78,
+          "y": 0,
+          "item": "oritech:still_heavy_oil_bucket",
+          "role": "output",
+          "tooltip": "literal:Heavy oil, 500 mB"
+        },
+        {
+          "type": "slot",
+          "x": 98,
+          "y": 0,
+          "item": "oritech:still_naphtha_bucket",
+          "role": "output",
+          "tooltip": "literal:Naphtha, 250 mB"
+        },
+        {
+          "type": "fluid",
+          "x": 78,
+          "y": 20,
+          "width": 18,
+          "height": 18,
+          "fluid": "oritech:still_sulfuric_acid",
+          "name": "literal:Acid",
+          "amount": 250,
+          "capacity": 1000
+        }
+      ]
+    },
+    {
+      "type": "rect",
+      "x": 2,
+      "y": 57,
+      "width": 246,
+      "height": 1,
+      "color": "line"
+    },
+    {
+      "type": "text",
+      "x": 4,
+      "y": 61,
+      "width": 244,
+      "text": "literal:Step 2: Naphtha and sand in a Centrifuge with a fluid addon."
+    },
+    {
+      "type": "group",
+      "x": 6,
+      "y": 85,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "oritech:still_naphtha_bucket",
+          "role": "input",
+          "tooltip": "literal:Naphtha, 100 mB"
+        },
+        {
+          "type": "slot",
+          "x": 20,
+          "y": 0,
+          "tag": "minecraft:sand",
+          "role": "input"
+        },
+        {
+          "type": "arrow",
+          "x": 42,
+          "y": 9,
+          "x2": 56,
+          "y2": 9
+        },
+        {
+          "type": "item",
+          "x": 60,
+          "y": 0,
+          "item": "oritech:centrifuge_block",
+          "archive": "integrated_boogaloo:tech_assembler",
+          "tooltip": "literal:Centrifuge"
+        },
+        {
+          "type": "arrow",
+          "x": 80,
+          "y": 9,
+          "x2": 94,
+          "y2": 9
+        },
+        {
+          "type": "slot",
+          "x": 98,
+          "y": 0,
+          "item": "oritech:polymer_resin",
+          "role": "output",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 4,
+      "y": 111,
+      "width": 244,
+      "text": "literal:Step 3: Two resin and sulfur dust make Polymer Plates."
+    },
+    {
+      "type": "group",
+      "x": 6,
+      "y": 135,
+      "elements": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "item": "oritech:polymer_resin",
+          "role": "input",
+          "count": 2
+        },
+        {
+          "type": "slot",
+          "x": 20,
+          "y": 0,
+          "item": "alexscaves:sulfur_dust",
+          "role": "input"
+        },
+        {
+          "type": "arrow",
+          "x": 42,
+          "y": 9,
+          "x2": 56,
+          "y2": 9
+        },
+        {
+          "type": "item",
+          "x": 60,
+          "y": 0,
+          "item": "minecraft:crafting_table",
+          "tooltip": "literal:Crafting"
+        },
+        {
+          "type": "arrow",
+          "x": 80,
+          "y": 9,
+          "x2": 94,
+          "y2": 9
+        },
+        {
+          "type": "slot",
+          "x": 98,
+          "y": 0,
+          "item": "alexscaves:polymer_plate",
+          "role": "output",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 4,
+      "y": 161,
+      "width": 244,
+      "text": "literal:Or skip the resin: a radon bottle, sulfur and Naphtha.",
+      "color": "muted"
+    }
+  ],
+  "reflow": true,
+  "auto_height": true,
+  "hide_title": true
+}

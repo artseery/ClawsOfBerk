@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "key": {
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "I": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "C": {
+      "tag": "createcybernetics:data_shards"
+    },
+    "R": {
+      "item": "marvel:villager_blood_sample"
+    }
+  },
+  "pattern": [
+    "ISCSI",
+    " TST ",
+    "RTGTR",
+    " TST ",
+    "  TT "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:data_shard_biochip"
+  }
+}

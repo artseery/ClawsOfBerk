@@ -1,0 +1,35 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_sonic.title",
+  "description": "task.integrated_boogaloo.super_serums_sonic.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_sonic_dinah_lance"
+  ],
+  "icon": "integrated_superheroes:syringe_sonic_dinah_lance",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 85,
+  "position": {
+    "x": 7,
+    "y": 4
+  },
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_sonic"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_sonic",
+      "description": "task.integrated_boogaloo.super_serums_sonic.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "forEntity": "alexscaves:relicheirus",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 80.0,
+        "minecraft:generic.knockback_resistance": 0.8,
+        "minecraft:player.entity_interaction_range": 6.0,
+        "minecraft:player.block_interaction_range": 6.0
+    },
+    "traits": [
+        {
+            "type": "traitStepHeight",
+            "amount": 1.5
+        },
+        {
+            "type": "abilityMeleeSweep",
+            "range": 5.0,
+            "damage": 50.0,
+            "arcDegrees": 140.0,
+            "cooldown": 50,
+            "soundEventId": "alexscaves:relicheirus_scratch",
+            "slot": 1
+        },
+        {
+            "type": "abilityAreaDamage",
+            "radius": 4.0,
+            "damage": 42.0,
+            "knockback": 1.4,
+            "cooldown": 160,
+            "soundEventId": "alexscaves:relicheirus_topple",
+            "slot": 2
+        }
+    ]
+}

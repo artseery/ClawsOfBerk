@@ -1,0 +1,22 @@
+{
+  "command": "trace",
+  "hidden": true,
+  "requires": {
+    "commands": [
+      "integrated_boogaloo:ultron/scan"
+    ]
+  },
+  "action": "boogaloo_core:ultron_trace",
+  "once": true,
+  "typing": true,
+  "typing_speed": 40,
+  "output": [
+    {
+      "text": "guide.integrated_boogaloo.terminal.ultron_trace.1",
+      "style": "system"
+    }
+  ],
+  "programs": [
+    "integrated_boogaloo:ultron_trace"
+  ]
+}

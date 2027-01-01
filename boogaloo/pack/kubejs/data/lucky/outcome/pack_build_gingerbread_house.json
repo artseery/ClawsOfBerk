@@ -1,0 +1,128 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:message",
+      "message": {
+        "text": "A gingerbread house! Who lives here?",
+        "color": "light_purple",
+        "bold": true
+      },
+      "overlay": true
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:structure",
+              "structure": "alexscaves:gingerbread_house_2",
+              "pos": [
+                "{blockPosX}-3",
+                "{blockPosY}-1",
+                "{blockPosZ}-3"
+              ]
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+3 {blockPosY}+4 {blockPosZ}+3 minecraft:air replace minecraft:structure_block",
+              "delay": 5
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+3 {blockPosY}+4 {blockPosZ}+3 minecraft:air replace minecraft:jigsaw",
+              "delay": 5
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+3 {blockPosY}+4 {blockPosZ}+3 minecraft:air replace minecraft:structure_block",
+              "delay": 65
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+3 {blockPosY}+4 {blockPosZ}+3 minecraft:air replace minecraft:jigsaw",
+              "delay": 65
+            },
+            {
+              "type": "lucky:command",
+              "command": "/data merge block {blockPosX}-2 {blockPosY} {blockPosZ}+1 {LootTable:\"alexscaves:chests/gingerbread_town\"}",
+              "delay": 2
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "type": "lucky:group",
+          "outcomes": [
+            {
+              "type": "lucky:structure",
+              "structure": "alexscaves:gingerbread_house_7",
+              "pos": [
+                "{blockPosX}-3",
+                "{blockPosY}-1",
+                "{blockPosZ}-3"
+              ]
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+2 {blockPosY}+4 {blockPosZ}+2 minecraft:air replace minecraft:structure_block",
+              "delay": 5
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+2 {blockPosY}+4 {blockPosZ}+2 minecraft:air replace minecraft:jigsaw",
+              "delay": 5
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+2 {blockPosY}+4 {blockPosZ}+2 minecraft:air replace minecraft:structure_block",
+              "delay": 65
+            },
+            {
+              "type": "lucky:command",
+              "command": "/fill {blockPosX}-3 {blockPosY}-1 {blockPosZ}-3 {blockPosX}+2 {blockPosY}+4 {blockPosZ}+2 minecraft:air replace minecraft:jigsaw",
+              "delay": 65
+            },
+            {
+              "type": "lucky:command",
+              "command": "/data merge block {blockPosX}-3 {blockPosY} {blockPosZ} {LootTable:\"alexscaves:chests/gingerbread_town\"}",
+              "delay": 2
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "type": "lucky:entity",
+      "entity_type": "alexscaves:gingerbread_man",
+      "reinit": true,
+      "count": 4,
+      "pos": {
+        "type": "lucky:heightmap",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "center": {
+          "type": "lucky:random_in_shape",
+          "center": [
+            "{blockPosX}",
+            "{blockPosY}",
+            "{blockPosZ}"
+          ],
+          "shape": {
+            "type": "lucky:sphere",
+            "size": [
+              6,
+              1,
+              6
+            ]
+          }
+        }
+      },
+      "delay": 30
+    }
+  ]
+}

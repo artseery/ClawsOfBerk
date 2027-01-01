@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.elythia_arkrose_strand.title",
+  "description": "task.integrated_boogaloo.elythia_arkrose_strand.description",
+  "showcase": [
+    "@item:antarchy:arkrose"
+  ],
+  "icon": "antarchy:arkrose",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:elythia",
+  "sort_order": 38,
+  "position": {
+    "x": 6,
+    "y": 3
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "biome_visited",
+      "target": "antarchy:arkrose_strand",
+      "description": "task.integrated_boogaloo.elythia_arkrose_strand.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 20
+    }
+  ]
+}

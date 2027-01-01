@@ -1,0 +1,52 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "minecraft:calibrated_sculk_sensor"
+    },
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "W": {
+      "item": "oritech:magnetic_coil"
+    },
+    "D": {
+      "item": "antarchy:bluestone_repeater"
+    },
+    "S": {
+      "item": "oritech:processing_unit"
+    },
+    "E": {
+      "item": "antarchy:bluestone_torch"
+    },
+    "a": {
+      "item": "oritech:super_ai_chip"
+    }
+  },
+  "pattern": [
+    "R    ",
+    "PPPPP",
+    "PWDEP",
+    "PaSSP",
+    "PPPPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:brainupgrades_cyberdeck"
+  }
+}

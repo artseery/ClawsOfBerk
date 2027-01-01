@@ -1,0 +1,12 @@
+{
+  "sender": "gobber@antmail.com",
+  "sender_display": "Gobber",
+  "sender_avatar_item": "bda:war_hammer",
+  "subject": "Thick as thieves",
+  "body": "Your dragon's properly bonded to ye now. That's not taming, that's friendship, and ye can't buy it or rush it. Keep feeding it, keep flying it, and it'll follow ye into a burning hall. Mine did. Twice. The second time was my fault.\n\nGobber",
+  "trigger": {
+    "delay_minutes": 3,
+    "type": "advancement",
+    "value": "bookofdragons:true_bond"
+  }
+}

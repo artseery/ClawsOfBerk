@@ -1,0 +1,57 @@
+{
+  "name": "Fibers",
+  "category": "thematic:getting_started",
+  "icon": "thematic:dyeable_fiber",
+  "sort": 3,
+  "pages": [
+    "Fiber is required for various characters in Thematic.",
+    {
+      "type": "spotlight",
+      "item": "thematic:dyeable_fiber,thematic:white_fiber,thematic:light_gray_fiber,thematic:gray_fiber,thematic:black_fiber,thematic:brown_fiber,thematic:red_fiber,thematic:orange_fiber,thematic:yellow_fiber,thematic:lime_fiber,thematic:green_fiber,thematic:cyan_fiber,thematic:light_blue_fiber,thematic:blue_fiber,thematic:purple_fiber,thematic:magenta_fiber,thematic:pink_fiber",
+      "link_recipe": true,
+      "text": "Fiber Clusters can be found scattered around underground in the Overworld, where Dyeable Fiber can be collected. They look similar to Amethyst Geodes in shape."
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:white_fiber",
+      "recipe2": "thematic:light_gray_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:gray_fiber",
+      "recipe2": "thematic:black_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:brown_fiber",
+      "recipe2": "thematic:red_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:orange_fiber",
+      "recipe2": "thematic:yellow_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:lime_fiber",
+      "recipe2": "thematic:green_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:cyan_fiber",
+      "recipe2": "thematic:light_blue_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:blue_fiber",
+      "recipe2": "thematic:purple_fiber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:magenta_fiber",
+      "recipe2": "thematic:pink_fiber"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

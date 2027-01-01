@@ -1,0 +1,21 @@
+{
+  "green_tint": false,
+  "type": "entity",
+  "category": "general",
+  "folder": "antarchy:antlas",
+  "sort_order": 1,
+  "title": "guide.integrated_boogaloo.entry.potato_ant.title",
+  "subtitle": "guide.integrated_boogaloo.entry.potato_ant.subtitle",
+  "description": [
+    "guide.integrated_boogaloo.entry.potato_ant.body_1",
+    "guide.integrated_boogaloo.entry.potato_ant.body_2"
+  ],
+  "entity": "boogaloo_core:potato_ant",
+  "cover_entity": "boogaloo_core:potato_ant",
+  "rotation": 45,
+  "lookup": [
+    "boogaloo_core:potato_ant_nest",
+    "boogaloo_core:potato_ant_spawn_egg"
+  ],
+  "unlocked_by_default": true
+}

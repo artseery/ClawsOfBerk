@@ -1,0 +1,13 @@
+{
+  "condition": {
+    "type": "databank:always_true"
+  },
+  "type": {
+    "type": "databank:block",
+    "drop_original_loot_condition": {
+      "type": "databank:always_true"
+    },
+    "hidden_as": "minecraft:stripped_oak_wood",
+    "original": "pastel:stripped_white_wood"
+  }
+}

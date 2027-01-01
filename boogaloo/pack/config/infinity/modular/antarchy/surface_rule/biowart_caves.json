@@ -1,0 +1,64 @@
+{
+	"biomes": [
+		"antarchy:biowart_caves"
+	],
+	"rule": {
+		"type": "minecraft:sequence",
+		"sequence": [
+			{
+				"type": "minecraft:sequence",
+				"sequence": [
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": false
+						},
+						"then_run": {
+							"type": "minecraft:block",
+							"result_state": {
+								"Name": "antarchy:biomite_turf"
+							}
+						},
+						"type": "minecraft:condition"
+					},
+					{
+						"type": "minecraft:block",
+						"result_state": {
+							"Name": "antarchy:biomite"
+						}
+					}
+				]
+			},
+			{
+				"type": "minecraft:sequence",
+				"sequence": [
+					{
+						"if_true": {
+							"type": "minecraft:stone_depth",
+							"secondary_depth_range": 0,
+							"offset": 0,
+							"surface_type": "floor",
+							"add_surface_depth": false
+						},
+						"then_run": {
+							"type": "minecraft:block",
+							"result_state": {
+								"Name": "antarchy:biomite_turf"
+							}
+						},
+						"type": "minecraft:condition"
+					},
+					{
+						"type": "minecraft:block",
+						"result_state": {
+							"Name": "antarchy:biomite"
+						}
+					}
+				]
+			}
+		]
+	}
+}

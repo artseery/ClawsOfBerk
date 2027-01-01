@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_onyx.title",
+  "description": "task.integrated_boogaloo.pastel_onyx.description",
+  "icon": "pastel:onyx_shard",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 9,
+  "position": {
+    "x": 7,
+    "y": 0
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/fusion_shrine"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:create_onyx_shard",
+      "description": "task.integrated_boogaloo.pastel_onyx.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 30
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_onyx"
+    }
+  ],
+  "line_axis": "horizontal",
+  "showcase": []
+}

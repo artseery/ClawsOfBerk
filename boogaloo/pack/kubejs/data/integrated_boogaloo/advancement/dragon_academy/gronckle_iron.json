@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "bookofdragons:gronckle_iron"
+          }
+        ]
+      }
+    }
+  }
+}

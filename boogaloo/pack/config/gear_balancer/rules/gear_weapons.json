@@ -1,0 +1,923 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "marvel_mjolnir",
+      "select": {
+        "items": [
+          "marvel:mjolnir"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "op": "add",
+          "value": 1.5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "marvel_stormbreaker",
+      "select": {
+        "items": [
+          "marvel:stormbreaker"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.5
+        },
+        {
+          "attribute": "apothic_attributes:prot_pierce",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 15
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_guardian_sword",
+      "select": {
+        "items": [
+          "antarchy:royal_guardian_sword"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "antarchy_royal_assailant_battleaxe",
+      "select": {
+        "items": [
+          "antarchy:royal_assailant_battleaxe"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_shred",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_big_bertha",
+      "select": {
+        "items": [
+          "antarchy:big_bertha"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "antarchy_big_betsy",
+      "select": {
+        "items": [
+          "antarchy:big_betsy"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "antarchy_big_antonia",
+      "select": {
+        "items": [
+          "antarchy:big_antonia"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.15
+        },
+        {
+          "attribute": "apothic_attributes:crit_damage",
+          "op": "add",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_gods_blade",
+      "select": {
+        "items": [
+          "antarchy:blood_gods_blade"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.06
+        },
+        {
+          "attribute": "apothic_attributes:overheal",
+          "op": "add",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "antarchy_blood_crystal_katana",
+      "select": {
+        "items": [
+          "antarchy:blood_crystal_katana"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "op": "add",
+          "value": 0.03
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "antarchy_nightmare_sword",
+      "select": {
+        "items": [
+          "antarchy:nightmare_sword"
+        ]
+      },
+      "change": {
+        "attribute": "antarchy:double_damage_chance",
+        "op": "add",
+        "value": 0.1
+      }
+    },
+    {
+      "id": "antarchy_ultimate_axe",
+      "select": {
+        "items": [
+          "antarchy:ultimate_axe"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_pierce",
+        "op": "add",
+        "value": 10
+      }
+    },
+    {
+      "id": "antarchy_ultimate_sword",
+      "select": {
+        "items": [
+          "antarchy:ultimate_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_chance",
+        "op": "add",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "antarchy_battle_axe",
+      "select": {
+        "items": [
+          "antarchy:battle_axe"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_damage",
+        "op": "add",
+        "value": 0.3
+      }
+    },
+    {
+      "id": "antarchy_attitude_adjuster",
+      "select": {
+        "items": [
+          "antarchy:attitude_adjuster"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_knockback",
+        "op": "add",
+        "value": 2
+      }
+    },
+    {
+      "id": "antarchy_krakens_grasp",
+      "select": {
+        "items": [
+          "antarchy:krakens_grasp"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:player.entity_interaction_range",
+        "op": "add",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "infinity_gauntlet_single_uru_sword",
+      "select": {
+        "items": [
+          "infinity_gauntlet:single_uru_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:prot_pierce",
+        "op": "add",
+        "value": 10
+      }
+    },
+    {
+      "id": "infinity_gauntlet_dual_uru_sword",
+      "select": {
+        "items": [
+          "infinity_gauntlet:dual_uru_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.2
+      }
+    },
+    {
+      "id": "pastel_bedrock_sword",
+      "select": {
+        "items": [
+          "pastel:bedrock_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.15
+      }
+    },
+    {
+      "id": "pastel_bedrock_axe",
+      "select": {
+        "items": [
+          "pastel:bedrock_axe"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 10
+        },
+        {
+          "attribute": "apothic_attributes:mining_speed",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_dragonsteel_fire_sword",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_fire_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:fire_damage",
+        "op": "add",
+        "value": 20
+      }
+    },
+    {
+      "id": "iceandfire_dragonsteel_ice_sword",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_ice_sword"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 20
+      }
+    },
+    {
+      "id": "iceandfire_dragonsteel_lightning_sword",
+      "select": {
+        "items": [
+          "iceandfire:dragonsteel_lightning_sword"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "op": "multiply_base",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "iceandfire_silver_sword",
+      "select": {
+        "items": [
+          "iceandfire:silver_sword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 12
+      }
+    },
+    {
+      "id": "iceandfire_silver_axe",
+      "select": {
+        "items": [
+          "iceandfire:silver_axe"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 13
+      }
+    },
+    {
+      "id": "iceandfire_amphithere_macuahuitl",
+      "select": {
+        "items": [
+          "iceandfire:amphithere_macuahuitl"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 16
+      }
+    },
+    {
+      "id": "iceandfire_hippogryph_sword",
+      "select": {
+        "items": [
+          "iceandfire:hippogryph_sword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 17
+      }
+    },
+    {
+      "id": "iceandfire_stymphalian_bird_dagger",
+      "select": {
+        "items": [
+          "iceandfire:stymphalian_bird_dagger"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 9
+      }
+    },
+    {
+      "id": "iceandfire_dragonbone_sword",
+      "select": {
+        "items": [
+          "iceandfire:dragonbone_sword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 19
+      }
+    },
+    {
+      "id": "iceandfire_dragonbone_axe",
+      "select": {
+        "items": [
+          "iceandfire:dragonbone_axe"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 20
+      }
+    },
+    {
+      "id": "iceandfire_dragonbone_sword_fire",
+      "select": {
+        "items": [
+          "iceandfire:dragonbone_sword_fire"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 20
+      }
+    },
+    {
+      "id": "iceandfire_dragonbone_sword_ice",
+      "select": {
+        "items": [
+          "iceandfire:dragonbone_sword_ice"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 20
+      }
+    },
+    {
+      "id": "iceandfire_dragonbone_sword_lightning",
+      "select": {
+        "items": [
+          "iceandfire:dragonbone_sword_lightning"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 20
+      }
+    },
+    {
+      "id": "celestisynth_solaris",
+      "select": {
+        "items": [
+          "celestisynth:solaris"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:fire_damage",
+        "op": "add",
+        "value": 30
+      }
+    },
+    {
+      "id": "celestisynth_frostbound",
+      "select": {
+        "items": [
+          "celestisynth:frostbound"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:cold_damage",
+        "op": "add",
+        "value": 30
+      }
+    },
+    {
+      "id": "celestisynth_crescentia",
+      "select": {
+        "items": [
+          "celestisynth:crescentia"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_chance",
+        "op": "add",
+        "value": 0.1
+      }
+    },
+    {
+      "id": "celestisynth_breezebreaker",
+      "select": {
+        "items": [
+          "celestisynth:breezebreaker"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "op": "multiply_base",
+        "value": 0.1
+      }
+    },
+    {
+      "id": "celestisynth_poltergeist",
+      "select": {
+        "items": [
+          "celestisynth:poltergeist"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_shred",
+        "op": "add",
+        "value": 0.15
+      }
+    },
+    {
+      "id": "celestisynth_keres",
+      "select": {
+        "items": [
+          "celestisynth:keres"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:life_steal",
+        "op": "add",
+        "value": 0.03
+      }
+    },
+    {
+      "id": "celestisynth_aquaflora",
+      "select": {
+        "items": [
+          "celestisynth:aquaflora"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:healing_received",
+        "op": "add",
+        "value": 0.15
+      }
+    },
+    {
+      "id": "celestisynth_rainfall_serenity",
+      "select": {
+        "items": [
+          "celestisynth:rainfall_serenity"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "op": "add",
+          "value": 0.2
+        },
+        {
+          "attribute": "apothic_attributes:draw_speed",
+          "op": "add",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "marvel_katanas",
+      "select": {
+        "items": [
+          "marvel:katanas"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:crit_chance",
+        "op": "add",
+        "value": 0.08
+      }
+    },
+    {
+      "id": "dimdoors_rift_blade",
+      "select": {
+        "items": [
+          "dimdoors:rift_blade"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:player.entity_interaction_range",
+        "op": "add",
+        "value": 1.5
+      }
+    },
+    {
+      "id": "alexscaves_extinction_spear",
+      "select": {
+        "items": [
+          "alexscaves:extinction_spear"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:armor_pierce",
+        "op": "add",
+        "value": 10
+      }
+    },
+    {
+      "id": "pastel_bedrock_bow",
+      "select": {
+        "items": [
+          "pastel:bedrock_bow"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:arrow_damage",
+        "op": "add",
+        "value": 0.5
+      }
+    },
+    {
+      "id": "pastel_bedrock_crossbow",
+      "select": {
+        "items": [
+          "pastel:bedrock_crossbow"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:arrow_damage",
+        "op": "add",
+        "value": 0.5
+      }
+    },
+    {
+      "id": "pastel_draconic_twinsword",
+      "select": {
+        "items": [
+          "pastel:draconic_twinsword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "add",
+        "value": 126
+      }
+    },
+    {
+      "id": "pastel_dragon_talon",
+      "select": {
+        "items": [
+          "pastel:dragon_talon"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "add",
+        "value": 118
+      }
+    },
+    {
+      "id": "pastel_dreamflayer",
+      "select": {
+        "items": [
+          "pastel:dreamflayer"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 120
+      }
+    },
+    {
+      "id": "pastel_ferocious_glass_crest_bident",
+      "select": {
+        "items": [
+          "pastel:ferocious_glass_crest_bident"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 150
+      }
+    },
+    {
+      "id": "pastel_fractal_glass_crest_bident",
+      "select": {
+        "items": [
+          "pastel:fractal_glass_crest_bident"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 140
+      }
+    },
+    {
+      "id": "pastel_glass_crest_crossbow",
+      "select": {
+        "items": [
+          "pastel:glass_crest_crossbow"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:arrow_damage",
+        "op": "add",
+        "value": 2.0
+      }
+    },
+    {
+      "id": "pastel_glass_crest_ultra_greatsword",
+      "select": {
+        "items": [
+          "pastel:glass_crest_ultra_greatsword"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "op": "set_shown",
+          "value": 200
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "pastel_knotted_sword",
+      "select": {
+        "items": [
+          "pastel:knotted_sword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 24
+      }
+    },
+    {
+      "id": "pastel_malachite_bident",
+      "select": {
+        "items": [
+          "pastel:malachite_bident"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 70
+      }
+    },
+    {
+      "id": "pastel_malachite_crossbow",
+      "select": {
+        "items": [
+          "pastel:malachite_crossbow"
+        ]
+      },
+      "change": {
+        "attribute": "apothic_attributes:arrow_damage",
+        "op": "add",
+        "value": 0.5
+      }
+    },
+    {
+      "id": "pastel_malachite_ultra_greatsword",
+      "select": {
+        "items": [
+          "pastel:malachite_ultra_greatsword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 100
+      }
+    },
+    {
+      "id": "pastel_nectar_lance",
+      "select": {
+        "items": [
+          "pastel:nectar_lance"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "op": "set_shown",
+          "value": 130
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "op": "add",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "pastel_nightfalls_blade",
+      "select": {
+        "items": [
+          "pastel:nightfalls_blade"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 70
+      }
+    },
+    {
+      "id": "opposing_force_chitin_lance",
+      "select": {
+        "items": [
+          "opposing_force:chitin_lance"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 30
+      }
+    },
+    {
+      "id": "opposing_force_buzzsaw",
+      "select": {
+        "items": [
+          "opposing_force:buzzsaw"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "op": "set_shown",
+        "value": 55
+      }
+    },
+    {
+      "id": "opposing_force_laser_blade",
+      "select": {
+        "items": [
+          "opposing_force:laser_blade"
+        ]
+      },
+      "change": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "op": "set_shown",
+          "value": 105
+        },
+        {
+          "attribute": "apothic_attributes:crit_chance",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "attribute": "apothic_attributes:armor_pierce",
+          "op": "add",
+          "value": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2325 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.7,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Meteor Shower\", \"color\": \"gold\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+22",
+                "{blockZ}+1"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 10,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+5",
+                "{blockY}+23",
+                "{blockZ}+1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 10,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 46,
+      "command": "/particle minecraft:explosion ~5 ~1 ~1 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 46,
+      "command": "/particle minecraft:flame ~5 ~1 ~1 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 46,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~5 ~ ~1 1.5 1.2"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+22",
+                "{blockZ}+4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 35,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-4",
+                "{blockY}+23",
+                "{blockZ}+4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 35,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 71,
+      "command": "/particle minecraft:explosion ~-4 ~1 ~4 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 71,
+      "command": "/particle minecraft:flame ~-4 ~1 ~4 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 71,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~-4 ~ ~4 1.5 1.2"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+22",
+                "{blockZ}-6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 60,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+1",
+                "{blockY}+23",
+                "{blockZ}-6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 60,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 96,
+      "command": "/particle minecraft:explosion ~1 ~1 ~-6 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 96,
+      "command": "/particle minecraft:flame ~1 ~1 ~-6 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 96,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~1 ~ ~-6 1.5 1.2"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+22",
+                "{blockZ}-2"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 85,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}-6",
+                "{blockY}+23",
+                "{blockZ}-2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 85,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 121,
+      "command": "/particle minecraft:explosion ~-6 ~1 ~-2 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 121,
+      "command": "/particle minecraft:flame ~-6 ~1 ~-2 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 121,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~-6 ~ ~-2 1.5 1.2"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+22",
+                "{blockZ}-4"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 110,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+4",
+                "{blockY}+23",
+                "{blockZ}-4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 110,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 146,
+      "command": "/particle minecraft:explosion ~4 ~1 ~-4 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 146,
+      "command": "/particle minecraft:flame ~4 ~1 ~-4 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 146,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~4 ~ ~-4 1.5 1.2"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:titanium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "antarchy:uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "marvel:vibranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "netherexp:soul_ruby_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "oritech:raw_nickel_block"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 3,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:radrock_uranium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_azure_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "alexscaves:block_of_scarlet_neodymium"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lucky:group",
+          "weight": 2,
+          "outcomes": [
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+22",
+                "{blockZ}+6"
+              ]
+            },
+            {
+              "type": "lucky:entity",
+              "entity_type": "minecraft:falling_block",
+              "delay": 135,
+              "nbt": {
+                "BlockState": {
+                  "Name": "randomium:randomium_ore"
+                },
+                "Time": 1,
+                "DropItem": true
+              },
+              "pos": [
+                "{blockX}+2",
+                "{blockY}+23",
+                "{blockZ}+6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lucky:command",
+      "delay": 135,
+      "command": "/playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 1.5 0.5"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 171,
+      "command": "/particle minecraft:explosion ~2 ~1 ~6 0.5 0.5 0.5 0 4"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 171,
+      "command": "/particle minecraft:flame ~2 ~1 ~6 0.5 0.3 0.5 0.05 30"
+    },
+    {
+      "type": "lucky:command",
+      "delay": 171,
+      "command": "/playsound minecraft:entity.generic.explode master @a ~2 ~ ~6 1.5 1.2"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[recipes]
+	#Match recipes on several threads for recipe types with 100 or more recipes, the same as FastSuite by Shadows_of_Fire. Only vanilla recipe classes with vanilla or NeoForge ingredients run in parallel; the rest are checked one by one afterwards. Takes effect on the next /reload or world load.
+	parallelRecipeLookup = true
+	#Recipe types that are always matched on the calling thread. Add a type here if its lookups start throwing errors.
+	singleThreadedRecipeTypes = ["minecraft:smelting", "minecraft:blasting", "minecraft:smoking"]
+	#Give up on a parallel recipe lookup that takes longer than this, log an error and return no recipe.
+	# Default: 25
+	# Range: 1 ~ 300
+	recipeLookupTimeoutSeconds = 25
+
+[worldgen]
+	#Faster jigsaw structure layouts, the same as Structure Layout Optimizer by TelepathicGrunt: piece overlap checks use a box octree instead of carving voxel shapes, faster jigsaw matching and shuffling, each pool element's rotations are tried once per jigsaw, and template placement only walks the blocks inside the chunk being generated. Layouts stay the same as vanilla for the same seed.
+	jigsawLayoutOptimizer = true
+	#With jigsawLayoutOptimizer, remove duplicate entries from a template pool's shuffled list instead of skipping them one by one. A little faster for pools with high weights, but layouts no longer match vanilla for the same seed (they are still valid).
+	jigsawDeduplicatePoolElements = false

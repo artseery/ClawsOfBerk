@@ -1,0 +1,32 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_doom_doombot.title",
+  "description": "task.integrated_boogaloo.hit_list_doom_doombot.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 620,
+  "position": {
+    "x": 2,
+    "y": 6
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "doombot",
+      "type": "advancement",
+      "target": "integrated_superheroes:villains/doom_decoy",
+      "description": "task.integrated_boogaloo.hit_list_doom_doombot.doombot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 400
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/doom_embassy"
+  ],
+  "icon": "integrated_superheroes:doombot_circuitry"
+}

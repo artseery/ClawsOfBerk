@@ -1,0 +1,404 @@
+{
+  "type": "lucky:group",
+  "luck": 2,
+  "chance": 0.6,
+  "outcomes": [
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} times 5 50 15"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} subtitle {\"text\": \"A whole vehicle just popped out\", \"color\": \"white\"}"
+    },
+    {
+      "type": "lucky:command",
+      "command": "/title {playerName} title {\"text\": \"Free Ride!\", \"color\": \"aqua\", \"bold\": true}"
+    },
+    {
+      "type": "lucky:random",
+      "outcomes": [
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_black",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_blue",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_lime",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_orange",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_yellow",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.camaro_extravagant",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.luxorama_taxi",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.luxorama_police",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.luxorama_royal",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.luxorama_desertglow",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.luxorama_pink",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.escargot_mascar",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.escargot_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.escargot_mint",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.highwayman_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.highwayman_blue",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.highwayman_purple",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.stationmerc_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.stationmerc_silver",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.stationmerc_olive",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.crocodile_green",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.crocodile_police",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.crocodile_cherryred",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.vwbus_orange",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.vwbus_mintgreen",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.vwbus_butter",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.highwayman_yellowstripe",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.scout_netherite",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.cagouille_police",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.cagouille_pink",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:oamp.cagouille_skyblue",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.fordmustang69_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.fordmustang69_black",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.fordmustang69_police",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.fordmustang69_extravagant",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.fordmustang69_bluestripe",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.merc230_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.merc230_police",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.merc230_extravagant",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.merc230_silver",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.e500_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.e500_blue",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.e500_extravagant",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.scout_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.scout_gold",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.scout_olive",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.quad_red",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.quad_orange",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.quad_olive",
+          "weight": 3
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.gmcbrig_red",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.gmcbrig_blue",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.gmcbrig_cream",
+          "weight": 2
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.ft17_olive",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.ft17_tan",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.mc172_oak",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.mc172_birch",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.mc172_cherry",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.mc172_warped",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.skyhawk_red",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.skyhawk_blue",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.skyhawk_butter",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.vulcanair_cow",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.vulcanair_police",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.vulcanair_redsnail",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.trimotor_red",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.trimotor_blue",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.pzlp11_green",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.pzlp11_tan",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.bell206_red",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.bell206_police",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.bell206_festive",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.bell47g_blue",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.bell47g_olive",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.comanche_red",
+          "weight": 1
+        },
+        {
+          "type": "lucky:item",
+          "item": "mts:mtsofficialpack.comanche_blue",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

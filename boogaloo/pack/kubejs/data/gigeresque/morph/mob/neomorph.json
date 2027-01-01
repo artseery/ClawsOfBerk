@@ -1,0 +1,67 @@
+{
+    "forEntity": "gigeresque:neomorph",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0
+    },
+    "variantNbtStrip": [
+        "listener",
+        "growth",
+        "wakingup",
+        "isHissing",
+        "isExecuting",
+        "isHeadBite",
+        "is_birthed",
+        "carry_damage",
+        "crawling",
+        "searching",
+        "isStasis",
+        "statisTicks"
+    ],
+    "traits": [
+        {
+            "type": "traitXenomorph",
+            "acidDiameter": 0,
+            "bloodType": "none"
+        },
+        {
+            "type": "abilityClimb"
+        },
+        {
+            "type": "traitDamageTypeImmunity",
+            "damageTypes": [
+                "gigeresque:acid",
+                "gigeresque:spore"
+            ]
+        },
+        {
+            "type": "traitEffectImmunity",
+            "effects": [
+                "gigeresque:acid",
+                "gigeresque:neo_spore"
+            ]
+        },
+        {
+            "type": "abilityGigeresqueStrike",
+            "slot": 1,
+            "cooldown": 12,
+            "reach": 3.0,
+            "anim": "select",
+            "sneakReach": 4.0,
+            "sneakAnim": "sendRightTail"
+        },
+        {
+            "type": "abilityGigeresqueLunge",
+            "slot": 2,
+            "cooldown": 80,
+            "speed": 1.5
+        },
+        {
+            "type": "abilityGigeresqueSporeBurst",
+            "slot": 3,
+            "cooldown": 400,
+            "radius": 3.0
+        }
+    ]
+}

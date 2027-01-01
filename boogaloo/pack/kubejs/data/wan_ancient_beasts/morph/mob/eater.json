@@ -1,0 +1,29 @@
+{
+    "forEntity": "wan_ancient_beasts:eater",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 50.0,
+        "minecraft:generic.attack_damage": 7.0,
+        "minecraft:generic.attack_knockback": 0.5,
+        "minecraft:generic.knockback_resistance": 0.5
+    },
+    "traits": [
+        {
+            "type": "traitStepHeight",
+            "amount": 1.0
+        },
+        {
+            "type": "abilityWanAncientBeastsMelee",
+            "slot": 1,
+            "move": "eater_chomp",
+            "cooldown": 40,
+            "damageMultiplier": 3.57
+        },
+        {
+            "type": "abilityWanAncientBeastsEaterRoar",
+            "slot": 2,
+            "cooldown": 400,
+            "fearTicks": 140
+        }
+    ]
+}

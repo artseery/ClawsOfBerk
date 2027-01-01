@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#pac:killer_pacman_spawns",
+  "spawners": {
+    "type": "pac:killer_pacman",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

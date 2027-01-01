@@ -1,0 +1,66 @@
+{
+  "type": "witchery:ritual",
+  "altar_power": 1000,
+  "block_mapping": {
+    "G": "witchery:golden_ritual_chalk",
+    "S": "witchery:ritual_chalk"
+  },
+  "pattern": [
+    "__SSS__",
+    "_S___S_",
+    "S_____S",
+    "S__G__S",
+    "S_____S",
+    "_S___S_",
+    "__SSS__"
+  ],
+  "ritual_events": [
+    {
+      "type": "witchery:consume_items",
+      "items": [
+        {
+          "count": 2,
+          "ingredient": {
+            "item": "minecraft:golden_carrot"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "minecraft:rabbit_foot"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "minecraft:egg"
+          }
+        },
+        {
+          "count": 1,
+          "ingredient": {
+            "item": "witchery:breath_of_the_goddess"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:consume_sacrifice",
+      "entities": [
+        "antarchy:easter_bunny"
+      ]
+    },
+    {
+      "type": "witchery:summon_item",
+      "items": [
+        {
+          "count": 1,
+          "id": "integrated_inventory_pets:pet_easter_bunny"
+        }
+      ]
+    }
+  ],
+  "require_cat": false,
+  "weather": [],
+  "coven_count": 0
+}

@@ -1,0 +1,172 @@
+{
+  "entity": "nightfury",
+  "weight": 4,
+  "world_cap": {
+    "max": 3,
+    "tide": true
+  },
+  "radius_cap": {
+    "radius": 1024,
+    "max": 1
+  },
+  "placement": "air",
+  "where": {
+    "sky": {
+      "conditions": [
+        {
+          "dimension": "minecraft:overworld"
+        },
+        {
+          "biome": "#bookofdragons:cold"
+        },
+        {
+          "above_ground": {
+            "min": 60,
+            "max": 120
+          }
+        }
+      ]
+    },
+    "peaks": {
+      "placement": "ground",
+      "weight": 3,
+      "conditions": [
+        {
+          "dimension": "minecraft:overworld"
+        },
+        {
+          "biome": "#bookofdragons:cold"
+        },
+        {
+          "y": {
+            "min": 140
+          }
+        },
+        {
+          "sky": "exposed"
+        }
+      ]
+    },
+    "sea_cliffs": {
+      "placement": "ground",
+      "weight": 3,
+      "conditions": [
+        {
+          "dimension": "minecraft:overworld"
+        },
+        {
+          "biome": [
+            "minecraft:snowy_beach",
+            "minecraft:stony_shore",
+            "minecraft:frozen_ocean",
+            "minecraft:cold_ocean"
+          ]
+        },
+        {
+          "slope": {
+            "min_rise": 8,
+            "radius": 4
+          }
+        },
+        {
+          "sky": "exposed"
+        }
+      ]
+    },
+    "elythia_canopy": {
+      "weight": 12,
+      "conditions": [
+        {
+          "dimension": "antarchy:elythia"
+        },
+        {
+          "biome": [
+            "antarchy:ouranwood_forest",
+            "antarchy:primordial_massif"
+          ]
+        },
+        {
+          "above_ground": {
+            "min": 20,
+            "max": 60
+          }
+        }
+      ]
+    }
+  },
+  "when": [
+    {
+      "time": "active"
+    },
+    {
+      "player_distance": {
+        "min": 64
+      }
+    },
+    {
+      "world_age": {
+        "min_days": 20
+      }
+    }
+  ],
+  "special": [
+    {
+      "moon": "new",
+      "weight": 6
+    },
+    {
+      "weather": "thunder",
+      "weight": 4
+    },
+    {
+      "near_roost": {
+        "within": 160,
+        "kind": "cliff",
+        "empty": true
+      },
+      "weight": 6
+    }
+  ],
+  "deviants": {
+    "albino": {
+      "variant": "albino_fury",
+      "weight": 2,
+      "world_cap": 1,
+      "placement": "air",
+      "where": {
+        "elythia_canopy": {
+          "conditions": [
+            {
+              "dimension": "antarchy:elythia"
+            },
+            {
+              "biome": [
+                "antarchy:ouranwood_forest",
+                "antarchy:primordial_massif"
+              ]
+            },
+            {
+              "above_ground": {
+                "min": 20,
+                "max": 60
+              }
+            }
+          ]
+        }
+      },
+      "when": [
+        {
+          "time": "active"
+        },
+        {
+          "moon": "full"
+        },
+        {
+          "world_age": {
+            "min_days": 40
+          }
+        }
+      ]
+    }
+  }
+}

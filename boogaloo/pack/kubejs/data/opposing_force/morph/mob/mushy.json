@@ -1,0 +1,25 @@
+{
+  "forEntity": "opposing_force:mushy",
+  "tickMode": "client_strict",
+  "traits": [
+    {
+      "type": "traitHostile"
+    },
+    {
+      "type": "traitFallNegate"
+    },
+    {
+      "type": "abilityJumpSlam",
+      "jumpVelocityUp": 0.9,
+      "jumpVelocityForward": 0.4,
+      "slamRadius": 2.5,
+      "slamDamage": 20.0,
+      "slamKnockback": 0.8,
+      "landSoundEventId": "minecraft:entity.slime.squish",
+      "cooldown": 70,
+      "slot": 1,
+      "nativeAnimationState": 2,
+      "nativeAnimationTicks": 20
+    }
+  ]
+}

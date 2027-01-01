@@ -1,0 +1,77 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_joker.title",
+  "description": "task.integrated_boogaloo.hit_list_joker.description",
+  "showcase": [
+    "@entity:thematic:villain_joker"
+  ],
+  "icon_entity": "thematic:villain_joker",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:hit_list_monsters",
+  "sort_order": 407,
+  "position": {
+    "x": 7,
+    "y": 3
+  },
+  "shape": "octagon",
+  "size": 1.25,
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:hit_list/penguin",
+    "integrated_boogaloo:hit_list/two_face"
+  ],
+  "objectives": [
+    {
+      "id": "defeat",
+      "type": "stat",
+      "stat_type": "entity_killed",
+      "target": "thematic:villain_joker",
+      "description": "task.integrated_boogaloo.hit_list_joker.defeat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "coins",
+          "title": "task.integrated_boogaloo.reward.coins",
+          "rewards": [
+            {
+              "type": "antcoins",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "crate",
+          "title": "task.integrated_boogaloo.reward.prestige",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:prestige",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "experience_levels",
+      "levels": 20
+    }
+  ],
+  "line_axis": "horizontal"
+}

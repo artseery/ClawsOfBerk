@@ -1,0 +1,55 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cybernetics_chrome.title",
+  "description": "task.integrated_boogaloo.cybernetics_chrome.description",
+  "showcase": [
+    "@item:createcybernetics:basecyberware_cybereyes",
+    "@recipe:createcybernetics:basecyberware_cybereyes",
+    "@item:createcybernetics:organsupgrades_metabolic",
+    "@recipe:createcybernetics:organsupgrades_metabolic"
+  ],
+  "icon": "createcybernetics:basecyberware_rightarm",
+  "program": "integrated_boogaloo:cybernetics",
+  "category": "integrated_boogaloo:cybernetics",
+  "sort_order": 2,
+  "position": {
+    "x": 1,
+    "y": 1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:cybernetics/bench"
+  ],
+  "objectives": [
+    {
+      "id": "implant",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:cyberware_needs_generator",
+      "description": "task.integrated_boogaloo.cybernetics_chrome.goal",
+      "count": 1
+    },
+    {
+      "id": "generator",
+      "type": "item_tag",
+      "target": "boogaloo_core:cyberware_power_sources",
+      "description": "task.integrated_boogaloo.cybernetics_chrome.generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:cyber_bestiary"
+    },
+    {
+      "type": "antcoins",
+      "amount": 25
+    },
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 1
+    }
+  ],
+  "line_axis": "horizontal"
+}

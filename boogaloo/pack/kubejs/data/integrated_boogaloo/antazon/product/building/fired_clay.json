@@ -1,0 +1,26 @@
+{
+  "name": "computer.integrated_boogaloo.product.building.fired_clay.name",
+  "description": "computer.integrated_boogaloo.product.building.fired_clay.description",
+  "category": "building",
+  "green_tint": false,
+  "quantity": 64,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 64
+    }
+  ],
+  "thumbnail": {
+    "item": "minecraft:bricks"
+  },
+  "availability": {
+    "server_stock": 0,
+    "player_limit": 1024,
+    "player_limit_reset": "minecraft_day"
+  },
+  "variants": {
+    "tag": "integrated_boogaloo:antazon_building/fired_clay",
+    "mode": "choose"
+  }
+}

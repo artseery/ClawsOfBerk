@@ -1,0 +1,62 @@
+{
+  "type": "witchery:ritual",
+  "altar_power": 4500,
+  "block_mapping": {
+    "G": "witchery:golden_ritual_chalk",
+    "L": "witchery:infernal_chalk"
+  },
+  "celestial_conditions": [],
+  "pattern": [
+    "___LLLLL___",
+    "__L_____L__",
+    "_L_______L_",
+    "L_________L",
+    "L_________L",
+    "L____G____L",
+    "L_________L",
+    "L_________L",
+    "_L_______L_",
+    "__L_____L__",
+    "___LLLLL___"
+  ],
+  "ritual_events": [
+    {
+      "type": "witchery:consume_items",
+      "items": [
+        {
+          "item": {
+            "item": "viltrumitecore:viltrumite_blood_sample"
+          }
+        },
+        {
+          "item": {
+            "item": "witchery:demon_heart"
+          }
+        },
+        {
+          "item": {
+            "item": "witchery:attuned_stone"
+          }
+        },
+        {
+          "item": {
+            "item": "minecraft:nether_star"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:run_command",
+      "command": "execute positioned {chalkPos} if dimension minecraft:overworld run viltrumite event start battle_beast 30",
+      "delay": 20
+    },
+    {
+      "type": "witchery:run_command",
+      "command": "execute unless dimension minecraft:overworld run tellraw {owner} {\"text\":\"Nothing answers. He only hunts in the Overworld.\",\"color\":\"gray\",\"italic\":true}",
+      "delay": 20
+    }
+  ],
+  "require_cat": false,
+  "weather": [],
+  "coven_count": 0
+}

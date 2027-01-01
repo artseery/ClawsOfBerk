@@ -1,0 +1,27 @@
+{
+  "name": "computer.integrated_boogaloo.product.materials.honeycomb.name",
+  "description": "computer.integrated_boogaloo.product.materials.honeycomb.description",
+  "category": "materials",
+  "green_tint": false,
+  "quantity": 1,
+  "payments": [
+    {
+      "type": "antcoins",
+      "resource": "antcoins",
+      "amount": 80
+    }
+  ],
+  "thumbnail": {
+    "item": "minecraft:honeycomb"
+  },
+  "unlock_disks": [
+    "integrated_boogaloo:sticky_goods"
+  ],
+  "unlock_mode": "all",
+  "rewards": [
+    {
+      "item": "minecraft:honeycomb",
+      "count": 16
+    }
+  ]
+}

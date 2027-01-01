@@ -1,0 +1,27 @@
+{
+    "forEntity": "iceandfire:ghost",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitUndead"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "traitIntangibleAfterHit",
+            "ticks": 40
+        }
+    ]
+}

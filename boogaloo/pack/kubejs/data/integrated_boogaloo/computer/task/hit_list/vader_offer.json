@@ -1,0 +1,33 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.hit_list_vader_offer.title",
+  "description": "task.integrated_boogaloo.hit_list_vader_offer.description",
+  "category": "integrated_boogaloo:hit_list_titans",
+  "sort_order": 710,
+  "position": {
+    "x": 1,
+    "y": 7
+  },
+  "size": 1.25,
+  "availability": "automatic",
+  "line_axis": "horizontal",
+  "objectives": [
+    {
+      "id": "answer",
+      "type": "program_ending",
+      "target": "integrated_boogaloo:vader_offer",
+      "count": 1,
+      "description": "task.integrated_boogaloo.hit_list_vader_offer.answer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 200
+    }
+  ],
+  "requires": [
+    "integrated_boogaloo:hit_list/vader_intercept"
+  ],
+  "icon": "thematic:cover_vader"
+}

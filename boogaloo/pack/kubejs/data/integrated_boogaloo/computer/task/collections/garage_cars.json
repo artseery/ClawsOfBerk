@@ -1,0 +1,168 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.collection.garage_cars.title",
+  "description": "task.integrated_boogaloo.collection.garage_cars.description",
+  "icon": "mts:oamp.camaro_red",
+  "program": "integrated_boogaloo:collections",
+  "category": "integrated_boogaloo:collections",
+  "sort_order": 800,
+  "position": {
+    "x": 0,
+    "y": 8
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "cagouille",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/cagouille",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.cagouille",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "camaro",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/camaro",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.camaro",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "escargot",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/escargot",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.escargot",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "highwayman",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/highwayman",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.highwayman",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "luxorama",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/luxorama",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.luxorama",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "station_wagon",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/station_wagon",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.station_wagon",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "ford_mustang",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/ford_mustang",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.ford_mustang",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "mercedes",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/mercedes",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.mercedes",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "scout",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/scout",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.scout",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "quad",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/quad",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.quad",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "crocodile",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/crocodile",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.crocodile",
+      "count": 1,
+      "sticky": true
+    },
+    {
+      "id": "hippo",
+      "type": "item_tag",
+      "target": "integrated_boogaloo:collections/vehicle/hippo",
+      "tag_mode": "any",
+      "description": "task.integrated_boogaloo.collection.garage_cars.hippo",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 3000
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "id": "rare",
+          "title": "task.integrated_boogaloo.reward.rare",
+          "rewards": [
+            {
+              "type": "item_pool",
+              "pool": "integrated_boogaloo:supplies_rare",
+              "mode": "random"
+            }
+          ]
+        },
+        {
+          "id": "lucky",
+          "title": "task.integrated_boogaloo.reward.lucky",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "lucky:lucky_block",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "title": "task.integrated_boogaloo.reward.uranium",
+          "rewards": [
+            {
+              "type": "item",
+              "item": "antarchy:uranium_ingot",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

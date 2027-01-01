@@ -1,0 +1,79 @@
+{
+  "type": "lucky:group",
+  "luck": -1,
+  "outcomes": [
+    {
+      "type": "lucky:entity",
+      "entity_type": "minecraft:zombie",
+      "nbt": {
+        "HandItems": [
+          {
+            "id": "antarchy:ultimate_sword",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:sharpness": 5
+                }
+              }
+            }
+          }
+        ],
+        "ArmorItems": [
+          {
+            "id": "antarchy:ultimate_boots",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:protection": 4
+                }
+              }
+            }
+          },
+          {
+            "id": "antarchy:ultimate_leggings",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:protection": 4
+                }
+              }
+            }
+          },
+          {
+            "id": "antarchy:ultimate_chestplate",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:protection": 4
+                }
+              }
+            }
+          },
+          {
+            "id": "antarchy:ultimate_helmet",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:protection": 4
+                }
+              }
+            }
+          }
+        ],
+        "HandDropChances": [
+          0,
+          0
+        ],
+        "ArmorDropChances": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "CustomName": "{'text':'Ultimate Bob','color':'blue'}",
+        "CustomNameVisible": true
+      }
+    }
+  ],
+  "chance": 1.4
+}

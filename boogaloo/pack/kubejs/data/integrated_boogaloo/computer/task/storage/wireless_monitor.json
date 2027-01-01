@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.storage_wireless_monitor.title",
+  "description": "task.integrated_boogaloo.storage_wireless_monitor.description",
+  "showcase": [
+    "@item:refinedstorage:wireless_autocrafting_monitor",
+    "@recipe:refinedstorage:wireless_autocrafting_monitor"
+  ],
+  "icon": "refinedstorage:wireless_autocrafting_monitor",
+  "program": "integrated_boogaloo:storage",
+  "category": "integrated_boogaloo:storage",
+  "sort_order": 26,
+  "position": {
+    "x": 4,
+    "y": 2
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:storage/autocrafting_monitor"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "refinedstorage:wireless_autocrafting_monitor",
+      "description": "task.integrated_boogaloo.storage_wireless_monitor.goal",
+      "count": 1,
+      "sticky": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    }
+  ],
+  "line_axis": "horizontal"
+}

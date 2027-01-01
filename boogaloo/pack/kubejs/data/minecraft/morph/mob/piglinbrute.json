@@ -1,0 +1,16 @@
+{
+    "forEntity": "minecraft:piglin_brute",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitBonusDamage",
+            "multiplier": 1.5,
+            "heldItems": [
+                "#minecraft:axes"
+            ],
+            "meleeOnly": true
+        }
+    ]
+}

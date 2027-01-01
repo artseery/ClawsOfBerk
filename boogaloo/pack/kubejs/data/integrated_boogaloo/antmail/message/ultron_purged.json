@@ -1,0 +1,16 @@
+{
+  "sender": "ultron@antmail.com",
+  "sender_display": "Ultron",
+  "sender_avatar_entity": "thematic:villain_ultron",
+  "subject": "Fine",
+  "body": "You burned my copies. Efficient. I didn't expect that from someone who takes orders from a villager.\n\nI still have one body. It's asleep in a cradle under one of the old Foundries, and it needs the Stone. Bring it.\n\nUltron",
+  "style": "hijacked",
+  "wallpaper": {
+    "restore": true
+  },
+  "trigger": {
+    "type": "advancement",
+    "value": "integrated_boogaloo:ultron/purged",
+    "delay_minutes": 5
+  }
+}

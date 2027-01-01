@@ -1,0 +1,39 @@
+{
+    "forEntity": "antarchy:mantis",
+    "tickMode": "client_strict",
+    "traits": [
+        {
+            "type": "traitHostile"
+        },
+        {
+            "type": "traitFallNegate"
+        },
+        {
+            "type": "abilityFlightFlap",
+            "resetVerticalVelocity": true,
+            "velocityAdded": 0.45,
+            "flapLimit": 5,
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityFlight",
+            "upgradeFor": "abilityFlightFlap",
+            "slowdownInWater": true
+        },
+        {
+            "type": "abilityAntarchyMantisSlash",
+            "nativeClassName": "com.craisinlord.antarchy.content.entity.MantisEntity",
+            "noArgMethods": [
+                "startAttack"
+            ],
+            "triggerControllerName": "attack_controller",
+            "triggerAnimName": "attack",
+            "radius": 2.5,
+            "damage": 20.0,
+            "knockback": 0.5,
+            "cooldown": 15,
+            "soundEventId": "antarchy:mantis_attack",
+            "slot": 1
+        }
+    ]
+}

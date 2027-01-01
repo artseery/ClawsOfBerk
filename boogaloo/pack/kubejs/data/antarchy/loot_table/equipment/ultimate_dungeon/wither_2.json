@@ -1,0 +1,118 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "weight": 3,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "antarchy:ultimate_boots"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_fire_boots"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_ice_boots"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "iceandfire:dragonsteel_lightning_boots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:blood_crystal_katana",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:nightmare_sword",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_sword",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "bola": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "type": "bda:bolas_projectile"
+            }
+          }
+        },
+        "entity": {
+          "type": "#integrated_boogaloo:dragons"
+        }
+      }
+    },
+    "bola_hit": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    ["bola", "bola_hit"]
+  ]
+}

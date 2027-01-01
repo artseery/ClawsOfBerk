@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createcybernetics"
+    }
+  ],
+  "type": "createcybernetics:engineering_table",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "H": {
+      "item": "oritech:motor"
+    },
+    "T": {
+      "item": "antarchy:titanium_nugget"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "S": {
+      "item": "createcybernetics:component_synthnerves"
+    },
+    "M": {
+      "item": "minecraft:comparator"
+    }
+  },
+  "pattern": [
+    " TTT ",
+    " NNN ",
+    " PMNT",
+    " PSP ",
+    "  H  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcybernetics:armupgrades_crafthands"
+  }
+}

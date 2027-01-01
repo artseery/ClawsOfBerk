@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thematic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thematic:ghostface"
+    }
+  ],
+  "type": "marvel:suit_upgrading",
+  "consume_suit": true,
+  "suit": {
+    "item": "minecraft:diamond_chestplate"
+  },
+  "ingredients": [
+    {
+      "item": "thematic:vintage_phone"
+    },
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "thematic:imbued_blood_vial"
+    },
+    {
+      "item": "witchery:condensed_fear"
+    },
+    {
+      "item": "antarchy:popcorn"
+    },
+    {
+      "item": "marvellegacy:cloth_black"
+    },
+    {
+      "item": "marvellegacy:cloth_black"
+    },
+    {
+      "item": "minecraft:black_wool"
+    }
+  ],
+  "results": {
+    "id": "thematic:ghostface"
+  }
+}

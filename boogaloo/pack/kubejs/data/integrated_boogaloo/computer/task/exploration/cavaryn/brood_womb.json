@@ -1,0 +1,47 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.cavaryn_brood_womb.title",
+  "description": "task.integrated_boogaloo.cavaryn_brood_womb.description",
+  "showcase": [
+    "@item:antarchy:brood_womb"
+  ],
+  "icon": "antarchy:brood_womb",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:cavaryn",
+  "sort_order": 29,
+  "position": {
+    "x": 3,
+    "y": 4
+  },
+  "shape": "octagon",
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "antarchy:brood_womb",
+      "description": "task.integrated_boogaloo.cavaryn_brood_womb.goal",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "item",
+      "target": "antarchy:fission_heart",
+      "description": "task.integrated_boogaloo.cavaryn_brood_womb.heart",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 80
+    },
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_rare",
+      "mode": "random"
+    }
+  ],
+  "line_axis": "horizontal"
+}

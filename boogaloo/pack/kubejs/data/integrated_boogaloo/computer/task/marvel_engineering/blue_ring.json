@@ -1,0 +1,38 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.marvel_engineering_blue_ring.title",
+  "description": "task.integrated_boogaloo.marvel_engineering_blue_ring.description",
+  "showcase": [
+    "@item:thematic:blue_ring"
+  ],
+  "icon": "thematic:blue_ring",
+  "program": "integrated_boogaloo:engineering",
+  "category": "integrated_boogaloo:engineering",
+  "sort_order": 95,
+  "position": {
+    "x": 5,
+    "y": 10
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:marvel_engineering/green_lantern"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "item",
+      "target": "thematic:blue_ring",
+      "description": "task.integrated_boogaloo.marvel_engineering_blue_ring.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:lantern_rings"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    }
+  ]
+}

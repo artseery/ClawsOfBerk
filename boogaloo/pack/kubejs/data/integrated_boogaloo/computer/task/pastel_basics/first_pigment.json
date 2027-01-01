@@ -1,0 +1,57 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.pastel_first_pigment.title",
+  "description": "task.integrated_boogaloo.pastel_first_pigment.description",
+  "showcase": [
+    "@recipe:pastel:magenta_pigment"
+  ],
+  "icon": "pastel:magenta_pigment",
+  "program": "integrated_boogaloo:world_of_color",
+  "category": "integrated_boogaloo:world_of_color",
+  "sort_order": 5,
+  "position": {
+    "x": 4,
+    "y": -1
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:pastel_basics/fading"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "pastel:collect_pigment",
+      "description": "task.integrated_boogaloo.pastel_first_pigment.goal",
+      "count": 1
+    },
+    {
+      "id": "vegetal",
+      "type": "item",
+      "target": "pastel:vegetal",
+      "description": "task.integrated_boogaloo.pastel_first_pigment.vegetal",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "lucky:lucky_block",
+      "count": 1
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_pigment"
+    },
+    {
+      "type": "archive",
+      "entry": "integrated_boogaloo:pastel_anvil_crushing"
+    },
+    {
+      "type": "advancement",
+      "advancement": "integrated_boogaloo:task_sync/pastel_basics_first_pigment"
+    }
+  ],
+  "line_axis": "horizontal"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Suit Collections",
+  "category": "thematic:getting_started",
+  "icon": "thematic:hal_jordan",
+  "sort": 11,
+  "priority": 10,
+  "pages": [
+    "Characters are grouped into collections, shown under each character's name. Standing near teammates from the same collection gives you a small stat bonus.",
+    {
+      "type": "text",
+      "title": "Suit Synergy",
+      "text": "For every other player within 64 blocks wearing a suit from your collection (e.g. Batman & Green Lantern), your Attack, Defense and Utility go up by 2, to a maximum of +10. Players on a different scoreboard team don't count.\n\n[Click here for a more technical breakdown](thematic:getting_started/suit_rarities#synergy)."
+    }
+  ]
+}

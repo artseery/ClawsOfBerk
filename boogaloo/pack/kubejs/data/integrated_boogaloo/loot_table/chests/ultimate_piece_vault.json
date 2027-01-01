@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_pickaxe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_shovel",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_bow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_crossbow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "antarchy:ultimate_boots",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

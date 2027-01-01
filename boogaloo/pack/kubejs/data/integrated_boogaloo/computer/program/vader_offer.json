@@ -1,0 +1,87 @@
+{
+  "type": "adventure",
+  "title": "program.integrated_boogaloo.vader_offer.title",
+  "start": "start",
+  "nodes": {
+    "start": {
+      "text": "The screen goes black. Then a red light, and that breathing.\n\n\"You beat Doom. Most who face him become statues in his garden. I have use for someone like you. Kneel, and you will command armies. Refuse, and I will come for you myself.\"",
+      "choices": [
+        {
+          "text": "Refuse",
+          "goto": "refuse"
+        },
+        {
+          "text": "Say yes and mean none of it",
+          "goto": "pretend"
+        },
+        {
+          "text": "Laugh",
+          "goto": "laugh"
+        },
+        {
+          "text": "Ask Dr. T",
+          "goto": "ask"
+        }
+      ]
+    },
+    "ask": {
+      "text": "Dr. T replies instantly. NO!! Then: also ask him if he can do the voice on purpose or if it's just like that.\n\nThe breathing keeps going.",
+      "choices": [
+        {
+          "text": "Refuse",
+          "goto": "refuse"
+        },
+        {
+          "text": "Say yes and mean none of it",
+          "goto": "pretend"
+        },
+        {
+          "text": "Laugh",
+          "goto": "laugh"
+        }
+      ]
+    },
+    "refuse": {
+      "text": "\"No,\" you type.\n\nA long pause. \"Then you will be an example to the others.\" The light goes out.",
+      "ending": "refused",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/refused"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/answered"
+        }
+      ]
+    },
+    "pretend": {
+      "text": "You type that you'd love to join. You even add a little smiley.\n\nThe breathing stops for a second. \"Interesting. I will come and collect you in person.\"\n\nYou get the feeling he didn't buy the smiley.",
+      "ending": "pretended",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/pretended"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/answered"
+        }
+      ]
+    },
+    "laugh": {
+      "text": "You type a row of ha's. Then a few more, to be safe.\n\nThe screen flickers. Your keyboard gets very slightly harder to press, like something is leaning on it.\n\n\"Soon.\"",
+      "ending": "laughed",
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/laughed"
+        },
+        {
+          "type": "advancement",
+          "advancement": "integrated_boogaloo:vader/answered"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "lucky:random",
+  "luck": 2,
+  "chance": 0.3,
+  "outcomes": [
+    {
+      "type": "lucky:item",
+      "luck": 2,
+      "item": "antarchy:ultimate_sword"
+    },
+    {
+      "type": "lucky:item",
+      "luck": 2,
+      "item": "antarchy:ultimate_axe"
+    },
+    {
+      "type": "lucky:item",
+      "luck": 2,
+      "item": "fight_club:antarchy/ultimate/longsword"
+    },
+    {
+      "type": "lucky:item",
+      "luck": 2,
+      "item": "fight_club:antarchy/ultimate/spear"
+    },
+    {
+      "type": "lucky:item",
+      "luck": 2,
+      "item": "fight_club:antarchy/ultimate/dagger"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+    "forEntity": "bda:hooligan_adult_female",
+    "tickMode": "client_strict",
+    "attributeOverrides": {
+        "minecraft:generic.max_health": 40.0,
+        "minecraft:generic.attack_damage": 6.0,
+        "minecraft:generic.knockback_resistance": 0.2
+    },
+    "variantNbtStrip": [
+        "Offers",
+        "Gossips",
+        "BdaVillageCenter",
+        "BdaVillageCenterAssigned",
+        "BdaHome",
+        "BdaExteriorDoor",
+        "BdaInteriorDoor",
+        "BdaBed",
+        "BdaRestSlot",
+        "BdaMeetingPoint",
+        "BdaResidentSpawn",
+        "BdaSettlementKey",
+        "BdaLastCombat",
+        "BdaLastRestockSlot",
+        "BdaAlertUntil",
+        "BdaWakeLockUntil",
+        "BdaBolaCooldown",
+        "BdaHostilePlayers",
+        "BdaTradeSchema",
+        "BdaLegacyEquipmentTradePool",
+        "BdaDeferredIslandMapOffers",
+        "BdaGreetingMemory",
+        "BdaPersonalAttacker",
+        "BdaPersonalRetaliationUntil",
+        "Leash"
+    ],
+    "traits": [
+        {
+            "type": "abilityBdaHooliganBola",
+            "slot": 1,
+            "cooldown": 60,
+            "velocity": 1.4
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.super_serums_compound_v.title",
+  "description": "task.integrated_boogaloo.super_serums_compound_v.description",
+  "showcase": [
+    "@recipe:kubejs:oritech/assembler/syringe_compound_v_homelander"
+  ],
+  "icon": "integrated_superheroes:syringe_compound_v_homelander",
+  "program": "integrated_boogaloo:super_serums",
+  "category": "integrated_boogaloo:super_serums",
+  "sort_order": 86,
+  "position": {
+    "x": 8,
+    "y": 4
+  },
+  "shape": "pentagon",
+  "size": 1.5,
+  "availability": "automatic",
+  "archive_entries": [
+    "integrated_boogaloo:serum_compound_v"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "integrated_boogaloo:deadpool/syringe_compound_v",
+      "description": "task.integrated_boogaloo.super_serums_compound_v.goal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 150
+    }
+  ]
+}

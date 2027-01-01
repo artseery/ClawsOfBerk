@@ -1,0 +1,13 @@
+{
+  "command": "netlink",
+  "requires": {
+    "disks": [
+      "integrated_boogaloo:netrunner_kit"
+    ]
+  },
+  "once": false,
+  "style": "error",
+  "output": [
+    "guide.integrated_boogaloo.terminal.netlink.usage"
+  ]
+}

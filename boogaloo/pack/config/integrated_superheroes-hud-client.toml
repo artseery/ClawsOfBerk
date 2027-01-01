@@ -1,0 +1,15 @@
+[abilities]
+	#Allowed Values: BOTTOM_RIGHT, BOTTOM_LEFT, TOP_RIGHT, TOP_LEFT
+	corner = "BOTTOM_RIGHT"
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetX = 0
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetY = 0
+	avoidAmmoHud = true
+	unifiedSuitAbilities = true
+	suitGadgetsInHud = true
+	hideSuitEquipPreview = true
+	#Sit above Morph's ability panel while morphed (bottom-right corner only).
+	avoidMorphHud = true

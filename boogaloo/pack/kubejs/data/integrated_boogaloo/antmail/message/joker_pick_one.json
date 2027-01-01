@@ -1,0 +1,25 @@
+{
+  "sender": "joker@antmail.com",
+  "sender_display": "J",
+  "sender_avatar_item": "thematic:joker_cards",
+  "subject": "Pick one",
+  "body": "I have two of your friends. The doctor, and the one in the red pajamas who won't stop talking.\n\nThey're each tied up on an old empty street, sitting on a lot of things that go boom. You only have time to get to one of them. So who's it going to be? The man who taught you everything, or the man who never shuts up?\n\nTonight. I'll leave the lights on.\n\nJ",
+  "trigger": {
+    "type": "mail_read",
+    "value": "integrated_boogaloo:joker_gravity",
+    "delay_minutes": 30
+  },
+  "conditions": {
+    "dimension": "minecraft:overworld"
+  },
+  "delivery": {
+    "on": "read",
+    "items": [
+      {
+        "explorer_map": "thematic:sentinel",
+        "dimension": "minecraft:overworld",
+        "name": "item.integrated_boogaloo.joker_map"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.dragon_academy_dragon_island.title",
+  "description": "task.integrated_boogaloo.dragon_academy_dragon_island.description",
+  "showcase": [
+    "@entity:bda:red_death"
+  ],
+  "icon_entity": "bda:red_death",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:dragon_academy",
+  "sort_order": 411,
+  "position": {
+    "x": 4,
+    "y": 5
+  },
+  "availability": "automatic",
+  "requires": [
+    "integrated_boogaloo:dragon_academy/helheims_gate"
+  ],
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "advancement",
+      "target": "bda:academy/dragon_island",
+      "description": "task.integrated_boogaloo.dragon_academy_dragon_island.goal",
+      "count": 1
+    }
+  ],
+  "archive_entries": [
+    "integrated_boogaloo:survey_dragon_island",
+    "integrated_boogaloo:bda_red_death"
+  ],
+  "rewards": [
+    {
+      "type": "antcoins",
+      "amount": 300
+    }
+  ],
+  "line_axis": "horizontal"
+}

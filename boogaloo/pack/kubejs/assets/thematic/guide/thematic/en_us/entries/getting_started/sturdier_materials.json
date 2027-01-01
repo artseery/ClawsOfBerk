@@ -1,0 +1,31 @@
+{
+  "name": "Sturdier Materials",
+  "category": "thematic:getting_started",
+  "icon": "thematic:carbon_fiber",
+  "sort": 4,
+  "pages": [
+    "Before getting into [Technology](getting_started/tech), you'll want some sturdier materials for various suits and tech.",
+    {
+      "type": "crafting",
+      "recipe": "thematic:concentrated_carbon",
+      "recipe2": "thematic:steel_ingot"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:carbon_fiber",
+      "recipe2": "thematic:hardened_steel"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:kevlar",
+      "recipe2": "thematic:krypt_steel"
+    },
+    {
+      "type": "crafting",
+      "recipe": "thematic:reinforced_leather",
+      "recipe2": "thematic:diamond_cube"
+    }
+  ],
+  "requires": "op",
+  "priority": 10
+}

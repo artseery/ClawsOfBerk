@@ -1,0 +1,19 @@
+#Guards stop the server from waiting for chunks. Changes apply when the file is saved.
+#The JVM argument -Dheimlich.guards=comparators,machines,... or none overrides this file.
+[guards]
+	#Comparator updates beside loading chunks are postponed and repeated when the chunk is ready.
+	comparators = true
+	#Known chunk loads in single mods are skipped when the chunk is not loaded: Malisis Doors rusty hatch, MFFS projector light, Create Cybernetics mansion scan, Alex's Caves relicheirus goal, Hollowmarch obelisk checks, Weather2 storm biome reads.
+	mod_fixes = true
+	#Machines skip their tick while a neighbouring chunk is still loading, at most 60 s.
+	machines = true
+	#Machines that waited for a chunk further away check that chunk first next time. Needs machines.
+	machine_reach = true
+	#Hollowmarch structure mob events wait until the whole structure is loaded instead of loading it on the server thread.
+	hollowmarch_structures = true
+	#A chunk asked for by another thread, such as a mod's structure search, loads without the server waiting for it. The asking thread waits instead.
+	off_thread = false
+	#FTB Library files, such as FTB Quests chapters, are not rewritten when their content has not changed.
+	ftb_quests = true
+	#While a player waits in a Nether portal, the chunks around the destination start loading in the background. Roughly halves the portal freeze in tests.
+	portals = true

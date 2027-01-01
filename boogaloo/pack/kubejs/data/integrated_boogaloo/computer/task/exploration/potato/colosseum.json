@@ -1,0 +1,46 @@
+{
+  "green_tint": false,
+  "title": "task.integrated_boogaloo.potato_colosseum.title",
+  "description": "task.integrated_boogaloo.potato_colosseum.description",
+  "showcase": [
+    "@recipe:reimaginingpotatoes:potato_eye",
+    "@entity:reimaginingpotatoes:plaguewhale"
+  ],
+  "icon": "reimaginingpotatoes:potato_eye",
+  "program": "integrated_boogaloo:adventures",
+  "category": "integrated_boogaloo:potato",
+  "sort_order": 10,
+  "position": {
+    "x": 0,
+    "y": 2
+  },
+  "availability": "automatic",
+  "objectives": [
+    {
+      "id": "goal",
+      "type": "structure_entered",
+      "target": "reimaginingpotatoes:colosseum",
+      "description": "task.integrated_boogaloo.potato_colosseum.goal",
+      "count": 1
+    },
+    {
+      "id": "dent",
+      "type": "item",
+      "target": "reimaginingpotatoes:dent",
+      "description": "task.integrated_boogaloo.potato_colosseum.dent",
+      "count": 1,
+      "optional": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item_pool",
+      "pool": "integrated_boogaloo:supplies_common",
+      "mode": "random"
+    },
+    {
+      "type": "antcoins",
+      "amount": 50
+    }
+  ]
+}
