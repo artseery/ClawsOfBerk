@@ -6081,6 +6081,10 @@ file = "kubejs/data/abyssal_decor/recipe/starstone_temp_recipe.json"
 hash = "bb7193cbce4ec5bf13a6345adeeb01d8e1c49d63afda99a9f242f2fffcd2e591"
 
 [[files]]
+file = "kubejs/data/adorablehamsterpets/recipe/create_compat/compacting_ahp_sunflower_seeds.json"
+hash = "172810dffffcdf30bb0014d99110ddf77d9314c738c0ac60e2545b14e0eedff8"
+
+[[files]]
 file = "kubejs/data/alexscaves/morph/mob/atlatitan.json"
 hash = "8fc3a00fdbc337a73043902923e86fc4734b17517d371ec3680a1ba494ebb756"
 
@@ -8203,6 +8207,14 @@ hash = "21f7b9a246be287bd6397b463b0ac542878b6d77e7d362738cb7c4d861f9f2c4"
 [[files]]
 file = "kubejs/data/bookofdragons/worldgen/structure_set/roost_wetland.json"
 hash = "1d33f3f16d1ce66bf622df3768cc290d68645e50df47ea05724fe5a71dd37a0c"
+
+[[files]]
+file = "kubejs/data/c/tags/block/foliage.json"
+hash = "3c7b2b821445fadd67a3bda5dabe66b99bbca6fc0074e5246dc33c53814a6ed9"
+
+[[files]]
+file = "kubejs/data/c/tags/block/rabbit_hutches.json"
+hash = "e17bbe6ecee399e72947fd629bd95b9e7d1c5cc9b12ffbd85d488f0fc8155e1b"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/bosses.json"
@@ -12537,12 +12549,88 @@ file = "kubejs/data/createcybernetics/worldgen/template_pool/cyberspace/start.js
 hash = "e619b9e6a96ed2f1b8309da11d93faa57c8a2c600a470cdcff3b012db6f235d9"
 
 [[files]]
+file = "kubejs/data/createdeco/recipe/placard.json"
+hash = "3b490cf5fcca681bd6bc6401cdfa1bf981f9009e091eb7c4036e90da37ab3989"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/black_radon_lamp.json"
+hash = "dd05849abcaa3cd83447e06cf81b3bbc34f44286b6481120c8b2378e44f00279"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/blue_radon_lamp.json"
+hash = "8a21064fb2ca1e6ada0875b6be2b39406451f73e0ef6243cf6ccbe7dee1a1826"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/brown_radon_lamp.json"
+hash = "2b64484fb5b55b14d09a35615d52ff7237ed8122fdb88c7fad47281613df50b0"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/cyan_radon_lamp.json"
+hash = "cad8556aceb43a8e59de5c01183e668638330dfb75a7ce8cfa3d298b2f48edcd"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/gray_radon_lamp.json"
+hash = "2926408764a6b4964dbb2ebb7e61e3add5c7b8f452545ed16f4d1b4a5ede7936"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/green_radon_lamp.json"
+hash = "f4c1eac962334db8300692f3e2e950777e396bfaa3acee109e0e6c5fc974c3e3"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/light_blue_radon_lamp.json"
+hash = "5b62a0fc4dd149f4c80c82c084e17d9d987d932674104a66dcf05f9497b0fcc3"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/light_gray_radon_lamp.json"
+hash = "0f247a37116122617b986f387389e6e1d0faec6c6f1e98fb45a21d86fa1d133f"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/lime_radon_lamp.json"
+hash = "cf5d1673460a06342263fac872fba20d99d725951fa05bee7b392f200f2d4517"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/magenta_radon_lamp.json"
+hash = "b36a598f5188c437a9f545983600e95bd6ea79839e47933f688fbc597faa988d"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/orange_radon_lamp.json"
+hash = "bb0640bc20ca120f618722722190a4eb72e3707f648b464be09593eb0af72024"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/pink_radon_lamp.json"
+hash = "6f520a3fac656b075f4caf93f7fb71d49ce4cce8df8e888f0f5f1f96ca54b727"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/purple_radon_lamp.json"
+hash = "079f81a6d43f5a741b9731e05b33cb67bc214aa77b1567896a63f1ba09f96c1f"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/red_radon_lamp.json"
+hash = "be0aab444a23768cf3afb7d2f6f90829d7b286a86ae2dbc1cd1a19e3eeb5570b"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/white_radon_lamp.json"
+hash = "ce512f5415944b09effa0d418777108b29d3a055f66daae1ffff2da919621ad1"
+
+[[files]]
+file = "kubejs/data/createframed/recipe/integration/smelting/yellow_radon_lamp.json"
+hash = "04b0fb371936cf931745516114df90a9ed6c966c7dfd078aae3854317077fd88"
+
+[[files]]
 file = "kubejs/data/curios/tags/item/charm.json"
 hash = "03e848616937e260c041f03a03852b4539b898dd5b7cebfaa278effd92844d51"
 
 [[files]]
 file = "kubejs/data/curios/tags/item/spellbook.json"
 hash = "c011a4cb53b38ba1f92fc7f703b0b8f88e5ccc10e8492b98fa9df7437c6364c3"
+
+[[files]]
+file = "kubejs/data/deco_storage/recipe/barrel_with_raw_zinc_undo_recipe.json"
+hash = "3aea5efd27ba8678b58f214f10f504ec25cd06da0d4e8d0d1d9eb92267b01229"
+
+[[files]]
+file = "kubejs/data/deco_storage/recipe/tray_with_brass_ingots_undo_recipe.json"
+hash = "a281be6bc0eba88e78a26430e71c6219c55eb9e6a86c25dd1bb13a73d117b9ed"
 
 [[files]]
 file = "kubejs/data/dimdoors/loot_table/chest/dispenser_potion_arrows.json"
@@ -12579,6 +12667,22 @@ hash = "daab154a113264dfbb316327ef9fe96f3b80a2bf3016d8d03b6d80e4bb9c59b3"
 [[files]]
 file = "kubejs/data/dog/morph/mob/devourer_head.json"
 hash = "2f25b2e6d9f1323018a304a6a6b70ad10b0c95a1b1f0f4c77a485c45abd48ac8"
+
+[[files]]
+file = "kubejs/data/dragnlivestock/advancement/ayam_cemani_egg.json"
+hash = "0a8105dd59b0323e9e2471126e4f0dbf215f91d0d9841a7bc6b10b83850c29dc"
+
+[[files]]
+file = "kubejs/data/dragnlivestock/advancement/brand_tag.json"
+hash = "4000949ff824e21a54fe05f8cc293a8e825f64238e46f04c3a8b6f46770a271f"
+
+[[files]]
+file = "kubejs/data/dragnlivestock/advancement/cheese.json"
+hash = "8a64f63737fd61ad726da0fc9cb37247903e74380d6c5ff1285c64d85f81addf"
+
+[[files]]
+file = "kubejs/data/dragnlivestock/advancement/jerky.json"
+hash = "f8d641da35ee953cedabbccd7584103b6c90cf5230532dff7b18488048c8833c"
 
 [[files]]
 file = "kubejs/data/electric_boogaloo/loot_table/entities/electric_boogaloo.json"
@@ -42380,8 +42484,33 @@ hash = "08842c34593a46b7414083058b1dc704a021cdce9213b75d43d881d80897894d"
 metafile = true
 
 [[files]]
+file = "mods/Create Encased-1.21.1-1.10.1-fix1.jar.pw.toml"
+hash = "168210629d6fbe8920235703e735ab8b110894d2696a34874c0d006d4afd40fc"
+metafile = true
+
+[[files]]
+file = "mods/CreateDragonsPlus-1.11.10.jar.pw.toml"
+hash = "6b96a022667e6541ceb4322428180385e95d949ce1b4a11e060e879a7718ce87"
+metafile = true
+
+[[files]]
+file = "mods/DnDesires-1.21.1-2.3a-BETA.jar.pw.toml"
+hash = "cbffe6a2be472839199c5b9191aaead9ee27a67c5e606fd4a9141c616fa169ce"
+metafile = true
+
+[[files]]
+file = "mods/DragNs_Livestock_Overhaul-1.21.1-4.0.3.jar.pw.toml"
+hash = "018651a14737369f3fbe9d18f0c54678b038a0c2c01da67b95ffacf3a7b7e05d"
+metafile = true
+
+[[files]]
 file = "mods/ElysiumAPI-1.21.1-2.0.1.jar.pw.toml"
 hash = "fb52a53ea58cc4764e6aa8cbe80c46514ea97a5f12637c861c0d074481268abc"
+metafile = true
+
+[[files]]
+file = "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar.pw.toml"
+hash = "e993a0a56391176b61519aad6a024eee600fc12fd7447fb16c1031b2116d06df"
 metafile = true
 
 [[files]]
@@ -42402,6 +42531,11 @@ metafile = true
 [[files]]
 file = "mods/ExtraDisks-1.21.1-4.0.15.jar.pw.toml"
 hash = "94a668fc17db390d5be4bd988b61db5f7984088db6e4f9e0a92248c3eecc4af2"
+metafile = true
+
+[[files]]
+file = "mods/FarmersDelight-1.21.1-1.3.5.jar.pw.toml"
+hash = "b3e9e88db9fec9ebb061afd379c3a2759f9186777604d0c802452c6eec676ae2"
 metafile = true
 
 [[files]]
@@ -42450,6 +42584,11 @@ hash = "7dd6a2a1c2278b5b62991630a3f03e3b24b6bc433a9d6cffe62272b0096dab34"
 metafile = true
 
 [[files]]
+file = "mods/Nulls-Christmas-Decor-0.7.0-NeoForge-1.21.1.jar.pw.toml"
+hash = "32f228618804610948b677516901502993065c8516cd31d1cb4a1b689797458d"
+metafile = true
+
+[[files]]
 file = "mods/OAmP-1.21.1-V4.jar.pw.toml"
 hash = "b353b834711c55e673c1540477bf379f265549c1d526aaeabfe5ca2769ab2fb5"
 metafile = true
@@ -42467,6 +42606,11 @@ metafile = true
 [[files]]
 file = "mods/Pastel-1.1.5.5.jar.pw.toml"
 hash = "393b251adc1340d46ce0812d30e0fa0a685ca26c867c09b43d021a77d59fb33d"
+metafile = true
+
+[[files]]
+file = "mods/Patchouli-1.21.1-93-NEOFORGE.jar.pw.toml"
+hash = "75a46b890c79b4e25afad35f20f6b168b1d09fd8abfe688445b1eca0a3162a6b"
 metafile = true
 
 [[files]]
@@ -42505,6 +42649,11 @@ hash = "82eb950051596272e6551589d1d10806c05882a3957789d64a7d98e4e52a594b"
 metafile = true
 
 [[files]]
+file = "mods/Steam_Rails-1.8.2+neoforge-mc1.21.1.jar.pw.toml"
+hash = "3ec025de60da1902c2b210ab9284e63774fbea4a6122dbab490f087fdbabbfdd"
+metafile = true
+
+[[files]]
 file = "mods/Stellar.View-1.21.1-0.5.3-NeoForge.jar.pw.toml"
 hash = "5f719a346f22ecf9b08f6b6e097bda297b207c53ba1cc8732d06c5407e9ccb50"
 metafile = true
@@ -42527,6 +42676,11 @@ metafile = true
 [[files]]
 file = "mods/abyssal_decor_1.21.1_0.11.0_Neoforge.jar.pw.toml"
 hash = "4ff1ba2641249fd2a9e04b0bc9981122828691efe027f8a9cda5ca41d8ead41f"
+metafile = true
+
+[[files]]
+file = "mods/adorablehamsterpets-3.6.1-1.21.1+neoforge.jar.pw.toml"
+hash = "772e2065bc49a24e9e7e1fe94dd8258a3016f1ae759c506e832d2880ea066da4"
 metafile = true
 
 [[files]]
@@ -42585,6 +42739,11 @@ hash = "e8f482d29a26b7cd3e1486af305f692e45382aca661320397bfe36294d677f62"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles-0.4.7-1.21.1.jar.pw.toml"
+hash = "2cff4b22286712dffbf351443232d4ac709cf9eb62214d0858e3d4fe38ac462f"
+metafile = true
+
+[[files]]
 file = "mods/better-clouds-1.13.11+1.21.1-neoforge.jar.pw.toml"
 hash = "f6f6e23c537360888049b6f23ebd2dcd1dd0846655dcc917f9e438390b6c7233"
 metafile = true
@@ -42640,8 +42799,18 @@ hash = "4575c9a793eff84b0ed864a487ef801f1fd083e8c9da5ff1dd01e25649ee396a"
 metafile = true
 
 [[files]]
+file = "mods/complicated_bees-1.21.1-3.6.2.jar.pw.toml"
+hash = "1a11429905caf63e5ea73842d84255627c51a6404ffb14e9a9fd70e19b9f83de"
+metafile = true
+
+[[files]]
 file = "mods/control_freak-neoforge-1.21.1-1.3.1.jar.pw.toml"
 hash = "59cd690fd167dc3ba11bc2cf02b14002706b1f0f8f8749d3b7505746d8d365eb"
+metafile = true
+
+[[files]]
+file = "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar.pw.toml"
+hash = "e00f2964227d16addeabcc5affe32e32ecf470e90ad1fd1a0b6aaa3e497fe645"
 metafile = true
 
 [[files]]
@@ -42655,8 +42824,103 @@ hash = "de93d1cd0a4eda0156993b03539b1f6757082ea80b625b8f68fd7374c6c0247e"
 metafile = true
 
 [[files]]
+file = "mods/create-1.21.1-6.0.10.jar.pw.toml"
+hash = "a66321e6ad556cedddd6a319da9a8845813f9e184ae3af4d80bc353a6c2bc873"
+metafile = true
+
+[[files]]
+file = "mods/create-central-kitchen-2.6.3.jar.pw.toml"
+hash = "9daefb8f73e0207453046701569ca0a81d8bd9087d3d836057598c3811e8ea40"
+metafile = true
+
+[[files]]
+file = "mods/create-croptopia-factories-1.0.jar.pw.toml"
+hash = "a3d39abf20f98f913ea2e05acb36628b9a6beec5d41033ebeaa0ddb1a5e71792"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry-2.4.2.jar.pw.toml"
+hash = "da03fc2ed8ebc9a3765dacc93eee532a3ffc33935732704baf83289c0fd47eb0"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar.pw.toml"
+hash = "bcd1a73ccf7dd2439a2202265bd23bbd5acf8430839f25c0b93d33ea875943e6"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar.pw.toml"
+hash = "e0df875c4335550834661f8f96e42b88ae1bfa31a6ae7ca2246db1e68fe3bc0a"
+metafile = true
+
+[[files]]
+file = "mods/create_connected-1.3.4-mc1.21.1.jar.pw.toml"
+hash = "8e9d7f430efb9ab9a37d880708382ff88ed1d69ac946d0c19acb24a6cab243f1"
+metafile = true
+
+[[files]]
+file = "mods/create_jetpack-forge-5.2.1.jar.pw.toml"
+hash = "dec79eb4013672d938e51f76ecb5d69b99e1d276cd65db2f403332db009a2a24"
+metafile = true
+
+[[files]]
+file = "mods/create_power_loader-2.0.5-mc1.21.1.jar.pw.toml"
+hash = "6b2ffd7b00e3c5f4b8c7562c6b0c97a598cf78b0a1453f987c82a63178d3631b"
+metafile = true
+
+[[files]]
+file = "mods/createaddition-1.7.2.jar.pw.toml"
+hash = "77ac396cdf8666ee5b1ef2ece24a38251a59e2017417ba0f1721d9f4754e14a8"
+metafile = true
+
+[[files]]
+file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar.pw.toml"
+hash = "440a648530b2b98521bc160cb0f95695baab6cf56c49012d4cb727ab2ede5168"
+metafile = true
+
+[[files]]
 file = "mods/createcybernetics-0.5.3-neoforge-1.21.1-HOTFIX.jar.pw.toml"
 hash = "bade914c3848dbaa4628cb67f651ca09aec74fbe56fc76dbfce7e81255ce48f4"
+metafile = true
+
+[[files]]
+file = "mods/createdeco-2.1.3.jar.pw.toml"
+hash = "ea74742af75d6360898a997e93c160dc414e76c93b253110614bc30b341b5cfe"
+metafile = true
+
+[[files]]
+file = "mods/createdieselgenerators-1.21.1-1.3.16.jar.pw.toml"
+hash = "3258af9451768f740e9771fdc0d74648ba9889e6f2e3b454b64c406fd5f54091"
+metafile = true
+
+[[files]]
+file = "mods/createframed-1.21.1-1.8.2.jar.pw.toml"
+hash = "abbf8367025be7a9e7af08cf140bc7a783e04a299e2adf184123aaa3e700cfc8"
+metafile = true
+
+[[files]]
+file = "mods/creategoggles-1.21.1-6.1.1-[NEOFORGE].jar.pw.toml"
+hash = "9f551544f24542f7ce068488142ec4a99f5f9029313ec86526a76b4f8e18410c"
+metafile = true
+
+[[files]]
+file = "mods/createoreexcavation-1.21-1.6.8.jar.pw.toml"
+hash = "07a8eb21194927f8f07570e3b34680bc352aae241a00338f676bb9691092f159"
+metafile = true
+
+[[files]]
+file = "mods/createrailwaysnavigator-0.10.2-beta+mc1.21.1-neoforge.jar.pw.toml"
+hash = "acae8b056c9ec905671f236755484caf372c89d708e4d4c5d2963cdfd1e8c6e9"
+metafile = true
+
+[[files]]
+file = "mods/croptopia-neoforge-1.21.1-4.2.4.jar.pw.toml"
+hash = "79f12ae5598bd632ad28497b78144c1dc5cb0845d7b26eb124237499b1cbaa66"
+metafile = true
+
+[[files]]
+file = "mods/croptopiajj-0.2.2.jar.pw.toml"
+hash = "0def96be2e9ca237847be0448eeb6c05fd1eb1c29e3ae561350eb85e13915cb6"
 metafile = true
 
 [[files]]
@@ -42680,6 +42944,16 @@ hash = "245cd15139b041f7a48a5d697ff0255ce26095217922e1f36fddc3caf00eff08"
 metafile = true
 
 [[files]]
+file = "mods/deco_storage-4.0909-neoforge-1.21.1.jar.pw.toml"
+hash = "ed69ab0b859ff685bdcd73437e34e68e1ca50b94b789cd91e4a1c4d70f7f5c8f"
+metafile = true
+
+[[files]]
+file = "mods/decorative_core-2.0705-neoforge-1.21.1.jar.pw.toml"
+hash = "5e36da9d9bc8555ac3222fe4e23dcfb084c8660054d959df29c96318a88dee08"
+metafile = true
+
+[[files]]
 file = "mods/dimdoors-neoforge-1.21.1-6.2.2.jar.pw.toml"
 hash = "c959f0444a9b23a55ed07dfbbaa191f08ce3b71b8477e855b67a69a22ede94a8"
 metafile = true
@@ -42687,6 +42961,11 @@ metafile = true
 [[files]]
 file = "mods/dog-1.2.0-1.21.1-neoforge-hotfix2.jar.pw.toml"
 hash = "4914a3d0d1ad553e49f05a87b6b3843bff37bcdc20820cbba4388764e2630f93"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib-3.1.2+mc1.21.1-neoforge.jar.pw.toml"
+hash = "51cb0d1f1786252caf61ea14b7d38793436196c2897b2f31859e2f2c7a3bbc3f"
 metafile = true
 
 [[files]]
@@ -42780,6 +43059,11 @@ hash = "cf918d5cd071b11a66fcd57ee59485a4bb56df6717e8234f02d65de4f0deffa7"
 metafile = true
 
 [[files]]
+file = "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar.pw.toml"
+hash = "b0e59fb9ca6ac55b0b809014e532090ed83593d21c0790e61ebba9a646a35c31"
+metafile = true
+
+[[files]]
 file = "mods/gear_balancer-neoforge-1.21.1-1.0.3.jar.pw.toml"
 hash = "43e67364c507d89be2ac318d319e99e0cd27d98edbef17dc36d5181847a5a026"
 metafile = true
@@ -42857,6 +43141,11 @@ metafile = true
 [[files]]
 file = "mods/integrated_superheroes-neoforge-1.4.10-1.21.1.jar.pw.toml"
 hash = "20f6ba01c5b0c696af883da80d27326bd2172584759a367111d9b517ba6266d9"
+metafile = true
+
+[[files]]
+file = "mods/interiors-1.21.1-neoforge-0.6.1.jar.pw.toml"
+hash = "8f3e428ab8ff07dd4a7e1f1adbd2e86b57301cb0899b1b1807e1c3a44b17c2bb"
 metafile = true
 
 [[files]]
@@ -43200,6 +43489,11 @@ hash = "594b44e3611c510e4136b81aaaf7829d5775d43f500b2e5625cce4bfecd6cd63"
 metafile = true
 
 [[files]]
+file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar.pw.toml"
+hash = "5b0506141a23e2df18576a76c7ca38c9c2231eded1f66ae47a9880947a9737e9"
+metafile = true
+
+[[files]]
 file = "mods/sizeable_foliage-neoforge-1.21.1-1.4.0.jar.pw.toml"
 hash = "5907903e9d02d6f8575e2f3713921f08053639210610383da26f9b8ff34eee44"
 metafile = true
@@ -43207,6 +43501,11 @@ metafile = true
 [[files]]
 file = "mods/sleepy_hollows-neoforge-1.1.2.jar.pw.toml"
 hash = "7937c039c54db4a7454b2fd5d020bb7480dc4cbff739bcf586cbccc00792a1f7"
+metafile = true
+
+[[files]]
+file = "mods/sliceanddice-4.3.4-neoforge.jar.pw.toml"
+hash = "caef6f226e1fe3c7d9cdb9a9ba6cf562ebf09d026f60c2f3cc3e74d6c2d646f8"
 metafile = true
 
 [[files]]

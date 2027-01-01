@@ -1,0 +1,17 @@
+{
+  "type": "deco_storage:storage_extractor",
+  "ingredients": [
+    {
+      "item": "deco_storage:barrel_with_raw_zinc"
+    }
+  ],
+  "first_output": {
+    "count": 1,
+    "id": "deco_storage:empty_barrel"
+  },
+  "second_output": {
+    "count": 9,
+    "id": "create:raw_zinc_block"
+  },
+  "bonus_chance": 0.07
+}

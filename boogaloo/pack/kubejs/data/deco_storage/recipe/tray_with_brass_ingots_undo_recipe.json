@@ -1,0 +1,17 @@
+{
+  "type": "deco_storage:storage_extractor",
+  "ingredients": [
+    {
+      "item": "deco_storage:tray_with_brass_ingots"
+    }
+  ],
+  "first_output": {
+    "count": 1,
+    "id": "deco_storage:empty_tray"
+  },
+  "second_output": {
+    "count": 9,
+    "id": "create:brass_ingot"
+  },
+  "bonus_chance": 0.05
+}
